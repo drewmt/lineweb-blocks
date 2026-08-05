@@ -1,17 +1,11 @@
 import { expect, test } from '@wordpress/e2e-test-utils-playwright';
 
+import { watchBrowserProblems } from './browser-problems';
+
 test( 'provides a useful responsive Blocks Suite administration home', async ( {
 	page,
 } ) => {
-	const browserProblems: string[] = [];
-	page.on( 'console', ( message ) => {
-		if ( [ 'error', 'warning' ].includes( message.type() ) ) {
-			browserProblems.push( `${ message.type() }: ${ message.text() }` );
-		}
-	} );
-	page.on( 'pageerror', ( error ) => {
-		browserProblems.push( `pageerror: ${ error.message }` );
-	} );
+	const browserProblems = watchBrowserProblems( page );
 
 	await page.goto( '/wp-admin/admin.php?page=lineweb-blocks' );
 

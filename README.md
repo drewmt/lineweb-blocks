@@ -2,6 +2,8 @@
 
 ![Lineweb Blocks Suite](wordpress-org-assets/banner-1544x500.png)
 
+[![Quality](https://github.com/drewmt/lineweb-blocks/actions/workflows/quality.yml/badge.svg)](https://github.com/drewmt/lineweb-blocks/actions/workflows/quality.yml)
+
 Six focused Gutenberg blocks for presenting pricing, estimates, comparisons, evidence, and readiness clearly. The suite stays inside the native WordPress editor and does not turn the site into a separate page-builder workflow.
 
 - Native block editing with no shortcodes.
@@ -92,15 +94,16 @@ The included copy, prices, assumptions, claims, sources, and links are instructi
 From the repository root:
 
 ```bash
-npm install
+npm ci
 npm run build
 npm run lint:js
 npm run lint:css
 npm run lint:php
 npm run test:unit
+npm run check:rtl
 ```
 
-The release package is created with `npm run plugin-zip` and contains the compiled runtime required by WordPress.
+The public repository runs the same static checks plus keyboard/focus, real RTL, classic/block-theme, Plugin Check, release-ZIP, and WordPress/PHP compatibility jobs on GitHub Actions. The release package is created with `npm run plugin-zip` and contains the compiled runtime required by WordPress.
 
 ## Support and security
 

@@ -8,6 +8,7 @@
   "main": "build/pricing-table/index.js",
   "scripts": {
     "build": "wp-scripts build --experimental-modules --blocks-manifest && node tools/normalize-generated.mjs",
+    "check:rtl": "node tools/check-rtl-build.mjs",
     "env:activate": "wp-env run cli wp plugin activate lineweb-blocks",
     "env:start": "wp-env start",
     "env:stop": "wp-env stop",
@@ -15,10 +16,12 @@
     "lint:css": "wp-scripts lint-style",
     "lint:js": "wp-scripts lint-js",
     "lint:php": "find . -path ./node_modules -prune -o -path ./build -prune -o -name '*.php' -exec php -l {} +",
+    "lockfile:sanitize": "node tools/sanitize-package-lock.mjs",
     "packages-update": "wp-scripts packages-update",
     "plugin-zip": "wp-scripts plugin-zip",
     "start": "wp-scripts start --experimental-modules --blocks-manifest",
-    "test:e2e": "wp-scripts test-e2e",
+    "test:e2e": "playwright test --config playwright.config.ts",
+    "test:e2e:rtl": "playwright test --config playwright.rtl.config.ts",
     "test:unit": "wp-scripts test-unit-js --runInBand --no-watchman && php tests/php/run.php"
   },
   "dependencies": {

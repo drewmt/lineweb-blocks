@@ -1,26 +1,13 @@
 import { expect, test } from '@wordpress/e2e-test-utils-playwright';
 
+import { watchBrowserProblems } from './browser-problems';
+
 test( 'creates an accessible pricing table and switches billing periods', async ( {
 	admin,
 	editor,
 	page,
 } ) => {
-	const browserProblems: string[] = [];
-	page.on( 'console', ( message ) => {
-		const isWordPressCoreInteractivityDeprecation = message
-			.text()
-			.includes( 'data-wp-init--mark-as-hydrated' );
-
-		if (
-			[ 'error', 'warning' ].includes( message.type() ) &&
-			! isWordPressCoreInteractivityDeprecation
-		) {
-			browserProblems.push( `${ message.type() }: ${ message.text() }` );
-		}
-	} );
-	page.on( 'pageerror', ( error ) => {
-		browserProblems.push( `pageerror: ${ error.message }` );
-	} );
+	const browserProblems = watchBrowserProblems( page );
 
 	await admin.createNewPost( {
 		title: 'Pricing table test',

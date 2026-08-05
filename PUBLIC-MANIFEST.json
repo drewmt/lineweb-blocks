@@ -2,12 +2,16 @@
   "plugin": "lineweb-blocks",
   "files": [
     {
+      "path": ".github/workflows/quality.yml",
+      "sha256": "7c432a4931023e316a741b80a8bd72a409c7de134f231d671ee31980e6900af4"
+    },
+    {
       "path": ".gitignore",
-      "sha256": "21bb46f943030831bcb6cd25f71b1daa5733c849bf79bf239967287864c1b458"
+      "sha256": "a7a0d3808c6b3395d1de9593c66d7e47d6437aa5903d2f6dbed71257042633fb"
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "a8941d453ceea655e0474d0fd891483776686131eecb9a5286cdd476055938eb"
+      "sha256": "0c39aeea6db001e6c65b27d92a2509fe0ee8137a0a102c1b8dfa09a33119fec5"
     },
     {
       "path": "LICENSE",
@@ -15,7 +19,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "d1376e328ba55327e7d96fbd333fec507b2833896e5f44e696e09ef5f6b88b94"
+      "sha256": "b322b1380fb48cee239cb8da24d7c9f8a13d166a3731f05949a2507be0757a1a"
     },
     {
       "path": "SECURITY.md",
@@ -486,28 +490,48 @@
       "sha256": "02b90058921561fb636feabb26be7f152da18c813c02aa562fef91ab391f3e00"
     },
     {
+      "path": "package-lock.json",
+      "sha256": "0da63706c141f04f55234b7e737519d5d31d473b6e3e9318a118d508d308830a"
+    },
+    {
       "path": "package.json",
-      "sha256": "96db9af9c91898a2aa88af5469c27901f79081f6c980bfba33c626f043421a00"
+      "sha256": "b37fa042928ae0b7a5369899a8b7951f8b2c3a0338de40acd97800a8b90acabe"
     },
     {
       "path": "playwright.config.ts",
       "sha256": "013acfb61d25e60058130812030ce2478945263e6a2d0675d5773d735690dafc"
     },
     {
+      "path": "playwright.rtl.config.ts",
+      "sha256": "171ddda0ed0f6232b1f193e8f3465013f7783350574c8e611bcd1d8fd8d131c6"
+    },
+    {
       "path": "readme.txt",
-      "sha256": "e60afac98ab8a3b0e4677a76941a2a991645ad13667ff1cd1440a026d71b7f35"
+      "sha256": "b511fed659d2af1998c2982beb7568e684febab6bee86d02c09cf20172ece762"
+    },
+    {
+      "path": "rtl-specs/frontend.spec.ts",
+      "sha256": "2dffbb989312112b6b280ef7c2e6ac368d6cad3b7e4fe45e2c94e9ee6e51df6b"
+    },
+    {
+      "path": "specs/accessibility.spec.ts",
+      "sha256": "8c9c1e06df9365708cfe82208c5d2b635e446e0761362104a82473c3f3e9cc25"
     },
     {
       "path": "specs/admin-page.spec.ts",
-      "sha256": "f8ca6c0e2327000fcd6a8a7dc2c65a8dba2704e43ba2d84102e4ac168cc9fd74"
+      "sha256": "56be6cf17c6ec1d0416c9408b9f44d86cd0111e3a6b908ee1a60f7f292884c47"
+    },
+    {
+      "path": "specs/browser-problems.ts",
+      "sha256": "0432cea58b6725c3e1d8d94adeb0450e6ce5afafede301e1d5fde1b70c7292da"
     },
     {
       "path": "specs/pricing.spec.ts",
-      "sha256": "277ec71e496a10fd703f548963cc262064693b85cdba44e99145924f9bf16834"
+      "sha256": "3ad432b9b4d8ce6e06f0276e0d2ad94e22486c241dea05f6e51a4397d6e1b7c2"
     },
     {
       "path": "specs/suite.spec.ts",
-      "sha256": "d3240a7b5d5c9c849356cf3a99a6d5339b0af6c21d7e22fc25bb7f6266c72e14"
+      "sha256": "7494bdc3f0ec803b594fb128cc09734314747c4b32c36706a07db6efc4fb1c3f"
     },
     {
       "path": "src/checklist-group/block.json",
@@ -862,8 +886,20 @@
       "sha256": "f7f3983e31502be4c89d8c25b8b5125390378c69d9570215e3aee2d0db3c93e8"
     },
     {
+      "path": "tools/check-rtl-build.mjs",
+      "sha256": "e36ede245567e015f524251c49f599135e3d54ba4ce42b262725dcf2411463fb"
+    },
+    {
       "path": "tools/normalize-generated.mjs",
-      "sha256": "369a5f25eebb18ccd65d3b184133fb02b9ebf25415df456f74e1c47360b013e7"
+      "sha256": "387bc733e82c916def3d4eb00fdef503aa938dde28756708357dfd25fe15f594"
+    },
+    {
+      "path": "tools/sanitize-package-lock.mjs",
+      "sha256": "1e532a503658cb25cb3bb1038e0367c894c22f7bb80ef84de9675da1f0282cc7"
+    },
+    {
+      "path": "tools/write-ci-wp-env.mjs",
+      "sha256": "0710c63fe0a6e73e240b411991fcd1f4710786b243db94dbb66f5c4c2a287b58"
     },
     {
       "path": "wordpress-org-assets/banner-1544x500.png",
