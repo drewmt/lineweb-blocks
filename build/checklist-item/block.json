@@ -1,0 +1,40 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "lineweb/checklist-item",
+  "version": "0.5.0",
+  "title": "Checklist Item",
+  "category": "lineweb",
+  "icon": "yes",
+  "description": "One required or optional readiness item.",
+  "textdomain": "lineweb-blocks",
+  "parent": [
+    "lineweb/checklist-group"
+  ],
+  "attributes": {
+    "label": {
+      "type": "string",
+      "default": "Readiness item"
+    },
+    "description": {
+      "type": "string",
+      "default": "Explain what must be confirmed."
+    },
+    "required": {
+      "type": "boolean",
+      "default": true
+    },
+    "defaultChecked": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "supports": {
+    "html": false,
+    "reusable": false
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php"
+}

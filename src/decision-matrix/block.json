@@ -1,0 +1,132 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "lineweb/decision-matrix",
+	"version": "0.4.0",
+	"title": "Decision Matrix",
+	"category": "lineweb",
+	"icon": "editor-table",
+	"description": "A semantic two-to-five-option comparison with an accessible differences-only filter.",
+	"keywords": [ "comparison", "matrix", "features", "decision" ],
+	"textdomain": "lineweb-blocks",
+	"attributes": {
+		"eyebrow": {
+			"type": "string",
+			"default": "Compare with context"
+		},
+		"heading": {
+			"type": "string",
+			"default": "Make the differences easy to see"
+		},
+		"headingLevel": {
+			"type": "number",
+			"enum": [ 2, 3, 4, 5 ],
+			"default": 2
+		},
+		"description": {
+			"type": "string",
+			"default": "Compare the details that change the decision, then hide everything the options have in common."
+		},
+		"optionOneLabel": {
+			"type": "string",
+			"default": "Starter"
+		},
+		"optionTwoLabel": {
+			"type": "string",
+			"default": "Growth"
+		},
+		"optionThreeLabel": {
+			"type": "string",
+			"default": "Scale"
+		},
+		"optionLabels": {
+			"type": "array",
+			"default": []
+		},
+		"featuredOptionIndex": {
+			"type": "number",
+			"default": -1
+		},
+		"featuredOption": {
+			"type": "string",
+			"enum": [ "none", "one", "two", "three" ],
+			"default": "two"
+		},
+		"enableDifferenceFilter": {
+			"type": "boolean",
+			"default": true
+		},
+		"filterLabel": {
+			"type": "string",
+			"default": "Show differences only"
+		},
+		"rows": {
+			"type": "array",
+			"default": [
+				{
+					"id": "best-for",
+					"feature": "Best for",
+					"values": [
+						"Focused teams",
+						"Growing teams",
+						"Complex organizations"
+					]
+				},
+				{
+					"id": "workspaces",
+					"feature": "Workspaces",
+					"values": [ "One", "Unlimited", "Custom" ]
+				},
+				{
+					"id": "reporting",
+					"feature": "Reporting",
+					"values": [ "Core", "Advanced", "Tailored" ]
+				},
+				{
+					"id": "security",
+					"feature": "Security baseline",
+					"values": [ "Included", "Included", "Included" ]
+				},
+				{
+					"id": "support",
+					"feature": "Support",
+					"values": [ "Email", "Priority", "Dedicated" ]
+				}
+			]
+		},
+		"accentColor": {
+			"type": "string",
+			"enum": [ "#b5472c", "#26547c", "#23613f", "#704264" ],
+			"default": "#26547c"
+		}
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false,
+		"interactivity": true,
+		"spacing": {
+			"margin": true,
+			"padding": true
+		}
+	},
+	"styles": [
+		{
+			"name": "paper",
+			"label": "Paper",
+			"isDefault": true
+		},
+		{
+			"name": "midnight",
+			"label": "Midnight"
+		}
+	],
+	"example": {
+		"viewportWidth": 1200
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+	"render": "file:./render.php",
+	"viewScriptModule": "file:./view.ts"
+}

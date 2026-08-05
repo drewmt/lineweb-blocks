@@ -1,0 +1,52 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "lineweb/readiness-checklist",
+	"version": "0.5.0",
+	"title": "Readiness Checklist",
+	"category": "lineweb",
+	"icon": "yes-alt",
+	"description": "A grouped, interactive readiness checklist with local progress and no tracking.",
+	"keywords": [ "checklist", "readiness", "onboarding", "requirements" ],
+	"textdomain": "lineweb-blocks",
+	"attributes": {
+		"eyebrow": { "type": "string", "default": "Prepare with confidence" },
+		"heading": {
+			"type": "string",
+			"default": "Check what is ready before you begin"
+		},
+		"headingLevel": { "type": "number", "enum": [ 2, 3, 4 ], "default": 2 },
+		"description": {
+			"type": "string",
+			"default": "Mark each item in your browser. Progress is not stored or submitted."
+		},
+		"progressLabel": { "type": "string", "default": "Readiness progress" },
+		"completeMessage": {
+			"type": "string",
+			"default": "All checklist items are complete."
+		},
+		"accentColor": {
+			"type": "string",
+			"enum": [ "#b5472c", "#26547c", "#23613f", "#704264" ],
+			"default": "#23613f"
+		}
+	},
+	"providesContext": { "lineweb-checklist/headingLevel": "headingLevel" },
+	"allowedBlocks": [ "lineweb/checklist-group" ],
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false,
+		"interactivity": true,
+		"spacing": { "margin": true, "padding": true }
+	},
+	"styles": [
+		{ "name": "paper", "label": "Paper", "isDefault": true },
+		{ "name": "midnight", "label": "Midnight" }
+	],
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+	"render": "file:./render.php",
+	"viewScriptModule": "file:./view.js"
+}

@@ -1,0 +1,147 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "lineweb/roi-calculator",
+  "version": "0.4.0",
+  "title": "ROI Calculator",
+  "category": "lineweb",
+  "icon": "chart-line",
+  "description": "An accessible return-on-investment estimator with editable assumptions and instant results.",
+  "keywords": [
+    "roi",
+    "calculator",
+    "value",
+    "return"
+  ],
+  "textdomain": "lineweb-blocks",
+  "attributes": {
+    "eyebrow": {
+      "type": "string",
+      "default": "Model the value"
+    },
+    "heading": {
+      "type": "string",
+      "default": "Estimate the return before you decide"
+    },
+    "headingLevel": {
+      "type": "number",
+      "enum": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "default": 2
+    },
+    "description": {
+      "type": "string",
+      "default": "Change the assumptions to model cost, value, net return, and estimated payback over time."
+    },
+    "monthlyCost": {
+      "type": "number",
+      "default": 2500
+    },
+    "monthlyValue": {
+      "type": "number",
+      "default": 4200
+    },
+    "setupCost": {
+      "type": "number",
+      "default": 3000
+    },
+    "months": {
+      "type": "number",
+      "default": 12
+    },
+    "currencySymbol": {
+      "type": "string",
+      "default": "€"
+    },
+    "currencyPosition": {
+      "type": "string",
+      "enum": [
+        "before",
+        "after"
+      ],
+      "default": "before"
+    },
+    "monthlyCostLabel": {
+      "type": "string",
+      "default": "Monthly cost"
+    },
+    "monthlyValueLabel": {
+      "type": "string",
+      "default": "Monthly value created"
+    },
+    "setupCostLabel": {
+      "type": "string",
+      "default": "One-time cost"
+    },
+    "monthsInputLabel": {
+      "type": "string",
+      "default": "Time horizon in months"
+    },
+    "roiResultLabel": {
+      "type": "string",
+      "default": "Estimated ROI"
+    },
+    "totalCostLabel": {
+      "type": "string",
+      "default": "Total investment"
+    },
+    "netReturnLabel": {
+      "type": "string",
+      "default": "Net return"
+    },
+    "paybackLabel": {
+      "type": "string",
+      "default": "Estimated payback"
+    },
+    "disclaimer": {
+      "type": "string",
+      "default": "Illustrative estimate only. Validate assumptions against your actual costs, attribution, and measurement period."
+    },
+    "accentColor": {
+      "type": "string",
+      "enum": [
+        "#b5472c",
+        "#26547c",
+        "#23613f",
+        "#704264"
+      ],
+      "default": "#23613f"
+    }
+  },
+  "supports": {
+    "align": [
+      "wide",
+      "full"
+    ],
+    "anchor": true,
+    "html": false,
+    "interactivity": true,
+    "spacing": {
+      "margin": true,
+      "padding": true
+    }
+  },
+  "styles": [
+    {
+      "name": "paper",
+      "label": "Paper",
+      "isDefault": true
+    },
+    {
+      "name": "midnight",
+      "label": "Midnight"
+    }
+  ],
+  "example": {
+    "viewportWidth": 1200
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php",
+  "viewScriptModule": "file:./view.js"
+}

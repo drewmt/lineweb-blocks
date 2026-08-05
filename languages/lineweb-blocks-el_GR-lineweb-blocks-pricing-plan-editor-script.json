@@ -1,0 +1,65 @@
+{
+  "translation-revision-date": "2026-08-05 00:00+0000",
+  "generator": "Lineweb reviewed localization map",
+  "domain": "messages",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "messages",
+        "plural-forms": "nplurals=2; plural=(n != 1);",
+        "lang": "el_GR"
+      },
+      "Annual billing saves %s compared with 12 monthly payments.": [
+        "Η ετήσια χρέωση εξοικονομεί %s σε σύγκριση με 12 μηνιαίες πληρωμές."
+      ],
+      "CTA label": [
+        "Ετικέτα CTA"
+      ],
+      "Mark as recommended": [
+        "Σήμανση ως προτεινόμενο"
+      ],
+      "Recommended": [
+        "Προτεινόμενο"
+      ],
+      "Plan pricing": [
+        "Τιμολόγηση πακέτου"
+      ],
+      "Monthly price": [
+        "Μηνιαία τιμή"
+      ],
+      "Use a number or short text such as “Custom”.": [
+        "Χρησιμοποιήστε έναν αριθμό ή σύντομο κείμενο, όπως «Προσαρμοσμένο»."
+      ],
+      "Annual price": [
+        "Ετήσια τιμή"
+      ],
+      "Recommendation": [
+        "Πρόταση"
+      ],
+      "Feature this plan": [
+        "Ανάδειξη αυτού του πακέτου"
+      ],
+      "Featured label": [
+        "Ετικέτα ανάδειξης"
+      ],
+      "Billing destinations": [
+        "Προορισμοί χρέωσης"
+      ],
+      "Destination URL": [
+        "URL προορισμού"
+      ],
+      "Monthly destination URL": [
+        "URL προορισμού μηνιαίας χρέωσης"
+      ],
+      "Annual destination URL": [
+        "URL προορισμού ετήσιας χρέωσης"
+      ],
+      "Plan name": [
+        "Όνομα πακέτου"
+      ],
+      "Who is this plan for?": [
+        "Σε ποιον απευθύνεται αυτό το πακέτο;"
+      ]
+    }
+  }
+}

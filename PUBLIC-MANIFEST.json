@@ -1,0 +1,913 @@
+{
+  "plugin": "lineweb-blocks",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "21bb46f943030831bcb6cd25f71b1daa5733c849bf79bf239967287864c1b458"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "a8941d453ceea655e0474d0fd891483776686131eecb9a5286cdd476055938eb"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "e8aa9b9f83a05d23356b4b5430549340ddafc0ec5d1edecd21d3d15d4e337180"
+    },
+    {
+      "path": "README.md",
+      "sha256": "d1376e328ba55327e7d96fbd333fec507b2833896e5f44e696e09ef5f6b88b94"
+    },
+    {
+      "path": "SECURITY.md",
+      "sha256": "1291a31817a01e93ba442c668d1daa71e3e961624a0e5b19b356e4310f5af972"
+    },
+    {
+      "path": "SUPPORT.md",
+      "sha256": "9be0c8063aa5321fbcb67a4ec7c74e543755bc0ba8442a635de10d043428cd6d"
+    },
+    {
+      "path": "assets/admin.css",
+      "sha256": "24296b5a39dd2d7b263ba92479089ae007273d2a5251e66b89e3202491c49afc"
+    },
+    {
+      "path": "assets/lineweb-logo.png",
+      "sha256": "0aa0e744e33029b30875eba73f4cb3b6eeb8a46230ba0e5873fe071171e38a4f"
+    },
+    {
+      "path": "build/blocks-manifest.php",
+      "sha256": "a8dd1ab3464c76340294065f4f8978d4a40850c66dd0898a26358e0fdae5ff33"
+    },
+    {
+      "path": "build/checklist-group/block.json",
+      "sha256": "8d14ca796dcd7b33ed70863c8f16e0939440aa1907a97b203fd42feee6296ea3"
+    },
+    {
+      "path": "build/checklist-group/index-rtl.css",
+      "sha256": "13d0759e9ee500880c50a4e76ca5616cb4ae2ded8053aa33f8cd5f42c1df70c0"
+    },
+    {
+      "path": "build/checklist-group/index.asset.php",
+      "sha256": "1de7b92183301cf03897625367eab31dc7a5f0c1cca3400c74e59506765b746a"
+    },
+    {
+      "path": "build/checklist-group/index.css",
+      "sha256": "13d0759e9ee500880c50a4e76ca5616cb4ae2ded8053aa33f8cd5f42c1df70c0"
+    },
+    {
+      "path": "build/checklist-group/index.js",
+      "sha256": "37c9b48f1f272cbfb785da2c41e7312f95a3dcab47914979ad40afabe6b34577"
+    },
+    {
+      "path": "build/checklist-group/render.php",
+      "sha256": "e9db4f1db296a63f44c62fd383b5922e315076a78c8694f641e2a557f0fb4f1a"
+    },
+    {
+      "path": "build/checklist-group/style-index-rtl.css",
+      "sha256": "3b65482ad10cdd9e4d1e0659dfc5d3f5fb64043a27f9ea672d5bdb989f063e78"
+    },
+    {
+      "path": "build/checklist-group/style-index.css",
+      "sha256": "3b65482ad10cdd9e4d1e0659dfc5d3f5fb64043a27f9ea672d5bdb989f063e78"
+    },
+    {
+      "path": "build/checklist-item/block.json",
+      "sha256": "8048eb30829e5e11db24b933ee7b19745fc8cb38dde8a74aa703682482b05108"
+    },
+    {
+      "path": "build/checklist-item/index-rtl.css",
+      "sha256": "507506528d0e040f726cfc12800423666927f10066635f20de5ca3a2280b1a7e"
+    },
+    {
+      "path": "build/checklist-item/index.asset.php",
+      "sha256": "e140fd85dd16381be9fbc45e1abebeb93941591527719f0f0d741b04ebb984d7"
+    },
+    {
+      "path": "build/checklist-item/index.css",
+      "sha256": "507506528d0e040f726cfc12800423666927f10066635f20de5ca3a2280b1a7e"
+    },
+    {
+      "path": "build/checklist-item/index.js",
+      "sha256": "0f561cdf353c84858790b334dedbaf98a67ba16def8e704d0d4bda67a266a199"
+    },
+    {
+      "path": "build/checklist-item/render.php",
+      "sha256": "33e6dcb770e0b56aff04d0f46d211592ad5aace929d18297892576f8250fabeb"
+    },
+    {
+      "path": "build/checklist-item/style-index-rtl.css",
+      "sha256": "4e7e747596d33c4dafd9a144a41782ee22b68606fbe5c51aef04a2a1b1835a7a"
+    },
+    {
+      "path": "build/checklist-item/style-index.css",
+      "sha256": "593a51406293d78eda5e33efd91e06ba53e9890206d3763b8413c91a27eeb5d8"
+    },
+    {
+      "path": "build/cost-estimator/block.json",
+      "sha256": "78502fa5572dc45869a6915c72419c430e4b4be873464c2daba0ce89e6430d37"
+    },
+    {
+      "path": "build/cost-estimator/index-rtl.css",
+      "sha256": "61c30cacd4be702a47995b99054fdf41cbbaab594700315ac396d43fb85679fa"
+    },
+    {
+      "path": "build/cost-estimator/index.asset.php",
+      "sha256": "8595539fc1f3ceaf2fd8178ec402d4110efe1399b183a160208ad6ea51f2e9cb"
+    },
+    {
+      "path": "build/cost-estimator/index.css",
+      "sha256": "61c30cacd4be702a47995b99054fdf41cbbaab594700315ac396d43fb85679fa"
+    },
+    {
+      "path": "build/cost-estimator/index.js",
+      "sha256": "e8bf4f6b95eb73f52b2d5b10d64c6438c5a29048392dd95723dcb0f591065aa2"
+    },
+    {
+      "path": "build/cost-estimator/render.php",
+      "sha256": "58d993c632593c4801140472bf0126894d6e08b230bdfe609097a1fa3d94a84d"
+    },
+    {
+      "path": "build/cost-estimator/style-index-rtl.css",
+      "sha256": "ea54b25ebe38d7d067b76dd0531779f8079b95812db772b6fac535505ad5416c"
+    },
+    {
+      "path": "build/cost-estimator/style-index.css",
+      "sha256": "ea54b25ebe38d7d067b76dd0531779f8079b95812db772b6fac535505ad5416c"
+    },
+    {
+      "path": "build/cost-estimator/view.asset.php",
+      "sha256": "c3cb28d5282baa8a82611ef8845442b43ff8c3b1fcab100391fd507e109495b3"
+    },
+    {
+      "path": "build/cost-estimator/view.js",
+      "sha256": "6743abda9c318e5b8f16623287d0f447d5a1ca27c96501f337ea7cf4d2e1dff8"
+    },
+    {
+      "path": "build/cost-item/block.json",
+      "sha256": "790e3b9061996af6a60c199ffbe84151c8a4969a751277b4b2a38c8d21f81350"
+    },
+    {
+      "path": "build/cost-item/index-rtl.css",
+      "sha256": "ac82a635776a250099a80ceb4ada198bcfff4fcefd3d65ac114a27150612fbbb"
+    },
+    {
+      "path": "build/cost-item/index.asset.php",
+      "sha256": "ebf3a7e85fecb3ee25b2aa2a9930034123470958167a2a1c05b008cc63b6b0e0"
+    },
+    {
+      "path": "build/cost-item/index.css",
+      "sha256": "ac82a635776a250099a80ceb4ada198bcfff4fcefd3d65ac114a27150612fbbb"
+    },
+    {
+      "path": "build/cost-item/index.js",
+      "sha256": "671e9bac3229b8a4e75cdfdd7c3a167af5753c95810f71993fe57b95d9507583"
+    },
+    {
+      "path": "build/cost-item/render.php",
+      "sha256": "14b8f28689394a43f6726f7cc42d105b057c4f9f68b2e0e8af90b0671fd1fd77"
+    },
+    {
+      "path": "build/cost-item/style-index-rtl.css",
+      "sha256": "ccb567862a3c0244b03df2ffb0b70351c8787d0d22918b8d7d3efbe0f4a62394"
+    },
+    {
+      "path": "build/cost-item/style-index.css",
+      "sha256": "ccb567862a3c0244b03df2ffb0b70351c8787d0d22918b8d7d3efbe0f4a62394"
+    },
+    {
+      "path": "build/decision-matrix/block.json",
+      "sha256": "6fd571f618827ed341ea91ff7e860000a5794d012c6799f85bdf068e92af1c59"
+    },
+    {
+      "path": "build/decision-matrix/index-rtl.css",
+      "sha256": "d9f074d47f0e72e241f64fed8058c288128a63c3950f1d39e4b344cfcd9b6368"
+    },
+    {
+      "path": "build/decision-matrix/index.asset.php",
+      "sha256": "6f3a4ac97db21418e4eb758580013ea81317c76d5356e473382c2c96a3f3a138"
+    },
+    {
+      "path": "build/decision-matrix/index.css",
+      "sha256": "d9f074d47f0e72e241f64fed8058c288128a63c3950f1d39e4b344cfcd9b6368"
+    },
+    {
+      "path": "build/decision-matrix/index.js",
+      "sha256": "0249c12d6efdc46a61e0c973d9f9cebac60dd7c904b871a8b3a2f63617495148"
+    },
+    {
+      "path": "build/decision-matrix/render.php",
+      "sha256": "e02852ed8bb03d6693a88deb2d891fe792d31780c3b2f8c36828ef417f029750"
+    },
+    {
+      "path": "build/decision-matrix/style-index-rtl.css",
+      "sha256": "10a6a9737e8bc3f4264e9231e1a50b915e98f373e1c55f3e138cfce5f8731fc7"
+    },
+    {
+      "path": "build/decision-matrix/style-index.css",
+      "sha256": "596d946fcbe4add6cdcb743c9f65b284146a985b4e8f43dd6cd2dad5e33b8b9b"
+    },
+    {
+      "path": "build/decision-matrix/view.asset.php",
+      "sha256": "727d34b5dfc6145e7f4e8b4fe4fe99e59d338e0ad42643d807e47bf24471e418"
+    },
+    {
+      "path": "build/decision-matrix/view.js",
+      "sha256": "6a17c8154c45db55453a06bae7136d2f6881c4b92d53b9b2de51c58fa6e56d38"
+    },
+    {
+      "path": "build/evidence-board/block.json",
+      "sha256": "8f3c35dbd47c37723997d8b0ee076f7753267fbb02518b294e9afeae33f6185d"
+    },
+    {
+      "path": "build/evidence-board/index-rtl.css",
+      "sha256": "b57b5953ee7a60a0b6a3913b4530922b48b21bd0e2d7856adc9f0042ead3c39b"
+    },
+    {
+      "path": "build/evidence-board/index.asset.php",
+      "sha256": "899c8350fa9731cb483619b6bfc213deeeab8052432b7a13a75bb67c44f05f9a"
+    },
+    {
+      "path": "build/evidence-board/index.css",
+      "sha256": "b57b5953ee7a60a0b6a3913b4530922b48b21bd0e2d7856adc9f0042ead3c39b"
+    },
+    {
+      "path": "build/evidence-board/index.js",
+      "sha256": "d83c0f3418145f413106ae0d8473fe499211c8b9084bb2f0ed817201279acb26"
+    },
+    {
+      "path": "build/evidence-board/render.php",
+      "sha256": "45df4097ecf81048b5d9064acdcc509497b13d62b180052eb380d55573643c82"
+    },
+    {
+      "path": "build/evidence-board/style-index-rtl.css",
+      "sha256": "d831842af14797d6f09201d74cfe9467bf1630fdf5b14b1b4d119071bbaa5bdb"
+    },
+    {
+      "path": "build/evidence-board/style-index.css",
+      "sha256": "d831842af14797d6f09201d74cfe9467bf1630fdf5b14b1b4d119071bbaa5bdb"
+    },
+    {
+      "path": "build/evidence-item/block.json",
+      "sha256": "71c35241f3809e5e9722b4b869abc5df876e3c70173d9fb821ccef0f6838cf88"
+    },
+    {
+      "path": "build/evidence-item/index-rtl.css",
+      "sha256": "cdd8c333ed8ce5341d20030d09870d7c4e1204430a8a51c3debd3fa7743db0aa"
+    },
+    {
+      "path": "build/evidence-item/index.asset.php",
+      "sha256": "054aca321929f3f9dda474088fb2df13c59f83608696840422083a5d31517a9b"
+    },
+    {
+      "path": "build/evidence-item/index.css",
+      "sha256": "cdd8c333ed8ce5341d20030d09870d7c4e1204430a8a51c3debd3fa7743db0aa"
+    },
+    {
+      "path": "build/evidence-item/index.js",
+      "sha256": "56fcbc19519c4fdce0d3fe9af5688f6538b201858dbfe1f60e654c668082d8cd"
+    },
+    {
+      "path": "build/evidence-item/render.php",
+      "sha256": "c24ac0d68557e6c8c25ce972d413760998e36725337c89bb2e3b63dd74d00ff4"
+    },
+    {
+      "path": "build/pricing-plan/block.json",
+      "sha256": "1946ca7f936adc7560a981c755cccdcb0e997ac78a2a3a1b987904ff169b29dc"
+    },
+    {
+      "path": "build/pricing-plan/index-rtl.css",
+      "sha256": "94e9610f4076ba2f969340c2b545a000e03fec959c7145fb524926c802af774b"
+    },
+    {
+      "path": "build/pricing-plan/index.asset.php",
+      "sha256": "d6df168fc5c744023ce1ea8357aea700b72697e87b803c1e2379dd6a2c387ef1"
+    },
+    {
+      "path": "build/pricing-plan/index.css",
+      "sha256": "94e9610f4076ba2f969340c2b545a000e03fec959c7145fb524926c802af774b"
+    },
+    {
+      "path": "build/pricing-plan/index.js",
+      "sha256": "60e372eda7309f12efc38dccbad1b65cf1b144c6cdae424a4541b9b8cbba9d6c"
+    },
+    {
+      "path": "build/pricing-plan/render.php",
+      "sha256": "76bddfeeca489f558fad9004bde1c9a1634c9ed301d91548e3c76eb7c3b53881"
+    },
+    {
+      "path": "build/pricing-table/block.json",
+      "sha256": "3b650ad41b1aa5036ca688a6272eb5a79da789df188fee3a7566c41326fab078"
+    },
+    {
+      "path": "build/pricing-table/index-rtl.css",
+      "sha256": "ef9368952c253a07c9045064af1131321f9c5973061ab6d28461f4bd8b103af2"
+    },
+    {
+      "path": "build/pricing-table/index.asset.php",
+      "sha256": "bcf10b155535b07257e9b66547f7b8396e2266d2463302284572dc7c3c493bc9"
+    },
+    {
+      "path": "build/pricing-table/index.css",
+      "sha256": "ef9368952c253a07c9045064af1131321f9c5973061ab6d28461f4bd8b103af2"
+    },
+    {
+      "path": "build/pricing-table/index.js",
+      "sha256": "606e93753ed00df71a87bef546aa02879f58ceec69c3918d1049a3195bccf243"
+    },
+    {
+      "path": "build/pricing-table/render.php",
+      "sha256": "91b7a2a7d6693fad9d0154eb8cc62dbb6117b3a3d182c12b5e631e0f026a3f9b"
+    },
+    {
+      "path": "build/pricing-table/style-index-rtl.css",
+      "sha256": "522e9118b9476b3a790ba11988896b41b250efed9fd7e9c232cb6e97b506b45e"
+    },
+    {
+      "path": "build/pricing-table/style-index.css",
+      "sha256": "bae16c5db0a7163eb24b148baef5876ecf2768071aae50c0089e39a3e61ea9df"
+    },
+    {
+      "path": "build/pricing-table/view.asset.php",
+      "sha256": "425361ffadc2b142d183677568b8a1285f4209038951d8da5cab82b3f0a7f045"
+    },
+    {
+      "path": "build/pricing-table/view.js",
+      "sha256": "3dcd6aa33e7201e71a47b3d613cf63e969e560a4779a0bf8f35fbe5b6e856266"
+    },
+    {
+      "path": "build/readiness-checklist/block.json",
+      "sha256": "ee5797fb7ea3a3a6c68de388f0361af1695fe99309ebad8e28a335ff097aadf3"
+    },
+    {
+      "path": "build/readiness-checklist/index-rtl.css",
+      "sha256": "4d62145ab7905ee7260e67a44b77457714dac0e90e4677b1ac3f95399408be72"
+    },
+    {
+      "path": "build/readiness-checklist/index.asset.php",
+      "sha256": "68e6703ebf209cba5348f7e1459f65a3a29add8a7f8b28144abf4e12635c6f42"
+    },
+    {
+      "path": "build/readiness-checklist/index.css",
+      "sha256": "4d62145ab7905ee7260e67a44b77457714dac0e90e4677b1ac3f95399408be72"
+    },
+    {
+      "path": "build/readiness-checklist/index.js",
+      "sha256": "a02d2d6058c2d0fcf628e7c66a3bdfaa3a8a2291e4818c3b65ec4919118b2fdc"
+    },
+    {
+      "path": "build/readiness-checklist/render.php",
+      "sha256": "cb6576982b6c77a45f1e5cb93beeb74ceb705be3e29928d8021a178b2b685e2f"
+    },
+    {
+      "path": "build/readiness-checklist/style-index-rtl.css",
+      "sha256": "9a16801905410ab0253c04e6dee9717066f4657d07aca37766ade67e8939e8cf"
+    },
+    {
+      "path": "build/readiness-checklist/style-index.css",
+      "sha256": "9a16801905410ab0253c04e6dee9717066f4657d07aca37766ade67e8939e8cf"
+    },
+    {
+      "path": "build/readiness-checklist/view.asset.php",
+      "sha256": "e205d2ab3696c444a11275eeca3963204590d8fb1f834e312e00e7249d74055d"
+    },
+    {
+      "path": "build/readiness-checklist/view.js",
+      "sha256": "506412837494659e6ddf7a34df36b0d70a2af82482d69a73eea34bbbdc9a8f56"
+    },
+    {
+      "path": "build/roi-calculator/block.json",
+      "sha256": "e1a8060f371c676a9d8168f329fb99ce5a5608ebf100ffda6e78a677749e9810"
+    },
+    {
+      "path": "build/roi-calculator/index-rtl.css",
+      "sha256": "b2f97284d837bd6b7e6ef4aa57c0801fb6e1cf537b687d66510780e748173201"
+    },
+    {
+      "path": "build/roi-calculator/index.asset.php",
+      "sha256": "972992fdb9c23dccb3cd45f78125313a5b8ea420ea07bf3d9c57d0dc5c7198f5"
+    },
+    {
+      "path": "build/roi-calculator/index.css",
+      "sha256": "b2f97284d837bd6b7e6ef4aa57c0801fb6e1cf537b687d66510780e748173201"
+    },
+    {
+      "path": "build/roi-calculator/index.js",
+      "sha256": "6dfb211376b5ed78bfb13c59284b14d4529c90cd486fe678b5092eca3dc9fedc"
+    },
+    {
+      "path": "build/roi-calculator/render.php",
+      "sha256": "7b2dc038c8fd01da34fe5df5c714fe4bd0dd5d970d71543e86f625e69b5eba30"
+    },
+    {
+      "path": "build/roi-calculator/style-index-rtl.css",
+      "sha256": "e768449d91d20fff84788195e3b75953cef32d171978e4b457e56b8d849177fd"
+    },
+    {
+      "path": "build/roi-calculator/style-index.css",
+      "sha256": "e768449d91d20fff84788195e3b75953cef32d171978e4b457e56b8d849177fd"
+    },
+    {
+      "path": "build/roi-calculator/view.asset.php",
+      "sha256": "cbcaeef0aea246f8797b15d5fa5b7abe29fa3621fb9aae7d64c8c8a679bd0a00"
+    },
+    {
+      "path": "build/roi-calculator/view.js",
+      "sha256": "fc300c54a3c55894e15223c278e6151fe1f007810cb50f4f5bf5212609f0c38f"
+    },
+    {
+      "path": "includes/admin-page.php",
+      "sha256": "34b7d16d99359458266495c1ae565da9c97f61b4ab079908610d3ffc901bcf01"
+    },
+    {
+      "path": "includes/block-helpers.php",
+      "sha256": "b639bc94678b021aecbf787f82450a59960bb35152a8ceaa182e30c85bd7ef1e"
+    },
+    {
+      "path": "includes/patterns.php",
+      "sha256": "1782224bf84b66cfa15a66d6f214926356f5696661e7c5ba7e3e767d6f279ac7"
+    },
+    {
+      "path": "languages/lineweb-blocks-el_GR-lineweb-blocks-checklist-group-editor-script.json",
+      "sha256": "a88f885d348f5980a982f016e4b7561b5d5324053ee65a49d9fe75f3656f8a61"
+    },
+    {
+      "path": "languages/lineweb-blocks-el_GR-lineweb-blocks-checklist-item-editor-script.json",
+      "sha256": "b7a84ba59a78a3a2c7267038091d9f68bca9a79dabef1908f51f1d6dec286168"
+    },
+    {
+      "path": "languages/lineweb-blocks-el_GR-lineweb-blocks-cost-estimator-editor-script.json",
+      "sha256": "74ccb40f82dbd9fac9a87afaaab36d0cbe9e5f9ce39b226fd969e43086d728a9"
+    },
+    {
+      "path": "languages/lineweb-blocks-el_GR-lineweb-blocks-cost-item-editor-script.json",
+      "sha256": "63c7a2c544ce810d936f2a449828b923d1e490f14ed6e7f4188f25dd715f1528"
+    },
+    {
+      "path": "languages/lineweb-blocks-el_GR-lineweb-blocks-decision-matrix-editor-script.json",
+      "sha256": "aa925aed149ca3142f8a6a17917b427f1b0f9cb5616d6f7d41b3f68d39d9d7c9"
+    },
+    {
+      "path": "languages/lineweb-blocks-el_GR-lineweb-blocks-evidence-board-editor-script.json",
+      "sha256": "6c1a401d2ee488c12267262142b7e2c0ab5634598506fcb9245d794e53e04c19"
+    },
+    {
+      "path": "languages/lineweb-blocks-el_GR-lineweb-blocks-evidence-item-editor-script.json",
+      "sha256": "ed10ed9c631482c8058a70ddcef18bff830ca09c1d5ab09575bbaafdf602244d"
+    },
+    {
+      "path": "languages/lineweb-blocks-el_GR-lineweb-blocks-pricing-plan-editor-script.json",
+      "sha256": "5bded87ef825a42fa0ee7b160946e6e06d7c15a66d8c707bb8c66feff89896c8"
+    },
+    {
+      "path": "languages/lineweb-blocks-el_GR-lineweb-blocks-pricing-table-editor-script.json",
+      "sha256": "99e3494040b5338b0c025851baaad11a77bb2ca92326a91c4d1524266e0d006d"
+    },
+    {
+      "path": "languages/lineweb-blocks-el_GR-lineweb-blocks-readiness-checklist-editor-script.json",
+      "sha256": "287a5d57ba632c7ce549f2aac1ef42f921e3eb4997b72f2e2d870c956086bfbc"
+    },
+    {
+      "path": "languages/lineweb-blocks-el_GR-lineweb-blocks-roi-calculator-editor-script.json",
+      "sha256": "4795da23057b16fbe787fc4443f24bfacc8f6e933cd9a7325853cfcc818497ff"
+    },
+    {
+      "path": "languages/lineweb-blocks-el_GR.mo",
+      "sha256": "1255d75b19b8719b255f3a0767aa8b4ef8c63f558681264df47bcf5ede6ca6c9"
+    },
+    {
+      "path": "languages/lineweb-blocks-el_GR.po",
+      "sha256": "12eb18ab4f9b4975d517438a10cbb3ff371d694ffb2db21680744bea73935438"
+    },
+    {
+      "path": "languages/lineweb-blocks.pot",
+      "sha256": "04a3f3086ca632a5a52993d8223cb1e5e89631f1a2c4f17bb08da8a45aac8913"
+    },
+    {
+      "path": "lineweb-blocks.php",
+      "sha256": "02b90058921561fb636feabb26be7f152da18c813c02aa562fef91ab391f3e00"
+    },
+    {
+      "path": "package.json",
+      "sha256": "96db9af9c91898a2aa88af5469c27901f79081f6c980bfba33c626f043421a00"
+    },
+    {
+      "path": "playwright.config.ts",
+      "sha256": "013acfb61d25e60058130812030ce2478945263e6a2d0675d5773d735690dafc"
+    },
+    {
+      "path": "readme.txt",
+      "sha256": "e60afac98ab8a3b0e4677a76941a2a991645ad13667ff1cd1440a026d71b7f35"
+    },
+    {
+      "path": "specs/admin-page.spec.ts",
+      "sha256": "f8ca6c0e2327000fcd6a8a7dc2c65a8dba2704e43ba2d84102e4ac168cc9fd74"
+    },
+    {
+      "path": "specs/pricing.spec.ts",
+      "sha256": "277ec71e496a10fd703f548963cc262064693b85cdba44e99145924f9bf16834"
+    },
+    {
+      "path": "specs/suite.spec.ts",
+      "sha256": "d3240a7b5d5c9c849356cf3a99a6d5339b0af6c21d7e22fc25bb7f6266c72e14"
+    },
+    {
+      "path": "src/checklist-group/block.json",
+      "sha256": "4c32b3ce7b33e8049b704216d43370ead91fae0fc45d338221926c472392e3e3"
+    },
+    {
+      "path": "src/checklist-group/edit.js",
+      "sha256": "0942d7062339fcb38465f613a2da566a593606431fed5f1170fca44a2dd7d62f"
+    },
+    {
+      "path": "src/checklist-group/editor.scss",
+      "sha256": "50f67c19558057e8ad6b70a1557d6c95b536a67019f7185a1370fe3042e7487e"
+    },
+    {
+      "path": "src/checklist-group/index.js",
+      "sha256": "57f2b6c20e2b18cfc7afe477307d261d28320ff84356b5f6666702f046725958"
+    },
+    {
+      "path": "src/checklist-group/render.php",
+      "sha256": "e9db4f1db296a63f44c62fd383b5922e315076a78c8694f641e2a557f0fb4f1a"
+    },
+    {
+      "path": "src/checklist-group/save.js",
+      "sha256": "e25500382eb69ed7080e36291d7d1d55fade9776302da2b36fc9ee6cffd46e06"
+    },
+    {
+      "path": "src/checklist-group/style.scss",
+      "sha256": "1f3ed190c253663f279f082543f670a520798c10a245c446bbcbcddd1cac43a5"
+    },
+    {
+      "path": "src/checklist-item/block.json",
+      "sha256": "a53e6a84655544c866bf87f1add7eea907bfe5e8d17e0f19c3c17b2760e9a26b"
+    },
+    {
+      "path": "src/checklist-item/edit.js",
+      "sha256": "d8e0b2a2fcec3dfdf23b2435d4c0e39549d0276513a005ae87e85cdd6a462bb0"
+    },
+    {
+      "path": "src/checklist-item/editor.scss",
+      "sha256": "42fea6a129eaf41209c72374547e0630016f8b658ca5bfd0fce4a4b25a5129a4"
+    },
+    {
+      "path": "src/checklist-item/index.js",
+      "sha256": "523ab51f8dcb8c7814dec3bc08fd9519a1d894c7391b3f13f1de82c46fd56765"
+    },
+    {
+      "path": "src/checklist-item/render.php",
+      "sha256": "33e6dcb770e0b56aff04d0f46d211592ad5aace929d18297892576f8250fabeb"
+    },
+    {
+      "path": "src/checklist-item/style.scss",
+      "sha256": "b370afa9c8fb41129a819d0c9325dc6f82f4f81ed7b6fe73f012ea27871dc4e3"
+    },
+    {
+      "path": "src/cost-estimator/block.json",
+      "sha256": "688e913d82c5b3a4d85f0b4aaafbe281665443c420965a42204bf7239a9d93e0"
+    },
+    {
+      "path": "src/cost-estimator/edit.js",
+      "sha256": "8ee3766fe087e37bbb85a7035866e7a69a9a6e332ad97fc4ec2606b6f5d068ce"
+    },
+    {
+      "path": "src/cost-estimator/editor.scss",
+      "sha256": "c37177d3b566260305085f779164257cdcfc28eeaebe0ef5348157c8779baabf"
+    },
+    {
+      "path": "src/cost-estimator/index.js",
+      "sha256": "0ecbad57d2025b0c093fa16bad3c793f79d0e6b5a2199205365ba7de43e7b6fc"
+    },
+    {
+      "path": "src/cost-estimator/render.php",
+      "sha256": "58d993c632593c4801140472bf0126894d6e08b230bdfe609097a1fa3d94a84d"
+    },
+    {
+      "path": "src/cost-estimator/save.js",
+      "sha256": "e25500382eb69ed7080e36291d7d1d55fade9776302da2b36fc9ee6cffd46e06"
+    },
+    {
+      "path": "src/cost-estimator/style.scss",
+      "sha256": "a11c7171ac5caddfbbf64c880e34acc6e463c7c9856244d797f9d55394a687cb"
+    },
+    {
+      "path": "src/cost-estimator/view.js",
+      "sha256": "4dedcaaeab47e548b3593e8135ba756c8a26c98752c2a196ae1039a9e5af39e7"
+    },
+    {
+      "path": "src/cost-item/block.json",
+      "sha256": "65d8f884a518aa21b3d4d86cef3162f82dbc2db0503354600ce5054ea25de6b0"
+    },
+    {
+      "path": "src/cost-item/edit.js",
+      "sha256": "1ef16d7ba5d8175a7311037568bdcc6d1ee375c88bd0b53eb637a2904a37b5b3"
+    },
+    {
+      "path": "src/cost-item/editor.scss",
+      "sha256": "cbed7226cbfc8fbc1a7b57cb51f981377f71c17eb70d2b33d4a5e5ecde57a27f"
+    },
+    {
+      "path": "src/cost-item/index.js",
+      "sha256": "523ab51f8dcb8c7814dec3bc08fd9519a1d894c7391b3f13f1de82c46fd56765"
+    },
+    {
+      "path": "src/cost-item/render.php",
+      "sha256": "14b8f28689394a43f6726f7cc42d105b057c4f9f68b2e0e8af90b0671fd1fd77"
+    },
+    {
+      "path": "src/cost-item/style.scss",
+      "sha256": "4be335c62173168bf976189d6b9aae619d77e7bef9c876b00c9d75551fb8bbaf"
+    },
+    {
+      "path": "src/decision-matrix/block.json",
+      "sha256": "59ec25c9573388fbbdfc92610fdc6d1901104a020e38d56ff45b7942319bc2d8"
+    },
+    {
+      "path": "src/decision-matrix/edit.js",
+      "sha256": "69bcbec5924030e67bb4bd85769c88ae46fa03a7365fbdfa05aee3bc0cddb0f1"
+    },
+    {
+      "path": "src/decision-matrix/editor.scss",
+      "sha256": "a54055e739387aacc704253a836d61711bf81a78d404c9a57e0d6346208abf75"
+    },
+    {
+      "path": "src/decision-matrix/index.js",
+      "sha256": "f03d2f0262b546672bc507b17ba1d73ec5f3ef155ca0b6351f7e35d7392bbc9b"
+    },
+    {
+      "path": "src/decision-matrix/render.php",
+      "sha256": "e02852ed8bb03d6693a88deb2d891fe792d31780c3b2f8c36828ef417f029750"
+    },
+    {
+      "path": "src/decision-matrix/style.scss",
+      "sha256": "bfbf0253bb9d7493a23c5625d752af728ec42a1e0d5b862f5d7a0a1895788c47"
+    },
+    {
+      "path": "src/decision-matrix/view.ts",
+      "sha256": "2cee81632431c87c63ccafa5a766d4c19a7a044941cf9a99f554be571802a939"
+    },
+    {
+      "path": "src/evidence-board/block.json",
+      "sha256": "92232b9bbe36f099d24ffbfde8228b8502a1870fea3568fc65ae9114853c49f3"
+    },
+    {
+      "path": "src/evidence-board/edit.js",
+      "sha256": "418abdfe503194dbb429b953f3c23a166b238df6659f899238a167b2f2960c49"
+    },
+    {
+      "path": "src/evidence-board/editor.scss",
+      "sha256": "0c5cb9da2a3fbdddb0458a6365016bb2fe11d6f182e49af9f078f9a1842c59da"
+    },
+    {
+      "path": "src/evidence-board/index.js",
+      "sha256": "1df2daa785868325d6cb2ea7717984c69c3ab0677fff4f77497ba57fe6b9e385"
+    },
+    {
+      "path": "src/evidence-board/render.php",
+      "sha256": "45df4097ecf81048b5d9064acdcc509497b13d62b180052eb380d55573643c82"
+    },
+    {
+      "path": "src/evidence-board/save.js",
+      "sha256": "e25500382eb69ed7080e36291d7d1d55fade9776302da2b36fc9ee6cffd46e06"
+    },
+    {
+      "path": "src/evidence-board/style.scss",
+      "sha256": "ff85db85dffaeea9bbd3b0a00d56c5888a9675be00a724c6989bdbb2a040ff3a"
+    },
+    {
+      "path": "src/evidence-item/block.json",
+      "sha256": "306429100b4b2ba4a375b6e0b9ea5121084ab67d0fa3a3be7b0d45d5ae27cb12"
+    },
+    {
+      "path": "src/evidence-item/edit.js",
+      "sha256": "6697ad28c741bee57fded622aa1dd618d79aa340166a720f6d74c1f2f51be1e1"
+    },
+    {
+      "path": "src/evidence-item/editor.scss",
+      "sha256": "c739558c9853fec200c6f315f85b5ec153b0a8f82024d4e69b7513b1ab878f51"
+    },
+    {
+      "path": "src/evidence-item/index.js",
+      "sha256": "1f4f658d7ebd3c01bd35f6e223e91c8c127bab6b5a509f443dc5f56f61ee1049"
+    },
+    {
+      "path": "src/evidence-item/render.php",
+      "sha256": "c24ac0d68557e6c8c25ce972d413760998e36725337c89bb2e3b63dd74d00ff4"
+    },
+    {
+      "path": "src/pricing-plan/block.json",
+      "sha256": "8994145e9843b57ab6fc04d60e97275dd88f57ee3473ae6e36f5fc8932e93779"
+    },
+    {
+      "path": "src/pricing-plan/edit.js",
+      "sha256": "818a0710047616bac0f6b8d1c7d78c6f919fc68bf2553582cbfcc42543a35206"
+    },
+    {
+      "path": "src/pricing-plan/editor.scss",
+      "sha256": "ea79ebeb5fe5559d4e28d6f0a43f363b939ed2c09f5434cb66b81fbabcdcf0ad"
+    },
+    {
+      "path": "src/pricing-plan/index.js",
+      "sha256": "9278e9820a8f2ccd690f0d687089bff38935f470d2256f42999e8619eb07e89f"
+    },
+    {
+      "path": "src/pricing-plan/render.php",
+      "sha256": "76bddfeeca489f558fad9004bde1c9a1634c9ed301d91548e3c76eb7c3b53881"
+    },
+    {
+      "path": "src/pricing-plan/save.js",
+      "sha256": "e25500382eb69ed7080e36291d7d1d55fade9776302da2b36fc9ee6cffd46e06"
+    },
+    {
+      "path": "src/pricing-table/block.json",
+      "sha256": "94549433ae33f784b942a18ca3f0e8ff024776d12f190dc7fd638c0ac38bc717"
+    },
+    {
+      "path": "src/pricing-table/edit.js",
+      "sha256": "917db48b29ed79b6ad782dec695a1cc1bc2cc4d9b64fd78180909eedc7fcd2ef"
+    },
+    {
+      "path": "src/pricing-table/editor.scss",
+      "sha256": "471cd7024be1e3743b1b493bd112a92c18fff183ed1ed7c5220b7882c97a872d"
+    },
+    {
+      "path": "src/pricing-table/index.js",
+      "sha256": "afc009c3722277126a076e28c242f3cfe8a52e2156d388ce3684b3076abc6c01"
+    },
+    {
+      "path": "src/pricing-table/render.php",
+      "sha256": "91b7a2a7d6693fad9d0154eb8cc62dbb6117b3a3d182c12b5e631e0f026a3f9b"
+    },
+    {
+      "path": "src/pricing-table/save.js",
+      "sha256": "e25500382eb69ed7080e36291d7d1d55fade9776302da2b36fc9ee6cffd46e06"
+    },
+    {
+      "path": "src/pricing-table/style.scss",
+      "sha256": "3e4c2b78f849e0b13840dd8b826e68a271b0e99fe62e769350bee65b5ee01c5f"
+    },
+    {
+      "path": "src/pricing-table/view.ts",
+      "sha256": "70585307a79bca5bc409216161196f6ab4e2884ff30c13a10d900d430a7a8c10"
+    },
+    {
+      "path": "src/readiness-checklist/block.json",
+      "sha256": "7ec814ef98ca038dd7805a4f10d966d47cf9510ddb6f56099ff25c7654df67f5"
+    },
+    {
+      "path": "src/readiness-checklist/edit.js",
+      "sha256": "557099763ff088e464f18a35d4c032c27aee72085c27424e8cf9846a5c722677"
+    },
+    {
+      "path": "src/readiness-checklist/editor.scss",
+      "sha256": "df19e4429bf45a6be9eb01a90aa6a51b1d869ec70ee8f8440e3ad4b08c71e153"
+    },
+    {
+      "path": "src/readiness-checklist/index.js",
+      "sha256": "57f2b6c20e2b18cfc7afe477307d261d28320ff84356b5f6666702f046725958"
+    },
+    {
+      "path": "src/readiness-checklist/render.php",
+      "sha256": "cb6576982b6c77a45f1e5cb93beeb74ceb705be3e29928d8021a178b2b685e2f"
+    },
+    {
+      "path": "src/readiness-checklist/save.js",
+      "sha256": "e25500382eb69ed7080e36291d7d1d55fade9776302da2b36fc9ee6cffd46e06"
+    },
+    {
+      "path": "src/readiness-checklist/style.scss",
+      "sha256": "f0cb809ee8c8aed8eacb091b71b5310d81c52aa1be24316dff49f74b79b70012"
+    },
+    {
+      "path": "src/readiness-checklist/view.js",
+      "sha256": "74fceec6d4acc66768285c67db59b8a1dbbf94f8bbd74453a59cd441546bce3f"
+    },
+    {
+      "path": "src/roi-calculator/block.json",
+      "sha256": "d2112161be34facfc0221d1d5fd8348c5a95c2cd7958972d7071b66d894783ad"
+    },
+    {
+      "path": "src/roi-calculator/edit.js",
+      "sha256": "dca29b54f29d42c0cb77ca165e3500fcf9dcd57fb03ecf15528e7f7e7c6996fe"
+    },
+    {
+      "path": "src/roi-calculator/editor.scss",
+      "sha256": "11961438110c10b19a40dc004f8b140987d4c28b07273e0232257cb1fb7aa42c"
+    },
+    {
+      "path": "src/roi-calculator/index.js",
+      "sha256": "f03d2f0262b546672bc507b17ba1d73ec5f3ef155ca0b6351f7e35d7392bbc9b"
+    },
+    {
+      "path": "src/roi-calculator/render.php",
+      "sha256": "7b2dc038c8fd01da34fe5df5c714fe4bd0dd5d970d71543e86f625e69b5eba30"
+    },
+    {
+      "path": "src/roi-calculator/style.scss",
+      "sha256": "93857e8c20f35abbfda668f4bb1a83b4a08041e04e893e704dab6f7f894c4522"
+    },
+    {
+      "path": "src/roi-calculator/view.ts",
+      "sha256": "a41eb0db1d4b4f66b3ea02aad5e00ce5f0594d21b88c4f10058d0073dec44d7c"
+    },
+    {
+      "path": "src/shared/checklist.js",
+      "sha256": "75be1d6e365bd73d56f547c9012b1d9111bd0607bc4ea05e1bece05042376897"
+    },
+    {
+      "path": "src/shared/checklist.test.js",
+      "sha256": "facb0b93f5980d88c45b84978666146f9275446eac599d01192502e7a875b4d3"
+    },
+    {
+      "path": "src/shared/cost.js",
+      "sha256": "150ab5d740e1561dfa76d86c0deb8957287b6f0d034053bfc7246fbfb1ead71b"
+    },
+    {
+      "path": "src/shared/cost.test.js",
+      "sha256": "1fb80e7e001571ab8d24bea690d6e93dc943a61aff5bb3a22594c65eac2314ea"
+    },
+    {
+      "path": "src/shared/evidence.js",
+      "sha256": "75b4b3f0e144aa25101395fdf22f966fc7c03b0c8006475718fea463e0732952"
+    },
+    {
+      "path": "src/shared/evidence.test.js",
+      "sha256": "919be1b455fb99e75e69c398d87e4c3c39d42407e30f67bcba3b9e068f51792d"
+    },
+    {
+      "path": "src/shared/format-price.js",
+      "sha256": "81ab36d6bd8c0d78abcb51fbe1aa0ea3c751d43a11dbf1958a4dca747f8c9409"
+    },
+    {
+      "path": "src/shared/format-price.test.js",
+      "sha256": "e4f0c745e55b139637a5469ecdf8efb9b17e6748b746bdd1d764c694ac6059ed"
+    },
+    {
+      "path": "src/shared/matrix.js",
+      "sha256": "6143ad7b422bc917e5360968eb7df862fb275ab2577df73128b75388dc9c9964"
+    },
+    {
+      "path": "src/shared/matrix.test.js",
+      "sha256": "6ec8e6f71c6d38e6b9a0e4cd5180f29f6704da3c885518cc2e96dd7b2d5585bb"
+    },
+    {
+      "path": "src/shared/roi.js",
+      "sha256": "654db3da03b7c5c624693c46610548247fc9cb1085aaf7acacde12ceb4ba6b48"
+    },
+    {
+      "path": "src/shared/roi.test.js",
+      "sha256": "4683fe72528c8563100c89624e6bdc191030314d7a032bb81a852560d561b3e8"
+    },
+    {
+      "path": "tests/php/run.php",
+      "sha256": "f7f3983e31502be4c89d8c25b8b5125390378c69d9570215e3aee2d0db3c93e8"
+    },
+    {
+      "path": "tools/normalize-generated.mjs",
+      "sha256": "369a5f25eebb18ccd65d3b184133fb02b9ebf25415df456f74e1c47360b013e7"
+    },
+    {
+      "path": "wordpress-org-assets/banner-1544x500.png",
+      "sha256": "7e8e005fc48addfba65ce32d28f5549f94ecce51f5958131872f62ed6c4ac9fb"
+    },
+    {
+      "path": "wordpress-org-assets/banner-772x250.png",
+      "sha256": "cfde4c75c9261e41413eabce6f641809242c89071b8368cea0ea10c78a2859b8"
+    },
+    {
+      "path": "wordpress-org-assets/icon-128x128.png",
+      "sha256": "df80cb295739dce796d33f12cc6d36922cd6625b68ee30e5e0cb7dc25fc25aa5"
+    },
+    {
+      "path": "wordpress-org-assets/icon-256x256.png",
+      "sha256": "4de7c26974d33f8b93f1e1bc6bd43d32605cd425e7d5334888cfed0ede7562e9"
+    },
+    {
+      "path": "wordpress-org-assets/screenshot-1.jpg",
+      "sha256": "24cbce9d3405a3688c8a02349e4e1fd0e5f4c13ca866227a0bec53d732aae687"
+    },
+    {
+      "path": "wordpress-org-assets/screenshot-2.jpg",
+      "sha256": "2ff2d4a44bf675acd2554da67bfb72fd6359665cccd777a8522dac12fa9b962a"
+    },
+    {
+      "path": "wordpress-org-assets/screenshot-3.jpg",
+      "sha256": "547d73d5812e3fae3b488ad38bdf2d7e84db97b122f867e5e64edaa2dfe19632"
+    },
+    {
+      "path": "wordpress-org-assets/screenshot-4.jpg",
+      "sha256": "ac4d7f47f89f3b81911ff60138b5a5886ff40d04a05087ab1884d41b0d5a2581"
+    },
+    {
+      "path": "wordpress-org-assets/screenshot-5.jpg",
+      "sha256": "645f62d117759e25ad58ba72bdf240fee7f581d5696acc21c029659e2b83fb75"
+    },
+    {
+      "path": "wordpress-org-assets/screenshot-6.jpg",
+      "sha256": "acce4c3eb358e97daa1d478c9c43ef55de3e84084b0915349b21a5369cf06cd3"
+    },
+    {
+      "path": "wordpress-org-assets/screenshot-7.jpg",
+      "sha256": "f44dabb3823bc3a18a2fcb68123e2eda08b8f81c1331946c2e81be6909309389"
+    }
+  ]
+}

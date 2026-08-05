@@ -1,0 +1,1020 @@
+# Greek translation maintained by Lineweb <info@lineweb.gr>.
+msgid ""
+msgstr ""
+"Project-Id-Version: Lineweb Blocks Suite 0.5.0\n"
+"Report-Msgid-Bugs-To: info@lineweb.gr\n"
+"POT-Creation-Date: 2026-08-05 00:00+0000\n"
+"PO-Revision-Date: 2026-08-05 00:00+0000\n"
+"Last-Translator: Lineweb <info@lineweb.gr>\n"
+"Language-Team: Greek\n"
+"Language: el_GR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lineweb reviewed localization map\n"
+
+#: lineweb-blocks.php:53
+msgid "Lineweb Suite"
+msgstr "Σουίτα Lineweb"
+
+#: includes/admin-page.php:15 includes/admin-page.php:171
+msgid "Lineweb Blocks Suite"
+msgstr "Lineweb Blocks Suite"
+
+#: includes/admin-page.php:16
+msgid "Lineweb Blocks"
+msgstr "Lineweb Blocks"
+
+#: includes/admin-page.php:87
+msgid "Explore suite"
+msgstr "Εξερεύνηση σουίτας"
+
+#: includes/admin-page.php:103
+#. translators: %s: feature name.
+#, php-format
+msgid "Explore %s"
+msgstr "Εξερεύνηση: %s"
+
+#: includes/admin-page.php:120
+msgid "You do not have permission to access this page."
+msgstr "Δεν έχετε δικαίωμα πρόσβασης σε αυτή τη σελίδα."
+
+#: includes/admin-page.php:127 includes/admin-page.php:215
+msgid "Conversion"
+msgstr "Μετατροπές"
+
+#: includes/admin-page.php:128 includes/admin-page.php:216
+msgid "Pricing Table"
+msgstr "Πίνακας τιμών"
+
+#: includes/admin-page.php:129
+msgid ""
+"Present clear plans, feature lists, calls to action, and monthly or annual "
+"billing."
+msgstr ""
+"Παρουσιάστε ξεκάθαρα πακέτα, λίστες δυνατοτήτων, προτροπές και μηνιαία ή "
+"ετήσια χρέωση."
+
+#: includes/admin-page.php:134 includes/admin-page.php:221
+msgid "Planning"
+msgstr "Σχεδιασμός"
+
+#: includes/admin-page.php:135 includes/admin-page.php:222
+msgid "ROI Calculator"
+msgstr "Υπολογιστής ROI"
+
+#: includes/admin-page.php:136
+msgid ""
+"Turn transparent assumptions into live cost, value, return, and payback "
+"estimates."
+msgstr ""
+"Μετατρέψτε διαφανείς παραδοχές σε ζωντανές εκτιμήσεις κόστους, αξίας, "
+"απόδοσης και χρόνου αποπληρωμής."
+
+#: includes/admin-page.php:141 includes/admin-page.php:227
+msgid "Comparison"
+msgstr "Σύγκριση"
+
+#: includes/admin-page.php:142 includes/admin-page.php:228
+msgid "Decision Matrix"
+msgstr "Πίνακας αποφάσεων"
+
+#: includes/admin-page.php:143
+msgid ""
+"Compare options in structured rows and let readers focus on meaningful "
+"differences."
+msgstr ""
+"Συγκρίνετε επιλογές σε δομημένες γραμμές και βοηθήστε τους αναγνώστες να "
+"εστιάσουν στις ουσιαστικές διαφορές."
+
+#: includes/admin-page.php:148 includes/admin-page.php:233
+msgid "Trust"
+msgstr "Εμπιστοσύνη"
+
+#: includes/admin-page.php:149 includes/admin-page.php:234
+msgid "Evidence Board"
+msgstr "Πίνακας τεκμηρίων"
+
+#: includes/admin-page.php:150
+msgid "Organize claims with sources, links, dates, and clear evidence status."
+msgstr ""
+"Οργανώστε ισχυρισμούς με πηγές, συνδέσμους, ημερομηνίες και σαφή κατάσταση "
+"τεκμηρίωσης."
+
+#: includes/admin-page.php:155 includes/admin-page.php:239
+msgid "Estimation"
+msgstr "Εκτίμηση"
+
+#: includes/admin-page.php:156 includes/admin-page.php:240
+msgid "Cost Estimator"
+msgstr "Εκτιμητής κόστους"
+
+#: includes/admin-page.php:157
+msgid ""
+"Explain fixed or ranged project costs with quantities, optional items, and "
+"a transparent total."
+msgstr ""
+"Εξηγήστε σταθερά κόστη ή εύρη κόστους έργου με ποσότητες, προαιρετικά "
+"στοιχεία και διαφανές σύνολο."
+
+#: includes/admin-page.php:162 includes/admin-page.php:245
+msgid "Readiness"
+msgstr "Ετοιμότητα"
+
+#: includes/admin-page.php:163 includes/admin-page.php:246
+msgid "Readiness Checklist"
+msgstr "Λίστα ετοιμότητας"
+
+#: includes/admin-page.php:164
+msgid ""
+"Guide readers through grouped required and optional steps with local "
+"progress and reset controls."
+msgstr ""
+"Καθοδηγήστε τους αναγνώστες σε ομαδοποιημένα υποχρεωτικά και προαιρετικά "
+"βήματα, με τοπική πρόοδο και επαναφορά."
+
+#: includes/admin-page.php:172
+msgid "Blocks that help people decide."
+msgstr "Blocks που βοηθούν τους ανθρώπους να αποφασίσουν."
+
+#: includes/admin-page.php:173
+msgid ""
+"Build clearer pricing, business cases, comparisons, and evidence without "
+"leaving the native WordPress editor."
+msgstr ""
+"Δημιουργήστε σαφέστερη τιμολόγηση, business cases, συγκρίσεις και "
+"τεκμηρίωση χωρίς να φύγετε από τον εγγενή editor του WordPress."
+
+#: includes/admin-page.php:176
+msgid "Create a page"
+msgstr "Δημιουργία σελίδας"
+
+#: includes/admin-page.php:178
+msgid "Explore features"
+msgstr "Εξερεύνηση δυνατοτήτων"
+
+#: includes/admin-page.php:181
+msgid "Plugin status"
+msgstr "Κατάσταση plugin"
+
+#: includes/admin-page.php:182
+msgid "Lineweb — Creative Digital Agency"
+msgstr "Lineweb — Δημιουργικό Ψηφιακό Γραφείο"
+
+#: includes/admin-page.php:184
+msgid "Blocks Suite is active"
+msgstr "Το Blocks Suite είναι ενεργό"
+
+#: includes/admin-page.php:185
+#. translators: %s: plugin version.
+#, php-format
+msgid "Version %s · Native Gutenberg blocks"
+msgstr "Έκδοση %s · Εγγενή Gutenberg blocks"
+
+#: includes/admin-page.php:190
+msgid "Suite summary"
+msgstr "Σύνοψη σουίτας"
+
+#: includes/admin-page.php:191
+msgid "6 focused blocks"
+msgstr "6 στοχευμένα blocks"
+
+#: includes/admin-page.php:191
+msgid "Useful, visible features"
+msgstr "Χρήσιμες, ορατές δυνατότητες"
+
+#: includes/admin-page.php:192
+msgid "Native editing"
+msgstr "Εγγενής επεξεργασία"
+
+#: includes/admin-page.php:192
+msgid "No shortcode workflow"
+msgstr "Χωρίς διαδικασία shortcode"
+
+#: includes/admin-page.php:193
+msgid "No tracking"
+msgstr "Χωρίς tracking"
+
+#: includes/admin-page.php:193
+msgid "No external runtime"
+msgstr "Χωρίς εξωτερικό runtime"
+
+#: includes/admin-page.php:198
+msgid "Choose the job you need to solve"
+msgstr "Επιλέξτε την ανάγκη που θέλετε να καλύψετε"
+
+#: includes/admin-page.php:199
+msgid ""
+"Select a feature to see where it belongs and how to start. Every block is "
+"configured directly in the editor."
+msgstr ""
+"Επιλέξτε μια δυνατότητα για να δείτε πού ταιριάζει και πώς ξεκινάτε. Κάθε "
+"block ρυθμίζεται απευθείας στον editor."
+
+#: includes/admin-page.php:210
+msgid "What each block does"
+msgstr "Τι κάνει κάθε block"
+
+#: includes/admin-page.php:211
+msgid ""
+"Use them in pages and posts, or in product content where the WooCommerce "
+"block editor is enabled."
+msgstr ""
+"Χρησιμοποιήστε τα σε σελίδες και άρθρα ή σε περιεχόμενο προϊόντων όπου "
+"είναι ενεργός ο block editor του WooCommerce."
+
+#: includes/admin-page.php:217
+msgid ""
+"A structured offer for services, memberships, or product bundles with "
+"nested pricing plans."
+msgstr ""
+"Μια δομημένη προσφορά για υπηρεσίες, συνδρομές ή πακέτα προϊόντων με "
+"επιμέρους πλάνα τιμών."
+
+#: includes/admin-page.php:218
+msgid "Single-price or monthly and annual modes"
+msgstr "Ενιαία τιμή ή μηνιαία και ετήσια χρέωση"
+
+#: includes/admin-page.php:218
+msgid "Savings shown only when the numbers support them"
+msgstr "Η εξοικονόμηση εμφανίζεται μόνο όταν προκύπτει από τους αριθμούς"
+
+#: includes/admin-page.php:218
+msgid "Responsive, accessible plan layout"
+msgstr "Responsive και προσβάσιμη διάταξη πακέτων"
+
+#: includes/admin-page.php:223
+msgid ""
+"A transparent calculator for scenarios where costs and expected value need "
+"to be explained."
+msgstr ""
+"Ένας διαφανής υπολογιστής για περιπτώσεις όπου πρέπει να εξηγηθούν τα κόστη "
+"και η αναμενόμενη αξία."
+
+#: includes/admin-page.php:224
+msgid "Custom labels and practical presets"
+msgstr "Προσαρμοσμένες ετικέτες και πρακτικές προεπιλογές"
+
+#: includes/admin-page.php:224
+msgid "ROI, net return, and payback outputs"
+msgstr "Αποτελέσματα ROI, καθαρής απόδοσης και αποπληρωμής"
+
+#: includes/admin-page.php:224
+msgid "Transparent, server-rendered calculation model"
+msgstr "Διαφανές μοντέλο υπολογισμού με server rendering"
+
+#: includes/admin-page.php:229
+msgid ""
+"A semantic comparison for options that need more clarity than a simple "
+"feature checklist."
+msgstr ""
+"Μια σημασιολογική σύγκριση για επιλογές που χρειάζονται περισσότερη "
+"σαφήνεια από μια απλή λίστα δυνατοτήτων."
+
+#: includes/admin-page.php:230
+msgid "Two to five reorderable options"
+msgstr "Δύο έως πέντε επιλογές με αλλαγή σειράς"
+
+#: includes/admin-page.php:230
+msgid "Safe CSV or TSV paste and differences-only filter"
+msgstr "Ασφαλής επικόλληση CSV ή TSV και φίλτρο μόνο διαφορών"
+
+#: includes/admin-page.php:230
+msgid "Mobile scroll guidance"
+msgstr "Οδηγία κύλισης για κινητά"
+
+#: includes/admin-page.php:235
+msgid ""
+"A source-aware board for explaining what supports a claim and when it was "
+"reviewed."
+msgstr ""
+"Ένας πίνακας πηγών που εξηγεί τι υποστηρίζει έναν ισχυρισμό και πότε "
+"ελέγχθηκε."
+
+#: includes/admin-page.php:236
+msgid "Source names and links"
+msgstr "Ονόματα πηγών και σύνδεσμοι"
+
+#: includes/admin-page.php:236
+msgid "Missing, invalid, and stale evidence warnings"
+msgstr "Προειδοποιήσεις για ελλιπή, μη έγκυρα και παλιά τεκμήρια"
+
+#: includes/admin-page.php:236
+msgid "Clear evidence states"
+msgstr "Σαφείς καταστάσεις τεκμηρίωσης"
+
+#: includes/admin-page.php:241
+msgid ""
+"A practical estimate for projects and services, without checkout, "
+"submissions, or hidden calculation logic."
+msgstr ""
+"Μια πρακτική εκτίμηση για έργα και υπηρεσίες, χωρίς checkout, υποβολές ή "
+"κρυφή λογική υπολογισμού."
+
+#: includes/admin-page.php:242
+msgid "Required and optional line items"
+msgstr "Υποχρεωτικές και προαιρετικές γραμμές κόστους"
+
+#: includes/admin-page.php:242
+msgid "Fixed or ranged costs with quantities"
+msgstr "Σταθερά κόστη ή εύρη κόστους με ποσότητες"
+
+#: includes/admin-page.php:242
+msgid "Reset, disclaimer, and optional call to action"
+msgstr "Επαναφορά, διευκρίνιση και προαιρετική προτροπή"
+
+#: includes/admin-page.php:247
+msgid ""
+"A browser-only checklist for onboarding, project preparation, or service "
+"eligibility guidance."
+msgstr ""
+"Μια λίστα που λειτουργεί μόνο στον browser για onboarding, προετοιμασία "
+"έργου ή καθοδήγηση καταλληλότητας υπηρεσίας."
+
+#: includes/admin-page.php:248
+msgid "Grouped required and optional steps"
+msgstr "Ομαδοποιημένα υποχρεωτικά και προαιρετικά βήματα"
+
+#: includes/admin-page.php:248
+msgid "Progress and reset controls"
+msgstr "Έλεγχοι προόδου και επαναφοράς"
+
+#: includes/admin-page.php:248
+msgid "No profiling, scoring promise, or persistence"
+msgstr "Χωρίς profiling, υπόσχεση βαθμολόγησης ή μόνιμη αποθήκευση"
+
+#: includes/admin-page.php:255
+msgid "Start in the editor"
+msgstr "Ξεκινήστε στον editor"
+
+#: includes/admin-page.php:256
+msgid ""
+"There are no global settings to maintain. Each block keeps its content and "
+"presentation controls beside the page where it is used."
+msgstr ""
+"Δεν υπάρχουν καθολικές ρυθμίσεις για συντήρηση. Κάθε block διατηρεί το "
+"περιεχόμενο και τις ρυθμίσεις εμφάνισής του δίπλα στη σελίδα όπου "
+"χρησιμοποιείται."
+
+#: includes/admin-page.php:259
+msgid "Open your content"
+msgstr "Ανοίξτε το περιεχόμενό σας"
+
+#: includes/admin-page.php:259
+msgid "Create a page or edit an existing post."
+msgstr "Δημιουργήστε μια σελίδα ή επεξεργαστείτε ένα υπάρχον άρθρο."
+
+#: includes/admin-page.php:260
+msgid "Insert Lineweb"
+msgstr "Εισαγωγή Lineweb"
+
+#: includes/admin-page.php:260
+msgid "Open the block inserter and choose the Lineweb Suite category."
+msgstr "Ανοίξτε τον εισαγωγέα blocks και επιλέξτε την κατηγορία Lineweb Suite."
+
+#: includes/admin-page.php:261
+msgid "Configure and publish"
+msgstr "Ρύθμιση και δημοσίευση"
+
+#: includes/admin-page.php:261
+msgid "Use the block sidebar, preview the page, and publish when ready."
+msgstr ""
+"Χρησιμοποιήστε την πλαϊνή στήλη του block, προεπισκοπήστε τη σελίδα και "
+"δημοσιεύστε όταν είναι έτοιμη."
+
+#: includes/admin-page.php:264
+msgid "Add new page"
+msgstr "Προσθήκη νέας σελίδας"
+
+#: includes/admin-page.php:265
+msgid "Add new post"
+msgstr "Προσθήκη νέου άρθρου"
+
+#: includes/admin-page.php:266
+msgid "View all pages"
+msgstr "Προβολή όλων των σελίδων"
+
+#: includes/admin-page.php:274
+msgid "Built by Lineweb"
+msgstr "Κατασκευάστηκε από τη Lineweb"
+
+#: includes/admin-page.php:274
+msgid "Custom websites, software, and practical automation · Thessaloniki, Greece"
+msgstr ""
+"Custom ιστοσελίδες, λογισμικό και πρακτικοί αυτοματισμοί · Θεσσαλονίκη, "
+"Ελλάδα"
+
+#: includes/block-helpers.php:76
+msgid "Custom"
+msgstr "Προσαρμοσμένο"
+
+#: includes/patterns.php:20
+msgid "Lineweb"
+msgstr "Lineweb"
+
+#: includes/patterns.php:26
+msgid "Service pricing comparison"
+msgstr "Σύγκριση τιμών υπηρεσιών"
+
+#: includes/patterns.php:27
+msgid "Two clear service plans with a truthful annual comparison."
+msgstr "Δύο ξεκάθαρα πακέτα υπηρεσιών με ειλικρινή ετήσια σύγκριση."
+
+#: includes/patterns.php:37
+msgid "ROI business case"
+msgstr "Business case ROI"
+
+#: includes/patterns.php:38
+msgid "A transparent starting model for costs, value and payback."
+msgstr "Ένα διαφανές αρχικό μοντέλο για κόστος, αξία και αποπληρωμή."
+
+#: includes/patterns.php:48
+msgid "Product or service comparison"
+msgstr "Σύγκριση προϊόντος ή υπηρεσίας"
+
+#: includes/patterns.php:49
+msgid ""
+"A semantic comparison with two to five editable options and decision "
+"criteria."
+msgstr ""
+"Μια σημασιολογική σύγκριση με δύο έως πέντε επεξεργάσιμες επιλογές και "
+"κριτήρια απόφασης."
+
+#: includes/patterns.php:59
+msgid "Evidence-backed case study"
+msgstr "Case study με τεκμηρίωση"
+
+#: includes/patterns.php:60
+msgid "A result, method and review card with visible source prompts."
+msgstr "Μια κάρτα αποτελέσματος, μεθόδου και ελέγχου με ορατές υποδείξεις πηγής."
+
+#: src/checklist-item/render.php:4
+msgid "Readiness item"
+msgstr "Στοιχείο ετοιμότητας"
+
+#: src/checklist-item/render.php:5 src/checklist-item/edit.js:45
+msgid "Required"
+msgstr "Υποχρεωτικό"
+
+#: src/cost-estimator/render.php:38
+msgid "Estimated total"
+msgstr "Εκτιμώμενο σύνολο"
+
+#: src/cost-estimator/render.php:38 src/cost-estimator/edit.js:226
+msgid "Reset optional items"
+msgstr "Επαναφορά προαιρετικών στοιχείων"
+
+#: src/cost-item/render.php:15 src/cost-item/edit.js:34
+msgid "Cost item"
+msgstr "Στοιχείο κόστους"
+
+#: src/decision-matrix/render.php:18
+msgid "Starter"
+msgstr "Starter"
+
+#: src/decision-matrix/render.php:19
+msgid "Growth"
+msgstr "Growth"
+
+#: src/decision-matrix/render.php:20
+msgid "Scale"
+msgstr "Scale"
+
+#: src/decision-matrix/render.php:42
+msgid "Show differences only"
+msgstr "Εμφάνιση μόνο διαφορών"
+
+#: src/decision-matrix/render.php:89 src/decision-matrix/render.php:113
+msgid "Showing all comparison rows"
+msgstr "Εμφανίζονται όλες οι γραμμές σύγκρισης"
+
+#: src/decision-matrix/render.php:90
+msgid "Showing only rows that differ"
+msgstr "Εμφανίζονται μόνο οι γραμμές που διαφέρουν"
+
+#: src/decision-matrix/render.php:117 src/decision-matrix/edit.js:302
+msgid "Scroll horizontally to compare all options."
+msgstr "Κάντε οριζόντια κύλιση για να συγκρίνετε όλες τις επιλογές."
+
+#: src/decision-matrix/render.php:119
+msgid "Scrollable comparison table"
+msgstr "Πίνακας σύγκρισης με κύλιση"
+
+#: src/decision-matrix/render.php:124 src/decision-matrix/edit.js:316 src/decision-matrix/edit.js:418
+msgid "Feature"
+msgstr "Δυνατότητα"
+
+#: src/evidence-item/render.php:38
+msgid "Source:"
+msgstr "Πηγή:"
+
+#: src/evidence-item/render.php:49
+msgid "Reviewed:"
+msgstr "Ελέγχθηκε:"
+
+#: src/pricing-plan/render.php:77 src/pricing-plan/edit.js:79
+#. translators: %s: formatted annual saving.
+#, php-format
+msgid "Annual billing saves %s compared with 12 monthly payments."
+msgstr "Η ετήσια χρέωση εξοικονομεί %s σε σύγκριση με 12 μηνιαίες πληρωμές."
+
+#: src/pricing-table/render.php:22 src/pricing-table/edit.js:183
+msgid "Monthly"
+msgstr "Μηνιαία"
+
+#: src/pricing-table/render.php:23 src/pricing-table/edit.js:190
+msgid "Annual"
+msgstr "Ετήσια"
+
+#: src/pricing-table/render.php:76 src/pricing-table/edit.js:397
+msgid "Billing period"
+msgstr "Περίοδος χρέωσης"
+
+#: src/readiness-checklist/render.php:21 src/readiness-checklist/render.php:23 src/readiness-checklist/edit.js:70
+#. translators: 1: completed items, 2: total items.
+#, php-format
+msgid "%1$d of %2$d items complete"
+msgstr "Ολοκληρώθηκαν %1$d από %2$d στοιχεία"
+
+#: src/readiness-checklist/render.php:23
+msgid "Readiness progress"
+msgstr "Πρόοδος ετοιμότητας"
+
+#: src/readiness-checklist/render.php:25 src/readiness-checklist/edit.js:184
+msgid "Reset checklist"
+msgstr "Επαναφορά λίστας"
+
+#: src/readiness-checklist/render.php:26
+msgid "All checklist items are complete."
+msgstr "Όλα τα στοιχεία της λίστας ολοκληρώθηκαν."
+
+#: src/roi-calculator/render.php:24
+msgid "Monthly cost"
+msgstr "Μηνιαίο κόστος"
+
+#: src/roi-calculator/render.php:25
+msgid "Monthly value created"
+msgstr "Μηνιαία αξία που δημιουργείται"
+
+#: src/roi-calculator/render.php:26
+msgid "One-time cost"
+msgstr "Εφάπαξ κόστος"
+
+#: src/roi-calculator/render.php:27
+msgid "Time horizon in months"
+msgstr "Χρονικός ορίζοντας σε μήνες"
+
+#: src/roi-calculator/render.php:28
+msgid "Estimated ROI"
+msgstr "Εκτιμώμενο ROI"
+
+#: src/roi-calculator/render.php:29
+msgid "Total investment"
+msgstr "Συνολική επένδυση"
+
+#: src/roi-calculator/render.php:30
+msgid "Net return"
+msgstr "Καθαρή απόδοση"
+
+#: src/roi-calculator/render.php:31
+msgid "Estimated payback"
+msgstr "Εκτιμώμενος χρόνος αποπληρωμής"
+
+#: src/roi-calculator/render.php:34 src/roi-calculator/edit.js:397 src/roi-calculator/edit.js:400
+msgid "Not reached"
+msgstr "Δεν επιτυγχάνεται"
+
+#: src/roi-calculator/render.php:35 src/roi-calculator/edit.js:404
+msgid "months"
+msgstr "μήνες"
+
+#: src/roi-calculator/render.php:40
+#. translators: %s: number of months.
+#, php-format
+msgid "%s months"
+msgstr "%s μήνες"
+
+#: src/checklist-group/edit.js:22
+msgid "New readiness item"
+msgstr "Νέο στοιχείο ετοιμότητας"
+
+#: src/checklist-item/edit.js:14
+msgid "Checklist item"
+msgstr "Στοιχείο λίστας"
+
+#: src/checklist-item/edit.js:18
+msgid "Required item"
+msgstr "Υποχρεωτικό στοιχείο"
+
+#: src/checklist-item/edit.js:25
+msgid "Checked by default"
+msgstr "Επιλεγμένο από προεπιλογή"
+
+#: src/cost-estimator/edit.js:99
+msgid "Estimate settings"
+msgstr "Ρυθμίσεις εκτίμησης"
+
+#: src/cost-estimator/edit.js:104 src/pricing-table/edit.js:249
+msgid "Currency symbol or code"
+msgstr "Σύμβολο ή κωδικός νομίσματος"
+
+#: src/cost-estimator/edit.js:115 src/pricing-table/edit.js:260 src/roi-calculator/edit.js:151
+msgid "Currency position"
+msgstr "Θέση νομίσματος"
+
+#: src/cost-estimator/edit.js:119 src/roi-calculator/edit.js:155
+msgid "Before amount"
+msgstr "Πριν από το ποσό"
+
+#: src/cost-estimator/edit.js:123 src/roi-calculator/edit.js:159
+msgid "After amount"
+msgstr "Μετά το ποσό"
+
+#: src/cost-estimator/edit.js:133
+msgid "Total label"
+msgstr "Ετικέτα συνόλου"
+
+#: src/cost-estimator/edit.js:141 src/pricing-plan/edit.js:167
+msgid "CTA label"
+msgstr "Ετικέτα CTA"
+
+#: src/cost-estimator/edit.js:150
+msgid "CTA URL"
+msgstr "URL του CTA"
+
+#: src/cost-estimator/edit.js:158 src/decision-matrix/edit.js:206 src/evidence-board/edit.js:78 src/pricing-table/edit.js:300 src/roi-calculator/edit.js:226
+msgid "Presentation"
+msgstr "Παρουσίαση"
+
+#: src/cost-estimator/edit.js:163 src/decision-matrix/edit.js:211 src/evidence-board/edit.js:83 src/pricing-table/edit.js:305 src/readiness-checklist/edit.js:115 src/roi-calculator/edit.js:231
+msgid "Heading level"
+msgstr "Επίπεδο επικεφαλίδας"
+
+#: src/cost-item/edit.js:38
+msgid "Optional item"
+msgstr "Προαιρετικό στοιχείο"
+
+#: src/cost-item/edit.js:49
+msgid "Selected by default"
+msgstr "Επιλεγμένο από προεπιλογή"
+
+#: src/cost-item/edit.js:62
+msgid "Quantity"
+msgstr "Ποσότητα"
+
+#: src/cost-item/edit.js:69
+msgid "Minimum cost"
+msgstr "Ελάχιστο κόστος"
+
+#: src/cost-item/edit.js:76
+msgid "Maximum cost"
+msgstr "Μέγιστο κόστος"
+
+#: src/decision-matrix/edit.js:108
+msgid "New feature"
+msgstr "Νέα δυνατότητα"
+
+#: src/decision-matrix/edit.js:132
+msgid "Comparison settings"
+msgstr "Ρυθμίσεις σύγκρισης"
+
+#: src/decision-matrix/edit.js:137
+msgid "Highlighted option"
+msgstr "Τονισμένη επιλογή"
+
+#: src/decision-matrix/edit.js:141
+msgid "None"
+msgstr "Καμία"
+
+#: src/decision-matrix/edit.js:156
+msgid "Enable differences filter"
+msgstr "Ενεργοποίηση φίλτρου διαφορών"
+
+#: src/decision-matrix/edit.js:168
+msgid "Filter label"
+msgstr "Ετικέτα φίλτρου"
+
+#: src/decision-matrix/edit.js:177
+msgid "Paste table"
+msgstr "Επικόλληση πίνακα"
+
+#: src/decision-matrix/edit.js:181
+msgid "CSV or tab-separated table"
+msgstr "Πίνακας CSV ή με διαχωρισμό tab"
+
+#: src/decision-matrix/edit.js:185
+msgid ""
+"The first column contains feature names. The header must contain two to "
+"five option names."
+msgstr ""
+"Η πρώτη στήλη περιέχει τα ονόματα δυνατοτήτων. Η κεφαλίδα πρέπει να "
+"περιέχει δύο έως πέντε ονόματα επιλογών."
+
+#: src/decision-matrix/edit.js:202
+msgid "Replace table from paste"
+msgstr "Αντικατάσταση πίνακα από επικόλληση"
+
+#: src/decision-matrix/edit.js:222 src/evidence-board/edit.js:94 src/pricing-table/edit.js:316 src/roi-calculator/edit.js:242
+msgid "Accent color"
+msgstr "Χρώμα έμφασης"
+
+#: src/decision-matrix/edit.js:227 src/evidence-board/edit.js:99 src/pricing-table/edit.js:321 src/roi-calculator/edit.js:247
+msgid "Terracotta"
+msgstr "Τερακότα"
+
+#: src/decision-matrix/edit.js:231 src/evidence-board/edit.js:103 src/pricing-table/edit.js:325 src/roi-calculator/edit.js:251
+msgid "Ocean"
+msgstr "Ωκεανός"
+
+#: src/decision-matrix/edit.js:235 src/evidence-board/edit.js:107 src/pricing-table/edit.js:329 src/roi-calculator/edit.js:255
+msgid "Forest"
+msgstr "Δάσος"
+
+#: src/decision-matrix/edit.js:239 src/evidence-board/edit.js:111 src/pricing-table/edit.js:333 src/roi-calculator/edit.js:259
+msgid "Plum"
+msgstr "Δαμασκηνί"
+
+#: src/decision-matrix/edit.js:330
+msgid "Option label"
+msgstr "Ετικέτα επιλογής"
+
+#: src/decision-matrix/edit.js:392
+msgid "Remove option"
+msgstr "Αφαίρεση επιλογής"
+
+#: src/decision-matrix/edit.js:445
+msgid "Up"
+msgstr "Πάνω"
+
+#: src/decision-matrix/edit.js:466
+msgid "Down"
+msgstr "Κάτω"
+
+#: src/decision-matrix/edit.js:484
+msgid "Remove"
+msgstr "Αφαίρεση"
+
+#: src/decision-matrix/edit.js:532
+msgid "Add comparison row"
+msgstr "Προσθήκη γραμμής σύγκρισης"
+
+#: src/decision-matrix/edit.js:540
+msgid "New option"
+msgstr "Νέα επιλογή"
+
+#: src/decision-matrix/edit.js:544
+msgid "Add option"
+msgstr "Προσθήκη επιλογής"
+
+#: src/evidence-item/edit.js:22
+msgid "Add a clear source label."
+msgstr "Προσθέστε μια σαφή ετικέτα πηγής."
+
+#: src/evidence-item/edit.js:23
+msgid "Add the source URL."
+msgstr "Προσθέστε το URL της πηγής."
+
+#: src/evidence-item/edit.js:24
+msgid "Use a valid HTTP or HTTPS source URL."
+msgstr "Χρησιμοποιήστε έγκυρο URL πηγής HTTP ή HTTPS."
+
+#: src/evidence-item/edit.js:28
+msgid "Add the date this evidence was reviewed."
+msgstr "Προσθέστε την ημερομηνία ελέγχου αυτού του τεκμηρίου."
+
+#: src/evidence-item/edit.js:32
+msgid "Use a valid reviewed date."
+msgstr "Χρησιμοποιήστε έγκυρη ημερομηνία ελέγχου."
+
+#: src/evidence-item/edit.js:36
+msgid "This evidence was reviewed more than one year ago."
+msgstr "Αυτό το τεκμήριο ελέγχθηκε πριν από περισσότερο από έναν χρόνο."
+
+#: src/evidence-item/edit.js:46
+msgid "Evidence source"
+msgstr "Πηγή τεκμηρίου"
+
+#: src/evidence-item/edit.js:51
+msgid "Source label"
+msgstr "Ετικέτα πηγής"
+
+#: src/evidence-item/edit.js:60
+msgid "Source URL"
+msgstr "URL πηγής"
+
+#: src/evidence-item/edit.js:69
+msgid "Reviewed date"
+msgstr "Ημερομηνία ελέγχου"
+
+#: src/evidence-item/edit.js:82
+msgid "Evidence review needed:"
+msgstr "Απαιτείται έλεγχος τεκμηρίων:"
+
+#: src/pricing-plan/edit.js:103
+msgid "Mark as recommended"
+msgstr "Σήμανση ως προτεινόμενο"
+
+#: src/pricing-plan/edit.js:108
+msgid "Recommended"
+msgstr "Προτεινόμενο"
+
+#: src/pricing-plan/edit.js:115
+msgid "Plan pricing"
+msgstr "Τιμολόγηση πακέτου"
+
+#: src/pricing-plan/edit.js:120
+msgid "Monthly price"
+msgstr "Μηνιαία τιμή"
+
+#: src/pricing-plan/edit.js:121
+msgid "Use a number or short text such as “Custom”."
+msgstr "Χρησιμοποιήστε έναν αριθμό ή σύντομο κείμενο, όπως «Προσαρμοσμένο»."
+
+#: src/pricing-plan/edit.js:132
+msgid "Annual price"
+msgstr "Ετήσια τιμή"
+
+#: src/pricing-plan/edit.js:140
+msgid "Recommendation"
+msgstr "Πρόταση"
+
+#: src/pricing-plan/edit.js:144
+msgid "Feature this plan"
+msgstr "Ανάδειξη αυτού του πακέτου"
+
+#: src/pricing-plan/edit.js:153
+msgid "Featured label"
+msgstr "Ετικέτα ανάδειξης"
+
+#: src/pricing-plan/edit.js:162
+msgid "Billing destinations"
+msgstr "Προορισμοί χρέωσης"
+
+#: src/pricing-plan/edit.js:178
+msgid "Destination URL"
+msgstr "URL προορισμού"
+
+#: src/pricing-plan/edit.js:179
+msgid "Monthly destination URL"
+msgstr "URL προορισμού μηνιαίας χρέωσης"
+
+#: src/pricing-plan/edit.js:193
+msgid "Annual destination URL"
+msgstr "URL προορισμού ετήσιας χρέωσης"
+
+#: src/pricing-plan/edit.js:223
+msgid "Plan name"
+msgstr "Όνομα πακέτου"
+
+#: src/pricing-plan/edit.js:230
+msgid "Who is this plan for?"
+msgstr "Σε ποιον απευθύνεται αυτό το πακέτο;"
+
+#: src/pricing-table/edit.js:149
+msgid "Billing controls"
+msgstr "Ρυθμίσεις χρέωσης"
+
+#: src/pricing-table/edit.js:154
+msgid "Billing display"
+msgstr "Εμφάνιση χρέωσης"
+
+#: src/pricing-table/edit.js:158
+msgid "Monthly and annual switch"
+msgstr "Εναλλαγή μηνιαίας και ετήσιας χρέωσης"
+
+#: src/pricing-table/edit.js:165
+msgid "Single price"
+msgstr "Ενιαία τιμή"
+
+#: src/pricing-table/edit.js:176
+msgid "Default billing period"
+msgstr "Προεπιλεγμένη περίοδος χρέωσης"
+
+#: src/pricing-table/edit.js:200
+msgid "Monthly label"
+msgstr "Ετικέτα μηνιαίας χρέωσης"
+
+#: src/pricing-table/edit.js:211
+msgid "Annual label"
+msgstr "Ετικέτα ετήσιας χρέωσης"
+
+#: src/pricing-table/edit.js:219
+msgid "Annual helper text"
+msgstr "Βοηθητικό κείμενο ετήσιας χρέωσης"
+
+#: src/pricing-table/edit.js:232
+msgid "Single-price suffix"
+msgstr "Κατάληξη ενιαίας τιμής"
+
+#: src/pricing-table/edit.js:244
+msgid "Price format"
+msgstr "Μορφή τιμής"
+
+#: src/pricing-table/edit.js:264
+msgid "Before the price"
+msgstr "Πριν από την τιμή"
+
+#: src/pricing-table/edit.js:271
+msgid "After the price"
+msgstr "Μετά την τιμή"
+
+#: src/pricing-table/edit.js:284
+msgid "Monthly suffix"
+msgstr "Κατάληξη μηνιαίας τιμής"
+
+#: src/pricing-table/edit.js:292
+msgid "Annual suffix"
+msgstr "Κατάληξη ετήσιας τιμής"
+
+#: src/pricing-table/edit.js:359
+msgid "Short eyebrow"
+msgstr "Σύντομη υπερκεφαλίδα"
+
+#: src/pricing-table/edit.js:371
+msgid "Pricing heading"
+msgstr "Επικεφαλίδα τιμολόγησης"
+
+#: src/pricing-table/edit.js:383
+msgid "Describe the plans"
+msgstr "Περιγράψτε τα πακέτα"
+
+#: src/readiness-checklist/edit.js:94
+msgid "Checklist settings"
+msgstr "Ρυθμίσεις λίστας"
+
+#: src/readiness-checklist/edit.js:99
+msgid "Progress label"
+msgstr "Ετικέτα προόδου"
+
+#: src/readiness-checklist/edit.js:107
+msgid "Completion message"
+msgstr "Μήνυμα ολοκλήρωσης"
+
+#: src/roi-calculator/edit.js:73
+msgid "Starting preset"
+msgstr "Αρχική προεπιλογή"
+
+#: src/roi-calculator/edit.js:78
+msgid "Apply example assumptions"
+msgstr "Εφαρμογή ενδεικτικών παραδοχών"
+
+#: src/roi-calculator/edit.js:85
+msgid "Custom values"
+msgstr "Προσαρμοσμένες τιμές"
+
+#: src/roi-calculator/edit.js:89
+msgid "Service investment"
+msgstr "Επένδυση υπηρεσίας"
+
+#: src/roi-calculator/edit.js:96
+msgid "Process automation"
+msgstr "Αυτοματοποίηση διαδικασίας"
+
+#: src/roi-calculator/edit.js:103
+msgid "Campaign planning"
+msgstr "Σχεδιασμός καμπάνιας"
+
+#: src/roi-calculator/edit.js:138
+msgid "Number format"
+msgstr "Μορφή αριθμών"
+
+#: src/roi-calculator/edit.js:143
+msgid "Currency symbol"
+msgstr "Σύμβολο νομίσματος"
+
+#: src/roi-calculator/edit.js:169
+msgid "Calculator labels"
+msgstr "Ετικέτες υπολογιστή"
+
+#: src/roi-calculator/edit.js:176
+msgid "Monthly cost label"
+msgstr "Ετικέτα μηνιαίου κόστους"
+
+#: src/roi-calculator/edit.js:181
+msgid "Monthly value label"
+msgstr "Ετικέτα μηνιαίας αξίας"
+
+#: src/roi-calculator/edit.js:186
+msgid "One-time cost label"
+msgstr "Ετικέτα εφάπαξ κόστους"
+
+#: src/roi-calculator/edit.js:191
+msgid "Time-horizon label"
+msgstr "Ετικέτα χρονικού ορίζοντα"
+
+#: src/roi-calculator/edit.js:196
+msgid "ROI result label"
+msgstr "Ετικέτα αποτελέσματος ROI"
+
+#: src/roi-calculator/edit.js:201
+msgid "Investment result label"
+msgstr "Ετικέτα αποτελέσματος επένδυσης"
+
+#: src/roi-calculator/edit.js:206
+msgid "Net-return label"
+msgstr "Ετικέτα καθαρής απόδοσης"
+
+#: src/roi-calculator/edit.js:211
+msgid "Payback label"
+msgstr "Ετικέτα αποπληρωμής"

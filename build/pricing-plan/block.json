@@ -1,0 +1,74 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "lineweb/pricing-plan",
+  "version": "0.4.0",
+  "title": "Pricing Plan",
+  "category": "lineweb",
+  "icon": "index-card",
+  "description": "A single plan card for the Lineweb Pricing Table block.",
+  "keywords": [
+    "plan",
+    "price",
+    "tier"
+  ],
+  "textdomain": "lineweb-blocks",
+  "parent": [
+    "lineweb/pricing-table"
+  ],
+  "usesContext": [
+    "lineweb-pricing/billingCycle",
+    "lineweb-pricing/billingMode",
+    "lineweb-pricing/headingLevel",
+    "lineweb-pricing/currencySymbol",
+    "lineweb-pricing/currencyPosition",
+    "lineweb-pricing/monthlySuffix",
+    "lineweb-pricing/annualSuffix",
+    "lineweb-pricing/singleSuffix"
+  ],
+  "attributes": {
+    "name": {
+      "type": "string",
+      "default": "Plan name"
+    },
+    "description": {
+      "type": "string",
+      "default": "A concise description of who this plan is for."
+    },
+    "monthlyPrice": {
+      "type": "string",
+      "default": "29"
+    },
+    "annualPrice": {
+      "type": "string",
+      "default": "290"
+    },
+    "featured": {
+      "type": "boolean",
+      "default": false
+    },
+    "featuredLabel": {
+      "type": "string",
+      "default": "Recommended"
+    },
+    "ctaLabel": {
+      "type": "string",
+      "default": ""
+    },
+    "monthlyUrl": {
+      "type": "string",
+      "default": ""
+    },
+    "annualUrl": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "supports": {
+    "html": false,
+    "reusable": false
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "render": "file:./render.php"
+}

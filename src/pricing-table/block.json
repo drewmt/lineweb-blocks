@@ -1,0 +1,124 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "lineweb/pricing-table",
+	"version": "0.4.0",
+	"title": "Pricing Table",
+	"category": "lineweb",
+	"icon": "chart-bar",
+	"description": "A polished, accessible pricing comparison with a monthly and annual billing switch.",
+	"keywords": [ "pricing", "plans", "comparison" ],
+	"textdomain": "lineweb-blocks",
+	"attributes": {
+		"eyebrow": {
+			"type": "string",
+			"default": "Built for clearer decisions"
+		},
+		"heading": {
+			"type": "string",
+			"default": "Pricing that grows with you"
+		},
+		"headingLevel": {
+			"type": "number",
+			"enum": [ 2, 3, 4, 5 ],
+			"default": 2
+		},
+		"description": {
+			"type": "string",
+			"default": "Compare plans without opening another page. Switch billing periods and keep every detail in view."
+		},
+		"billingCycle": {
+			"type": "string",
+			"enum": [ "monthly", "annual" ],
+			"default": "monthly"
+		},
+		"billingMode": {
+			"type": "string",
+			"enum": [ "single", "monthly-annual" ],
+			"default": "monthly-annual"
+		},
+		"monthlyLabel": {
+			"type": "string",
+			"default": "Monthly"
+		},
+		"annualLabel": {
+			"type": "string",
+			"default": "Annual"
+		},
+		"annualNote": {
+			"type": "string",
+			"default": "Save with annual billing"
+		},
+		"currencySymbol": {
+			"type": "string",
+			"default": "€"
+		},
+		"currencyPosition": {
+			"type": "string",
+			"enum": [ "before", "after" ],
+			"default": "before"
+		},
+		"monthlySuffix": {
+			"type": "string",
+			"default": "/ month"
+		},
+		"annualSuffix": {
+			"type": "string",
+			"default": "/ year"
+		},
+		"singleSuffix": {
+			"type": "string",
+			"default": "one time"
+		},
+		"accentColor": {
+			"type": "string",
+			"enum": [ "#b5472c", "#26547c", "#23613f", "#704264" ],
+			"default": "#b5472c"
+		}
+	},
+	"providesContext": {
+		"lineweb-pricing/billingCycle": "billingCycle",
+		"lineweb-pricing/billingMode": "billingMode",
+		"lineweb-pricing/headingLevel": "headingLevel",
+		"lineweb-pricing/currencySymbol": "currencySymbol",
+		"lineweb-pricing/currencyPosition": "currencyPosition",
+		"lineweb-pricing/monthlySuffix": "monthlySuffix",
+		"lineweb-pricing/annualSuffix": "annualSuffix",
+		"lineweb-pricing/singleSuffix": "singleSuffix"
+	},
+	"allowedBlocks": [ "lineweb/pricing-plan" ],
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"color": {
+			"background": true,
+			"text": true
+		},
+		"html": false,
+		"interactivity": true,
+		"spacing": {
+			"margin": true,
+			"padding": true,
+			"blockGap": true
+		}
+	},
+	"styles": [
+		{
+			"name": "paper",
+			"label": "Paper",
+			"isDefault": true
+		},
+		{
+			"name": "midnight",
+			"label": "Midnight"
+		}
+	],
+	"example": {
+		"viewportWidth": 1200
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+	"render": "file:./render.php",
+	"viewScriptModule": "file:./view.ts"
+}

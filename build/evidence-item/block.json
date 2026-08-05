@@ -1,0 +1,55 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "lineweb/evidence-item",
+  "version": "0.2.0",
+  "title": "Evidence Item",
+  "category": "lineweb",
+  "icon": "yes-alt",
+  "description": "One evidence card with context, source, and review date.",
+  "keywords": [
+    "evidence",
+    "source",
+    "result"
+  ],
+  "textdomain": "lineweb-blocks",
+  "parent": [
+    "lineweb/evidence-board"
+  ],
+  "usesContext": [
+    "lineweb-evidence/headingLevel"
+  ],
+  "attributes": {
+    "kicker": {
+      "type": "string",
+      "default": "Evidence"
+    },
+    "value": {
+      "type": "string",
+      "default": "Add result"
+    },
+    "statement": {
+      "type": "string",
+      "default": "Explain what this evidence demonstrates and how it should be interpreted."
+    },
+    "sourceLabel": {
+      "type": "string",
+      "default": "Add source"
+    },
+    "sourceUrl": {
+      "type": "string",
+      "default": ""
+    },
+    "reviewedDate": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "supports": {
+    "html": false,
+    "reusable": false
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "render": "file:./render.php"
+}

@@ -1,0 +1,101 @@
+{
+  "translation-revision-date": "2026-08-05 00:00+0000",
+  "generator": "Lineweb reviewed localization map",
+  "domain": "messages",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "messages",
+        "plural-forms": "nplurals=2; plural=(n != 1);",
+        "lang": "el_GR"
+      },
+      "Monthly": [
+        "Μηνιαία"
+      ],
+      "Annual": [
+        "Ετήσια"
+      ],
+      "Billing period": [
+        "Περίοδος χρέωσης"
+      ],
+      "Currency symbol or code": [
+        "Σύμβολο ή κωδικός νομίσματος"
+      ],
+      "Currency position": [
+        "Θέση νομίσματος"
+      ],
+      "Presentation": [
+        "Παρουσίαση"
+      ],
+      "Heading level": [
+        "Επίπεδο επικεφαλίδας"
+      ],
+      "Accent color": [
+        "Χρώμα έμφασης"
+      ],
+      "Terracotta": [
+        "Τερακότα"
+      ],
+      "Ocean": [
+        "Ωκεανός"
+      ],
+      "Forest": [
+        "Δάσος"
+      ],
+      "Plum": [
+        "Δαμασκηνί"
+      ],
+      "Billing controls": [
+        "Ρυθμίσεις χρέωσης"
+      ],
+      "Billing display": [
+        "Εμφάνιση χρέωσης"
+      ],
+      "Monthly and annual switch": [
+        "Εναλλαγή μηνιαίας και ετήσιας χρέωσης"
+      ],
+      "Single price": [
+        "Ενιαία τιμή"
+      ],
+      "Default billing period": [
+        "Προεπιλεγμένη περίοδος χρέωσης"
+      ],
+      "Monthly label": [
+        "Ετικέτα μηνιαίας χρέωσης"
+      ],
+      "Annual label": [
+        "Ετικέτα ετήσιας χρέωσης"
+      ],
+      "Annual helper text": [
+        "Βοηθητικό κείμενο ετήσιας χρέωσης"
+      ],
+      "Single-price suffix": [
+        "Κατάληξη ενιαίας τιμής"
+      ],
+      "Price format": [
+        "Μορφή τιμής"
+      ],
+      "Before the price": [
+        "Πριν από την τιμή"
+      ],
+      "After the price": [
+        "Μετά την τιμή"
+      ],
+      "Monthly suffix": [
+        "Κατάληξη μηνιαίας τιμής"
+      ],
+      "Annual suffix": [
+        "Κατάληξη ετήσιας τιμής"
+      ],
+      "Short eyebrow": [
+        "Σύντομη υπερκεφαλίδα"
+      ],
+      "Pricing heading": [
+        "Επικεφαλίδα τιμολόγησης"
+      ],
+      "Describe the plans": [
+        "Περιγράψτε τα πακέτα"
+      ]
+    }
+  }
+}

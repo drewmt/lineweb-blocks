@@ -1,0 +1,32 @@
+{
+  "translation-revision-date": "2026-08-05 00:00+0000",
+  "generator": "Lineweb reviewed localization map",
+  "domain": "messages",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "messages",
+        "plural-forms": "nplurals=2; plural=(n != 1);",
+        "lang": "el_GR"
+      },
+      "%1$d of %2$d items complete": [
+        "Ολοκληρώθηκαν %1$d από %2$d στοιχεία"
+      ],
+      "Reset checklist": [
+        "Επαναφορά λίστας"
+      ],
+      "Heading level": [
+        "Επίπεδο επικεφαλίδας"
+      ],
+      "Checklist settings": [
+        "Ρυθμίσεις λίστας"
+      ],
+      "Progress label": [
+        "Ετικέτα προόδου"
+      ],
+      "Completion message": [
+        "Μήνυμα ολοκλήρωσης"
+      ]
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "lineweb/cost-estimator",
+	"version": "0.5.0",
+	"title": "Cost Estimator",
+	"category": "lineweb",
+	"icon": "calculator",
+	"description": "An interactive fixed-or-range cost estimate with optional line items and no data submission.",
+	"keywords": [ "cost", "estimate", "calculator", "quote" ],
+	"textdomain": "lineweb-blocks",
+	"attributes": {
+		"eyebrow": { "type": "string", "default": "Build an estimate" },
+		"heading": {
+			"type": "string",
+			"default": "Understand the likely cost range"
+		},
+		"headingLevel": {
+			"type": "number",
+			"enum": [ 2, 3, 4, 5 ],
+			"default": 2
+		},
+		"description": {
+			"type": "string",
+			"default": "Select the optional items that apply. This estimate is not a quote or tax calculation."
+		},
+		"currencySymbol": { "type": "string", "default": "€" },
+		"currencyPosition": {
+			"type": "string",
+			"enum": [ "before", "after" ],
+			"default": "before"
+		},
+		"minimumLabel": { "type": "string", "default": "Estimated total" },
+		"disclaimer": {
+			"type": "string",
+			"default": "Illustrative estimate only. Final scope, taxes and third-party costs require written confirmation."
+		},
+		"ctaLabel": { "type": "string", "default": "" },
+		"ctaUrl": { "type": "string", "default": "" },
+		"accentColor": {
+			"type": "string",
+			"enum": [ "#b5472c", "#26547c", "#23613f", "#704264" ],
+			"default": "#b5472c"
+		}
+	},
+	"providesContext": {
+		"lineweb-cost/currencySymbol": "currencySymbol",
+		"lineweb-cost/currencyPosition": "currencyPosition",
+		"lineweb-cost/headingLevel": "headingLevel"
+	},
+	"allowedBlocks": [ "lineweb/cost-item" ],
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false,
+		"interactivity": true,
+		"spacing": { "margin": true, "padding": true }
+	},
+	"styles": [
+		{ "name": "paper", "label": "Paper", "isDefault": true },
+		{ "name": "midnight", "label": "Midnight" }
+	],
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+	"render": "file:./render.php",
+	"viewScriptModule": "file:./view.js"
+}

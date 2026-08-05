@@ -1,0 +1,88 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "lineweb/evidence-board",
+  "version": "0.2.0",
+  "title": "Evidence Board",
+  "category": "lineweb",
+  "icon": "yes-alt",
+  "description": "A source-aware board for verified outcomes, methods, and review dates.",
+  "keywords": [
+    "evidence",
+    "proof",
+    "results",
+    "source"
+  ],
+  "textdomain": "lineweb-blocks",
+  "attributes": {
+    "eyebrow": {
+      "type": "string",
+      "default": "Proof, not promises"
+    },
+    "heading": {
+      "type": "string",
+      "default": "Show what supports the claim"
+    },
+    "headingLevel": {
+      "type": "number",
+      "enum": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "default": 2
+    },
+    "description": {
+      "type": "string",
+      "default": "Pair every important result with context, methodology, and a source readers can evaluate."
+    },
+    "accentColor": {
+      "type": "string",
+      "enum": [
+        "#b5472c",
+        "#26547c",
+        "#23613f",
+        "#704264"
+      ],
+      "default": "#704264"
+    }
+  },
+  "providesContext": {
+    "lineweb-evidence/headingLevel": "headingLevel"
+  },
+  "allowedBlocks": [
+    "lineweb/evidence-item"
+  ],
+  "supports": {
+    "align": [
+      "wide",
+      "full"
+    ],
+    "anchor": true,
+    "html": false,
+    "spacing": {
+      "margin": true,
+      "padding": true,
+      "blockGap": true
+    }
+  },
+  "styles": [
+    {
+      "name": "paper",
+      "label": "Paper",
+      "isDefault": true
+    },
+    {
+      "name": "midnight",
+      "label": "Midnight"
+    }
+  ],
+  "example": {
+    "viewportWidth": 1200
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php"
+}

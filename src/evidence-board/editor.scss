@@ -1,0 +1,19 @@
+.wp-block-lineweb-evidence-board {
+
+	.block-editor-block-list__layout.lwb-evidence__items {
+		margin-inline: 0;
+	}
+
+	.lwb-evidence__items > .block-list-appender {
+		align-self: center;
+		min-height: 56px;
+	}
+}
+
+.lwb-control-label {
+	margin-bottom: 8px;
+	font-size: 11px;
+	font-weight: 500;
+	line-height: 1.4;
+	text-transform: uppercase;
+}

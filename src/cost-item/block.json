@@ -1,0 +1,34 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "lineweb/cost-item",
+	"version": "0.5.0",
+	"title": "Cost Item",
+	"category": "lineweb",
+	"icon": "money-alt",
+	"description": "One required or optional line in a Lineweb Cost Estimator.",
+	"textdomain": "lineweb-blocks",
+	"parent": [ "lineweb/cost-estimator" ],
+	"usesContext": [
+		"lineweb-cost/currencySymbol",
+		"lineweb-cost/currencyPosition",
+		"lineweb-cost/headingLevel"
+	],
+	"attributes": {
+		"label": { "type": "string", "default": "Cost item" },
+		"note": {
+			"type": "string",
+			"default": "Explain what this item includes."
+		},
+		"optional": { "type": "boolean", "default": false },
+		"enabled": { "type": "boolean", "default": true },
+		"quantity": { "type": "number", "default": 1 },
+		"minCost": { "type": "number", "default": 100 },
+		"maxCost": { "type": "number", "default": 100 }
+	},
+	"supports": { "html": false, "reusable": false },
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+	"render": "file:./render.php"
+}

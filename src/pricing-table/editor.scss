@@ -1,0 +1,28 @@
+.wp-block-lineweb-pricing-table {
+
+	&.is-selected,
+	&.has-child-selected {
+		overflow: visible;
+	}
+
+	.lwp-pricing__billing button {
+		pointer-events: auto;
+	}
+
+	.block-editor-block-list__layout.lwp-pricing__plans {
+		margin-inline: 0;
+	}
+
+	.lwp-pricing__plans > .block-list-appender {
+		align-self: center;
+		min-height: 56px;
+	}
+}
+
+.lwp-pricing__control-label {
+	margin-bottom: 8px;
+	font-size: 11px;
+	font-weight: 500;
+	line-height: 1.4;
+	text-transform: uppercase;
+}

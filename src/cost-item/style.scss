@@ -1,0 +1,47 @@
+.lwb-cost-item {
+	align-items: center;
+	border: 1px solid #dddeda;
+	border-radius: 14px;
+	display: grid;
+	gap: 0.85rem;
+	grid-template-columns: auto 1fr auto;
+	padding: 1rem;
+}
+
+.lwb-cost-item input {
+	height: 22px;
+	width: 22px;
+}
+
+.lwb-cost-item strong {
+	display: block;
+}
+
+.lwb-cost-item p {
+	color: #686e71;
+	font-size: 0.85rem;
+	margin: 0.2rem 0 0;
+}
+
+.lwb-cost-item > span {
+	font-weight: 700;
+}
+
+.is-style-midnight .lwb-cost-item {
+	border-color: #3b4245;
+}
+
+.is-style-midnight .lwb-cost-item p {
+	color: #c4c9cb;
+}
+
+@media (max-width: 480px) {
+
+	.lwb-cost-item {
+		grid-template-columns: auto 1fr;
+	}
+
+	.lwb-cost-item > span {
+		grid-column: 2;
+	}
+}

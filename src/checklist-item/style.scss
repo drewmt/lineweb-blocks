@@ -1,0 +1,39 @@
+.lwb-checklist-item {
+	align-items: flex-start;
+	cursor: pointer;
+	display: grid;
+	gap: 0.75rem;
+	grid-template-columns: auto 1fr;
+}
+
+.lwb-checklist-item input {
+	height: 22px;
+	margin-top: 2px;
+	width: 22px;
+}
+
+.lwb-checklist-item strong {
+	display: inline;
+}
+
+.lwb-checklist-item small {
+	background: color-mix(in srgb, var(--lwb-accent) 14%, transparent);
+	border-radius: 999px;
+	color: var(--lwb-accent);
+	font-size: 0.68rem;
+	font-weight: 800;
+	margin-left: 0.5rem;
+	padding: 0.15rem 0.45rem;
+	text-transform: uppercase;
+}
+
+.lwb-checklist-item span > span {
+	color: #687074;
+	display: block;
+	font-size: 0.85rem;
+	margin-top: 0.15rem;
+}
+
+.is-style-midnight .lwb-checklist-item span > span {
+	color: #c4c9cb;
+}
