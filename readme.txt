@@ -98,6 +98,7 @@ Report suspected vulnerabilities privately through https://lineweb.gr/contact/ a
 * Added Cost Estimator with fixed/range items, quantities, optional selections, transparent totals, reset, disclaimer, and optional CTA.
 * Added Readiness Checklist with grouped required/optional steps, progress, reset, and no tracking or persistence.
 * Added pricing, business-case, comparison, and evidence-backed case-study patterns.
+* Added public CI covering Plugin Check, compatibility, classic/block themes, keyboard focus, reflow, and real RTL rendering.
 
 = 0.4.0 =
 

@@ -1,27 +1,7 @@
 import type { Page } from '@playwright/test';
 import { expect, test } from '@wordpress/e2e-test-utils-playwright';
 
-function watchBrowserProblems( page: Page ) {
-	const problems: string[] = [];
-
-	page.on( 'console', ( message ) => {
-		const isWordPressCoreInteractivityDeprecation = message
-			.text()
-			.includes( 'data-wp-init--mark-as-hydrated' );
-
-		if (
-			[ 'error', 'warning' ].includes( message.type() ) &&
-			! isWordPressCoreInteractivityDeprecation
-		) {
-			problems.push( `${ message.type() }: ${ message.text() }` );
-		}
-	} );
-	page.on( 'pageerror', ( error ) => {
-		problems.push( `pageerror: ${ error.message }` );
-	} );
-
-	return problems;
-}
+import { watchBrowserProblems } from './browser-problems';
 
 async function expectNoPageOverflow( page: Page ) {
 	const hasHorizontalOverflow = await page.evaluate(
