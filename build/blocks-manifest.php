@@ -1,4 +1,5 @@
 <?php
+defined( 'ABSPATH' ) || exit;
 // This file is generated. Do not modify it manually.
 return array(
 	'checklist-group' => array(
@@ -247,6 +248,154 @@ return array(
 		'editorStyle' => 'file:./index.css',
 		'style' => 'file:./style-index.css',
 		'render' => 'file:./render.php'
+	),
+	'data-table' => array(
+		'$schema' => 'https://schemas.wp.org/trunk/block.json',
+		'apiVersion' => 3,
+		'name' => 'lineweb/data-table',
+		'version' => '0.6.0',
+		'title' => 'Data Table',
+		'category' => 'lineweb',
+		'icon' => 'editor-table',
+		'description' => 'A searchable, sortable, responsive data table with safe CSV or spreadsheet paste.',
+		'keywords' => array(
+			'table',
+			'data',
+			'csv',
+			'spreadsheet',
+			'sortable'
+		),
+		'textdomain' => 'lineweb-blocks',
+		'attributes' => array(
+			'eyebrow' => array(
+				'type' => 'string',
+				'default' => 'Structured information'
+			),
+			'heading' => array(
+				'type' => 'string',
+				'default' => 'Find the detail you need'
+			),
+			'headingLevel' => array(
+				'type' => 'number',
+				'enum' => array(
+					2,
+					3,
+					4,
+					5
+				),
+				'default' => 2
+			),
+			'description' => array(
+				'type' => 'string',
+				'default' => 'Search the table or sort a column to compare the available information.'
+			),
+			'caption' => array(
+				'type' => 'string',
+				'default' => 'Service delivery overview'
+			),
+			'showCaption' => array(
+				'type' => 'boolean',
+				'default' => true
+			),
+			'columns' => array(
+				'type' => 'array',
+				'default' => array(
+					'Service',
+					'Owner',
+					'Status'
+				)
+			),
+			'rows' => array(
+				'type' => 'array',
+				'default' => array(
+					array(
+						'Discovery',
+						'Project lead',
+						'Ready'
+					),
+					array(
+						'Content preparation',
+						'Content team',
+						'In progress'
+					),
+					array(
+						'Quality review',
+						'Reviewer',
+						'Planned'
+					)
+				)
+			),
+			'showSearch' => array(
+				'type' => 'boolean',
+				'default' => true
+			),
+			'searchLabel' => array(
+				'type' => 'string',
+				'default' => 'Search this table'
+			),
+			'enableSorting' => array(
+				'type' => 'boolean',
+				'default' => true
+			),
+			'stickyHeader' => array(
+				'type' => 'boolean',
+				'default' => true
+			),
+			'mobileMode' => array(
+				'type' => 'string',
+				'enum' => array(
+					'scroll',
+					'cards'
+				),
+				'default' => 'cards'
+			),
+			'noResultsLabel' => array(
+				'type' => 'string',
+				'default' => 'No rows match your search.'
+			),
+			'accentColor' => array(
+				'type' => 'string',
+				'enum' => array(
+					'#b5472c',
+					'#26547c',
+					'#23613f',
+					'#704264'
+				),
+				'default' => '#26547c'
+			)
+		),
+		'supports' => array(
+			'align' => array(
+				'wide',
+				'full'
+			),
+			'anchor' => true,
+			'html' => false,
+			'interactivity' => true,
+			'spacing' => array(
+				'margin' => true,
+				'padding' => true
+			)
+		),
+		'styles' => array(
+			array(
+				'name' => 'paper',
+				'label' => 'Paper',
+				'isDefault' => true
+			),
+			array(
+				'name' => 'midnight',
+				'label' => 'Midnight'
+			)
+		),
+		'example' => array(
+			'viewportWidth' => 1200
+		),
+		'editorScript' => 'file:./index.js',
+		'editorStyle' => 'file:./index.css',
+		'style' => 'file:./style-index.css',
+		'render' => 'file:./render.php',
+		'viewScriptModule' => 'file:./view.js'
 	),
 	'decision-matrix' => array(
 		'$schema' => 'https://schemas.wp.org/trunk/block.json',
@@ -790,6 +939,130 @@ return array(
 		'render' => 'file:./render.php',
 		'viewScriptModule' => 'file:./view.js'
 	),
+	'pros-cons' => array(
+		'$schema' => 'https://schemas.wp.org/trunk/block.json',
+		'apiVersion' => 3,
+		'name' => 'lineweb/pros-cons',
+		'version' => '0.6.0',
+		'title' => 'Pros & Cons',
+		'category' => 'lineweb',
+		'icon' => 'thumbs-up',
+		'description' => 'A balanced pros-and-cons summary with an optional verdict and no fabricated rating schema.',
+		'keywords' => array(
+			'pros',
+			'cons',
+			'review',
+			'comparison',
+			'verdict'
+		),
+		'textdomain' => 'lineweb-blocks',
+		'attributes' => array(
+			'eyebrow' => array(
+				'type' => 'string',
+				'default' => 'Balanced summary'
+			),
+			'heading' => array(
+				'type' => 'string',
+				'default' => 'What works well — and what to consider'
+			),
+			'headingLevel' => array(
+				'type' => 'number',
+				'enum' => array(
+					2,
+					3,
+					4
+				),
+				'default' => 2
+			),
+			'description' => array(
+				'type' => 'string',
+				'default' => 'Use evidence-based points so readers can judge the trade-offs for themselves.'
+			),
+			'prosTitle' => array(
+				'type' => 'string',
+				'default' => 'Advantages'
+			),
+			'consTitle' => array(
+				'type' => 'string',
+				'default' => 'Considerations'
+			),
+			'pros' => array(
+				'type' => 'array',
+				'default' => array(
+					'Clear setup and ownership',
+					'Useful without creating an account',
+					'Works with the existing publishing workflow'
+				)
+			),
+			'cons' => array(
+				'type' => 'array',
+				'default' => array(
+					'Requires accurate source information',
+					'Complex cases may need specialist review'
+				)
+			),
+			'showVerdict' => array(
+				'type' => 'boolean',
+				'default' => true
+			),
+			'verdictTitle' => array(
+				'type' => 'string',
+				'default' => 'Practical verdict'
+			),
+			'verdict' => array(
+				'type' => 'string',
+				'default' => 'A strong fit when clarity and maintainability matter more than unnecessary complexity.'
+			),
+			'bestForLabel' => array(
+				'type' => 'string',
+				'default' => 'Best for'
+			),
+			'bestFor' => array(
+				'type' => 'string',
+				'default' => 'Teams that want a clear, maintainable solution'
+			),
+			'accentColor' => array(
+				'type' => 'string',
+				'enum' => array(
+					'#b5472c',
+					'#26547c',
+					'#23613f',
+					'#704264'
+				),
+				'default' => '#b5472c'
+			)
+		),
+		'supports' => array(
+			'align' => array(
+				'wide',
+				'full'
+			),
+			'anchor' => true,
+			'html' => false,
+			'spacing' => array(
+				'margin' => true,
+				'padding' => true
+			)
+		),
+		'styles' => array(
+			array(
+				'name' => 'paper',
+				'label' => 'Paper',
+				'isDefault' => true
+			),
+			array(
+				'name' => 'midnight',
+				'label' => 'Midnight'
+			)
+		),
+		'example' => array(
+			'viewportWidth' => 1100
+		),
+		'editorScript' => 'file:./index.js',
+		'editorStyle' => 'file:./index.css',
+		'style' => 'file:./style-index.css',
+		'render' => 'file:./render.php'
+	),
 	'readiness-checklist' => array(
 		'$schema' => 'https://schemas.wp.org/trunk/block.json',
 		'apiVersion' => 3,
@@ -852,6 +1125,163 @@ return array(
 		),
 		'allowedBlocks' => array(
 			'lineweb/checklist-group'
+		),
+		'supports' => array(
+			'align' => array(
+				'wide',
+				'full'
+			),
+			'anchor' => true,
+			'html' => false,
+			'interactivity' => true,
+			'spacing' => array(
+				'margin' => true,
+				'padding' => true
+			)
+		),
+		'styles' => array(
+			array(
+				'name' => 'paper',
+				'label' => 'Paper',
+				'isDefault' => true
+			),
+			array(
+				'name' => 'midnight',
+				'label' => 'Midnight'
+			)
+		),
+		'editorScript' => 'file:./index.js',
+		'editorStyle' => 'file:./index.css',
+		'style' => 'file:./style-index.css',
+		'render' => 'file:./render.php',
+		'viewScriptModule' => 'file:./view.js'
+	),
+	'resource-item' => array(
+		'$schema' => 'https://schemas.wp.org/trunk/block.json',
+		'apiVersion' => 3,
+		'name' => 'lineweb/resource-item',
+		'version' => '0.6.0',
+		'title' => 'Resource Item',
+		'category' => 'lineweb',
+		'icon' => 'media-document',
+		'description' => 'One categorized resource inside a Lineweb Resource Library.',
+		'textdomain' => 'lineweb-blocks',
+		'parent' => array(
+			'lineweb/resource-library'
+		),
+		'usesContext' => array(
+			'lineweb-resource/headingLevel'
+		),
+		'attributes' => array(
+			'title' => array(
+				'type' => 'string',
+				'default' => 'Resource title'
+			),
+			'description' => array(
+				'type' => 'string',
+				'default' => 'Explain what this resource contains and who it helps.'
+			),
+			'category' => array(
+				'type' => 'string',
+				'default' => 'Guides'
+			),
+			'format' => array(
+				'type' => 'string',
+				'default' => 'Web page'
+			),
+			'updatedDate' => array(
+				'type' => 'string',
+				'default' => ''
+			),
+			'url' => array(
+				'type' => 'string',
+				'default' => ''
+			),
+			'linkLabel' => array(
+				'type' => 'string',
+				'default' => 'Open resource'
+			)
+		),
+		'supports' => array(
+			'html' => false,
+			'reusable' => false
+		),
+		'editorScript' => 'file:./index.js',
+		'editorStyle' => 'file:./index.css',
+		'style' => 'file:./style-index.css',
+		'render' => 'file:./render.php'
+	),
+	'resource-library' => array(
+		'$schema' => 'https://schemas.wp.org/trunk/block.json',
+		'apiVersion' => 3,
+		'name' => 'lineweb/resource-library',
+		'version' => '0.6.0',
+		'title' => 'Resource Library',
+		'category' => 'lineweb',
+		'icon' => 'open-folder',
+		'description' => 'A searchable, category-filtered library for guides, downloads, links, and policies.',
+		'keywords' => array(
+			'resources',
+			'library',
+			'downloads',
+			'filter',
+			'directory'
+		),
+		'textdomain' => 'lineweb-blocks',
+		'attributes' => array(
+			'eyebrow' => array(
+				'type' => 'string',
+				'default' => 'Useful resources'
+			),
+			'heading' => array(
+				'type' => 'string',
+				'default' => 'Find the right resource faster'
+			),
+			'headingLevel' => array(
+				'type' => 'number',
+				'enum' => array(
+					2,
+					3,
+					4
+				),
+				'default' => 2
+			),
+			'description' => array(
+				'type' => 'string',
+				'default' => 'Search by topic or choose a category. Every resource stays on this page until you decide to open it.'
+			),
+			'showSearch' => array(
+				'type' => 'boolean',
+				'default' => true
+			),
+			'searchLabel' => array(
+				'type' => 'string',
+				'default' => 'Search resources'
+			),
+			'allLabel' => array(
+				'type' => 'string',
+				'default' => 'All resources'
+			),
+			'emptyLabel' => array(
+				'type' => 'string',
+				'default' => 'No resources match these filters.'
+			),
+			'accentColor' => array(
+				'type' => 'string',
+				'enum' => array(
+					'#b5472c',
+					'#26547c',
+					'#23613f',
+					'#704264'
+				),
+				'default' => '#704264'
+			)
+		),
+		'providesContext' => array(
+			'lineweb-resource/headingLevel' => 'headingLevel'
+		),
+		'allowedBlocks' => array(
+			'lineweb/resource-item'
 		),
 		'supports' => array(
 			'align' => array(

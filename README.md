@@ -1,10 +1,10 @@
-# Lineweb Blocks Suite
+# Lineweb Blocks Suite — Practical Gutenberg Blocks for WordPress
 
 ![Lineweb Blocks Suite](wordpress-org-assets/banner-1544x500.png)
 
 [![Quality](https://github.com/drewmt/lineweb-blocks/actions/workflows/quality.yml/badge.svg)](https://github.com/drewmt/lineweb-blocks/actions/workflows/quality.yml)
 
-Six focused Gutenberg blocks for presenting pricing, estimates, comparisons, evidence, and readiness clearly. The suite stays inside the native WordPress editor and does not turn the site into a separate page-builder workflow.
+A free, native Gutenberg blocks plugin for WordPress with searchable data tables, resource libraries, pros-and-cons summaries, pricing tables, calculators, decision tools, evidence, estimates, and checklists. The suite stays inside the block editor and does not turn the site into a separate page-builder workflow.
 
 - Native block editing with no shortcodes.
 - Semantic, server-rendered public markup.
@@ -24,8 +24,11 @@ WooCommerce-specific features are available separately in [Lineweb Commerce Suit
 | **Evidence Board** | Pair claims with a source, URL, review date, and editor warnings for incomplete or stale evidence. |
 | **Cost Estimator** | Combine required or optional fixed/range items, quantities, transparent totals, a reset action, disclaimer, and optional CTA. |
 | **Readiness Checklist** | Group required and optional steps, show local progress, and reset the checklist without profiling or server persistence. |
+| **Data Table** | Paste CSV, TSV, or semicolon-separated spreadsheet data into a searchable, naturally sortable, semantic table with scroll or stacked-card mobile modes. |
+| **Resource Library** | Organize guides, downloads, policies, templates, and useful links with local search, category filters, format labels, and optional review dates. |
+| **Pros & Cons** | Publish a balanced review summary with reorderable advantages, considerations, best-fit context, and an optional verdict without fabricated ratings or review schema. |
 
-Supporting plan, evidence-item, cost-item, checklist-group, and checklist-item blocks are available only inside their matching parent block. The six main blocks appear under **Lineweb Suite** in the inserter.
+Supporting plan, evidence-item, cost-item, checklist-group, checklist-item, and resource-item blocks are available only inside their matching parent block. The nine main blocks appear under **Lineweb Suite** in the inserter.
 
 ## Screenshots
 
@@ -46,7 +49,7 @@ All screenshots come from an isolated local demo installation with synthetic con
   </tr>
   <tr>
     <td><img src="wordpress-org-assets/screenshot-7.jpg" alt="Lineweb Readiness Checklist showing fifty percent progress"><br><strong>7. Readiness Checklist</strong><br>Grouped tasks, progress, and reset controls without data submission.</td>
-    <td></td>
+    <td><img src="wordpress-org-assets/screenshot-8.jpg" alt="Lineweb searchable Data Table, Resource Library, and Pros and Cons blocks"><br><strong>8. Practical content tools</strong><br>Searchable structured data, filtered resources, and a balanced review summary.</td>
   </tr>
 </table>
 
@@ -62,7 +65,7 @@ The blocks can be used wherever the native block editor is available. Product co
 
 ## Practical workflow
 
-1. Choose the block that matches the reader's task: compare, calculate, estimate, verify, or prepare.
+1. Choose the block that matches the reader's task: find, compare, calculate, estimate, verify, or prepare.
 2. Edit the content directly on the canvas and use the block sidebar for structure and presentation controls.
 3. Check sample prices, assumptions, sources, dates, links, and disclaimers. They are placeholders, not verified business claims.
 4. Preview desktop and narrow layouts, test every interactive control by keyboard, and then publish.
@@ -85,7 +88,7 @@ Accessibility still depends on the active theme, surrounding content, color choi
 
 ## Privacy and boundaries
 
-The plugin does not create accounts, set tracking cookies, send telemetry, process payments, calculate tax, store form submissions, or send email. Calculator, estimator, and checklist interactions run in the visitor's browser and are not persisted by this plugin.
+The plugin does not create accounts, set tracking cookies, send telemetry, process payments, calculate tax, store form submissions, or send email. Calculator, estimator, checklist, table search, sorting, and resource filtering run in the visitor's browser and are not persisted by this plugin.
 
 The included copy, prices, assumptions, claims, sources, and links are instructional examples. Site owners are responsible for offer accuracy, billing terms, taxes, legal disclosures, and the truth of published claims.
 

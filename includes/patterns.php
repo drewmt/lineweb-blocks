@@ -63,5 +63,38 @@ function lineweb_blocks_register_patterns() {
 			'content'     => '<!-- wp:lineweb/evidence-board {"heading":"What the evidence supports","description":"Replace these prompts with reviewed evidence and a source URL."} --><!-- wp:lineweb/evidence-item {"kicker":"Outcome","value":"Add measured result","statement":"State the measurement period, unit and baseline.","sourceLabel":"Add source"} /--><!-- wp:lineweb/evidence-item {"kicker":"Method","value":"Explain the method","statement":"Describe what changed and how the result was measured.","sourceLabel":"Add methodology"} /--><!-- wp:lineweb/evidence-item {"kicker":"Review","value":"Assign an owner","statement":"Review time-sensitive evidence before it becomes stale.","sourceLabel":"Add review owner"} /--><!-- /wp:lineweb/evidence-board -->',
 		)
 	);
+
+	register_block_pattern(
+		'lineweb/searchable-service-directory',
+		array(
+			'title'       => __( 'Searchable service directory', 'lineweb-blocks' ),
+			'description' => __( 'A searchable and sortable data table for services, owners, and availability.', 'lineweb-blocks' ),
+			'categories'  => array( 'lineweb' ),
+			'blockTypes'  => array( 'lineweb/data-table' ),
+			'content'     => '<!-- wp:lineweb/data-table {"heading":"Service directory","description":"Search by service, owner, or availability.","caption":"Available services","columns":["Service","Owner","Availability"],"rows":[["Discovery workshop","Strategy team","Available"],["Content review","Editorial team","By appointment"],["Accessibility review","Quality team","Available"]]} /-->',
+		)
+	);
+
+	register_block_pattern(
+		'lineweb/resource-center',
+		array(
+			'title'       => __( 'Resource center', 'lineweb-blocks' ),
+			'description' => __( 'A searchable library starter for guides, templates, and policies.', 'lineweb-blocks' ),
+			'categories'  => array( 'lineweb' ),
+			'blockTypes'  => array( 'lineweb/resource-library' ),
+			'content'     => '<!-- wp:lineweb/resource-library {"heading":"Resource center","description":"Use search or choose a category to find the right material."} --><!-- wp:lineweb/resource-item {"title":"Getting started guide","description":"Replace this example with a practical guide for your readers.","category":"Guides","format":"Web page","linkLabel":"Read guide"} /--><!-- wp:lineweb/resource-item {"title":"Project brief","description":"Replace this example with a reusable downloadable template.","category":"Templates","format":"Document","linkLabel":"View template"} /--><!-- wp:lineweb/resource-item {"title":"Support policy","description":"Explain scope, response expectations, and escalation routes.","category":"Policies","format":"Web page","linkLabel":"Read policy"} /--><!-- /wp:lineweb/resource-library -->',
+		)
+	);
+
+	register_block_pattern(
+		'lineweb/balanced-review-summary',
+		array(
+			'title'       => __( 'Balanced review summary', 'lineweb-blocks' ),
+			'description' => __( 'An evidence-led pros, cons, best-fit, and verdict section without a rating.', 'lineweb-blocks' ),
+			'categories'  => array( 'lineweb' ),
+			'blockTypes'  => array( 'lineweb/pros-cons' ),
+			'content'     => '<!-- wp:lineweb/pros-cons {"heading":"What works well — and what to consider","description":"Replace every point with evidence from your own review.","pros":["Add a verified advantage","Explain a practical benefit"],"cons":["Add a verified limitation","Explain an important trade-off"],"verdict":"Summarize the decision without hiding the limitations.","bestFor":"Describe the audience or situation that benefits most"} /-->',
+		)
+	);
 }
 add_action( 'init', 'lineweb_blocks_register_patterns', 20 );

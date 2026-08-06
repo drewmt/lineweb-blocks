@@ -1,0 +1,32 @@
+{
+  "translation-revision-date": "2026-08-06 00:00+0000",
+  "generator": "Lineweb reviewed localization map",
+  "domain": "messages",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "messages",
+        "plural-forms": "nplurals=2; plural=(n != 1);",
+        "lang": "el_GR"
+      },
+      "Resource details": [
+        "Στοιχεία πόρου"
+      ],
+      "Category": [
+        "Κατηγορία"
+      ],
+      "Format": [
+        "Μορφή"
+      ],
+      "Updated date": [
+        "Ημερομηνία ενημέρωσης"
+      ],
+      "Resource URL": [
+        "URL πόρου"
+      ],
+      "Link label": [
+        "Ετικέτα συνδέσμου"
+      ]
+    }
+  }
+}

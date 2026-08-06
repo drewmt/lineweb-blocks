@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name:       Lineweb Blocks Suite
- * Description:       Accessible conversion and evidence blocks built natively for the WordPress editor.
- * Version:           0.5.0
+ * Description:       Practical data tables, resource libraries, pricing, calculators, comparisons, and checklists for Gutenberg.
+ * Version:           0.6.0
  * Requires at least: 6.9
  * Requires PHP:      8.3
  * Author:            Lineweb
@@ -18,7 +18,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'LINEWEB_BLOCKS_VERSION', '0.5.0' );
+define( 'LINEWEB_BLOCKS_VERSION', '0.6.0' );
 define( 'LINEWEB_BLOCKS_FILE', __FILE__ );
 define( 'LINEWEB_BLOCKS_DIR', __DIR__ );
 define( 'LINEWEB_BLOCKS_URL', plugin_dir_url( __FILE__ ) );

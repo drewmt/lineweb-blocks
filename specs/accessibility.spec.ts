@@ -32,6 +32,8 @@ test( 'supports keyboard controls, visible focus, and 200%-equivalent reflow', a
 		'lineweb/decision-matrix',
 		'lineweb/cost-estimator',
 		'lineweb/readiness-checklist',
+		'lineweb/data-table',
+		'lineweb/resource-library',
 	] ) {
 		await editor.insertBlock( { name, attributes: { align: 'wide' } } );
 	}
@@ -75,6 +77,35 @@ test( 'supports keyboard controls, visible focus, and 200%-equivalent reflow', a
 	await expectVisibleFocus( firstChecklistItem );
 	await page.keyboard.press( 'Space' );
 	await expect( firstChecklistItem ).toBeChecked();
+
+	const dataTable = page.locator( '.wp-block-lineweb-data-table' );
+	const tableSearch = dataTable.getByLabel( 'Search this table' );
+	await tableSearch.focus();
+	await expectVisibleFocus( tableSearch );
+	const tableSort = dataTable.getByRole( 'button', {
+		name: 'Sort by Status',
+	} );
+	await tableSort.focus();
+	await expectVisibleFocus( tableSort );
+	await page.keyboard.press( 'Enter' );
+	await expect( tableSort.locator( 'xpath=..' ) ).toHaveAttribute(
+		'aria-sort',
+		'ascending'
+	);
+
+	const resourceLibrary = page.locator(
+		'.wp-block-lineweb-resource-library'
+	);
+	const resourceSearch = resourceLibrary.getByLabel( 'Search resources' );
+	await resourceSearch.focus();
+	await expectVisibleFocus( resourceSearch );
+	const policies = resourceLibrary.getByRole( 'button', {
+		name: 'Policies',
+	} );
+	await policies.focus();
+	await expectVisibleFocus( policies );
+	await page.keyboard.press( 'Enter' );
+	await expect( policies ).toHaveAttribute( 'aria-pressed', 'true' );
 
 	// A 640 CSS-pixel viewport models a 1280px desktop viewport at 200% zoom.
 	await page.setViewportSize( { width: 640, height: 800 } );

@@ -1,0 +1,44 @@
+{
+  "translation-revision-date": "2026-08-06 00:00+0000",
+  "generator": "Lineweb reviewed localization map",
+  "domain": "messages",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "messages",
+        "plural-forms": "nplurals=2; plural=(n != 1);",
+        "lang": "el_GR"
+      },
+      "%1$d of %2$d resources shown": [
+        "Εμφανίζονται %1$d από %2$d πόρους"
+      ],
+      "Presentation": [
+        "Παρουσίαση"
+      ],
+      "Heading level": [
+        "Επίπεδο επικεφαλίδας"
+      ],
+      "Enable search": [
+        "Ενεργοποίηση αναζήτησης"
+      ],
+      "Search label": [
+        "Ετικέτα αναζήτησης"
+      ],
+      "No-results message": [
+        "Μήνυμα χωρίς αποτελέσματα"
+      ],
+      "Accent color": [
+        "Χρώμα έμφασης"
+      ],
+      "Library controls": [
+        "Ρυθμίσεις βιβλιοθήκης"
+      ],
+      "All-categories label": [
+        "Ετικέτα όλων των κατηγοριών"
+      ],
+      "Search and filters become interactive on the published page.": [
+        "Η αναζήτηση και τα φίλτρα λειτουργούν διαδραστικά στη δημοσιευμένη σελίδα."
+      ]
+    }
+  }
+}

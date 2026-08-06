@@ -14,7 +14,7 @@ test( 'provides a useful responsive Blocks Suite administration home', async ( {
 	).toBeVisible();
 	await expect(
 		page.locator( '.lineweb-suite-admin__feature-card' )
-	).toHaveCount( 6 );
+	).toHaveCount( 9 );
 	const brandLogo = page.getByRole( 'img', {
 		name: 'Lineweb — Creative Digital Agency',
 	} );
