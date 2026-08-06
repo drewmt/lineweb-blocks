@@ -91,7 +91,7 @@ jobs:
                   --post_status=publish
                   --post_title='Lineweb RTL test'
                   --post_name=lineweb-rtl-test
-                  --post_content='<!-- wp:lineweb/roi-calculator /--><!-- wp:lineweb/decision-matrix /-->'
+                  --post_content='<!-- wp:lineweb/roi-calculator /--><!-- wp:lineweb/decision-matrix /--><!-- wp:lineweb/data-table /--><!-- wp:lineweb/resource-library --><!-- wp:lineweb/resource-item /--><!-- /wp:lineweb/resource-library --><!-- wp:lineweb/pros-cons /-->'
             - run: npx wp-env run cli wp language core install ar --activate
             - run: npx wp-env run cli wp site switch-language ar
             - run: npm run test:e2e:rtl

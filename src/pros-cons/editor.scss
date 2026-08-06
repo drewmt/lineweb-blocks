@@ -1,0 +1,31 @@
+.wp-block-lineweb-pros-cons {
+
+	.lwb-pros-cons__editor-list {
+		display: grid;
+		gap: 10px;
+	}
+
+	.lwb-pros-cons__editor-item {
+		padding: 10px;
+		background: #f7f7f7;
+		border-radius: 10px;
+	}
+
+	.lwb-pros-cons__editor-item .components-base-control,
+	.lwb-pros-cons__editor-item .components-base-control__field {
+		margin-bottom: 0;
+	}
+
+	.lwb-pros-cons__item-actions {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 2px;
+		margin-top: 4px;
+	}
+
+	.lwb-pros-cons__item-actions .components-button {
+		min-height: 44px;
+		padding-inline: 9px;
+		font-size: 11px;
+	}
+}

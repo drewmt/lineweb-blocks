@@ -1,0 +1,30 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "lineweb/resource-item",
+	"version": "0.6.0",
+	"title": "Resource Item",
+	"category": "lineweb",
+	"icon": "media-document",
+	"description": "One categorized resource inside a Lineweb Resource Library.",
+	"textdomain": "lineweb-blocks",
+	"parent": [ "lineweb/resource-library" ],
+	"usesContext": [ "lineweb-resource/headingLevel" ],
+	"attributes": {
+		"title": { "type": "string", "default": "Resource title" },
+		"description": {
+			"type": "string",
+			"default": "Explain what this resource contains and who it helps."
+		},
+		"category": { "type": "string", "default": "Guides" },
+		"format": { "type": "string", "default": "Web page" },
+		"updatedDate": { "type": "string", "default": "" },
+		"url": { "type": "string", "default": "" },
+		"linkLabel": { "type": "string", "default": "Open resource" }
+	},
+	"supports": { "html": false, "reusable": false },
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+	"render": "file:./render.php"
+}

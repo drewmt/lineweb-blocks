@@ -1,0 +1,119 @@
+{
+  "translation-revision-date": "2026-08-06 00:00+0000",
+  "generator": "Lineweb reviewed localization map",
+  "domain": "messages",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "messages",
+        "plural-forms": "nplurals=2; plural=(n != 1);",
+        "lang": "el_GR"
+      },
+      "Column %d": [
+        "Στήλη %d"
+      ],
+      "Presentation": [
+        "Παρουσίαση"
+      ],
+      "Heading level": [
+        "Επίπεδο επικεφαλίδας"
+      ],
+      "A quoted value is not closed.": [
+        "Μια τιμή μέσα σε εισαγωγικά δεν έχει κλείσει."
+      ],
+      "Paste a header row and at least one data row.": [
+        "Επικολλήστε μία γραμμή κεφαλίδας και τουλάχιστον μία γραμμή δεδομένων."
+      ],
+      "The pasted table is too large.": [
+        "Ο πίνακας που επικολλήθηκε είναι πολύ μεγάλος."
+      ],
+      "Use one header and between one and one hundred rows.": [
+        "Χρησιμοποιήστε μία κεφαλίδα και από μία έως εκατό γραμμές."
+      ],
+      "Use between two and eight columns.": [
+        "Χρησιμοποιήστε από δύο έως οκτώ στήλες."
+      ],
+      "Every row must contain the same number of columns.": [
+        "Κάθε γραμμή πρέπει να περιέχει τον ίδιο αριθμό στηλών."
+      ],
+      "The table could not be imported.": [
+        "Δεν ήταν δυνατή η εισαγωγή του πίνακα."
+      ],
+      "Table controls": [
+        "Ρυθμίσεις πίνακα"
+      ],
+      "Enable search": [
+        "Ενεργοποίηση αναζήτησης"
+      ],
+      "Search label": [
+        "Ετικέτα αναζήτησης"
+      ],
+      "Enable column sorting": [
+        "Ενεργοποίηση ταξινόμησης στηλών"
+      ],
+      "Sticky table header": [
+        "Σταθερή κεφαλίδα πίνακα"
+      ],
+      "Show table caption": [
+        "Εμφάνιση λεζάντας πίνακα"
+      ],
+      "Mobile display": [
+        "Εμφάνιση σε κινητά"
+      ],
+      "Stacked cards": [
+        "Στοιβαγμένες κάρτες"
+      ],
+      "Horizontal scroll": [
+        "Οριζόντια κύλιση"
+      ],
+      "No-results message": [
+        "Μήνυμα χωρίς αποτελέσματα"
+      ],
+      "Paste spreadsheet data": [
+        "Επικόλληση δεδομένων υπολογιστικού φύλλου"
+      ],
+      "CSV, TSV, or semicolon data": [
+        "Δεδομένα CSV, TSV ή με διαχωριστικό ;"
+      ],
+      "Paste one header and up to one hundred rows with two to eight columns.": [
+        "Επικολλήστε μία κεφαλίδα και έως εκατό γραμμές με δύο έως οκτώ στήλες."
+      ],
+      "Replace table from paste": [
+        "Αντικατάσταση πίνακα από επικόλληση"
+      ],
+      "Accent color": [
+        "Χρώμα έμφασης"
+      ],
+      "Left": [
+        "Αριστερά"
+      ],
+      "Right": [
+        "Δεξιά"
+      ],
+      "Sort": [
+        "Ταξινόμηση"
+      ],
+      "Remove": [
+        "Αφαίρεση"
+      ],
+      "Row actions": [
+        "Ενέργειες γραμμής"
+      ],
+      "Up": [
+        "Πάνω"
+      ],
+      "Down": [
+        "Κάτω"
+      ],
+      "Remove row": [
+        "Αφαίρεση γραμμής"
+      ],
+      "Add row": [
+        "Προσθήκη γραμμής"
+      ],
+      "Add column": [
+        "Προσθήκη στήλης"
+      ]
+    }
+  }
+}

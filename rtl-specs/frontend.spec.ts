@@ -37,7 +37,17 @@ test( 'loads real RTL block styles without page overflow', async ( {
 		page.locator( '.wp-block-lineweb-decision-matrix' )
 	).toBeVisible();
 	await expect(
+		page.locator( '.wp-block-lineweb-data-table' )
+	).toBeVisible();
+	await expect(
+		page.locator( '.wp-block-lineweb-resource-library' )
+	).toBeVisible();
+	await expect( page.locator( '.wp-block-lineweb-pros-cons' ) ).toBeVisible();
+	await expect(
 		page.locator( '#lineweb-decision-matrix-style-inline-css' )
+	).toBeAttached();
+	await expect(
+		page.locator( '#lineweb-data-table-style-inline-css' )
 	).toBeAttached();
 
 	const blockDirection = await page

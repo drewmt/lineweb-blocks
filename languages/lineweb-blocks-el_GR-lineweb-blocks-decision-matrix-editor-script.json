@@ -1,5 +1,5 @@
 {
-  "translation-revision-date": "2026-08-05 00:00+0000",
+  "translation-revision-date": "2026-08-06 00:00+0000",
   "generator": "Lineweb reviewed localization map",
   "domain": "messages",
   "locale_data": {
@@ -20,6 +20,21 @@
       ],
       "Heading level": [
         "Επίπεδο επικεφαλίδας"
+      ],
+      "Replace table from paste": [
+        "Αντικατάσταση πίνακα από επικόλληση"
+      ],
+      "Accent color": [
+        "Χρώμα έμφασης"
+      ],
+      "Remove": [
+        "Αφαίρεση"
+      ],
+      "Up": [
+        "Πάνω"
+      ],
+      "Down": [
+        "Κάτω"
       ],
       "New feature": [
         "Νέα δυνατότητα"
@@ -48,12 +63,6 @@
       "The first column contains feature names. The header must contain two to five option names.": [
         "Η πρώτη στήλη περιέχει τα ονόματα δυνατοτήτων. Η κεφαλίδα πρέπει να περιέχει δύο έως πέντε ονόματα επιλογών."
       ],
-      "Replace table from paste": [
-        "Αντικατάσταση πίνακα από επικόλληση"
-      ],
-      "Accent color": [
-        "Χρώμα έμφασης"
-      ],
       "Terracotta": [
         "Τερακότα"
       ],
@@ -71,15 +80,6 @@
       ],
       "Remove option": [
         "Αφαίρεση επιλογής"
-      ],
-      "Up": [
-        "Πάνω"
-      ],
-      "Down": [
-        "Κάτω"
-      ],
-      "Remove": [
-        "Αφαίρεση"
       ],
       "Add comparison row": [
         "Προσθήκη γραμμής σύγκρισης"

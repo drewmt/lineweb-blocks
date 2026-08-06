@@ -1,0 +1,72 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "lineweb/pros-cons",
+	"version": "0.6.0",
+	"title": "Pros & Cons",
+	"category": "lineweb",
+	"icon": "thumbs-up",
+	"description": "A balanced pros-and-cons summary with an optional verdict and no fabricated rating schema.",
+	"keywords": [ "pros", "cons", "review", "comparison", "verdict" ],
+	"textdomain": "lineweb-blocks",
+	"attributes": {
+		"eyebrow": { "type": "string", "default": "Balanced summary" },
+		"heading": {
+			"type": "string",
+			"default": "What works well — and what to consider"
+		},
+		"headingLevel": { "type": "number", "enum": [ 2, 3, 4 ], "default": 2 },
+		"description": {
+			"type": "string",
+			"default": "Use evidence-based points so readers can judge the trade-offs for themselves."
+		},
+		"prosTitle": { "type": "string", "default": "Advantages" },
+		"consTitle": { "type": "string", "default": "Considerations" },
+		"pros": {
+			"type": "array",
+			"default": [
+				"Clear setup and ownership",
+				"Useful without creating an account",
+				"Works with the existing publishing workflow"
+			]
+		},
+		"cons": {
+			"type": "array",
+			"default": [
+				"Requires accurate source information",
+				"Complex cases may need specialist review"
+			]
+		},
+		"showVerdict": { "type": "boolean", "default": true },
+		"verdictTitle": { "type": "string", "default": "Practical verdict" },
+		"verdict": {
+			"type": "string",
+			"default": "A strong fit when clarity and maintainability matter more than unnecessary complexity."
+		},
+		"bestForLabel": { "type": "string", "default": "Best for" },
+		"bestFor": {
+			"type": "string",
+			"default": "Teams that want a clear, maintainable solution"
+		},
+		"accentColor": {
+			"type": "string",
+			"enum": [ "#b5472c", "#26547c", "#23613f", "#704264" ],
+			"default": "#b5472c"
+		}
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false,
+		"spacing": { "margin": true, "padding": true }
+	},
+	"styles": [
+		{ "name": "paper", "label": "Paper", "isDefault": true },
+		{ "name": "midnight", "label": "Midnight" }
+	],
+	"example": { "viewportWidth": 1100 },
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+	"render": "file:./render.php"
+}

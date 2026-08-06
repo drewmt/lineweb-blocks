@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.6.0 — 2026-08-06
+
+- Added Data Table with bounded CSV, TSV, and semicolon paste; direct cell editing; local search; natural sorting; sticky headers; and scroll or stacked-card mobile modes.
+- Added Resource Library and nested Resource Item blocks for searchable, category-filtered guides, downloads, policies, templates, and links.
+- Added Pros & Cons for balanced, reorderable review points, best-fit context, and an optional verdict without fabricated ratings or review schema.
+- Added three practical starter patterns plus unit, editor-to-frontend, keyboard, mobile, and RTL coverage for the new systems.
+
 ## 0.5.0 — 2026-08-05
 
 - Added Cost Estimator and Readiness Checklist with semantic server rendering and small Interactivity API modules.

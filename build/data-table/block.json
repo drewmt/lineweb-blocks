@@ -1,0 +1,148 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "lineweb/data-table",
+  "version": "0.6.0",
+  "title": "Data Table",
+  "category": "lineweb",
+  "icon": "editor-table",
+  "description": "A searchable, sortable, responsive data table with safe CSV or spreadsheet paste.",
+  "keywords": [
+    "table",
+    "data",
+    "csv",
+    "spreadsheet",
+    "sortable"
+  ],
+  "textdomain": "lineweb-blocks",
+  "attributes": {
+    "eyebrow": {
+      "type": "string",
+      "default": "Structured information"
+    },
+    "heading": {
+      "type": "string",
+      "default": "Find the detail you need"
+    },
+    "headingLevel": {
+      "type": "number",
+      "enum": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "default": 2
+    },
+    "description": {
+      "type": "string",
+      "default": "Search the table or sort a column to compare the available information."
+    },
+    "caption": {
+      "type": "string",
+      "default": "Service delivery overview"
+    },
+    "showCaption": {
+      "type": "boolean",
+      "default": true
+    },
+    "columns": {
+      "type": "array",
+      "default": [
+        "Service",
+        "Owner",
+        "Status"
+      ]
+    },
+    "rows": {
+      "type": "array",
+      "default": [
+        [
+          "Discovery",
+          "Project lead",
+          "Ready"
+        ],
+        [
+          "Content preparation",
+          "Content team",
+          "In progress"
+        ],
+        [
+          "Quality review",
+          "Reviewer",
+          "Planned"
+        ]
+      ]
+    },
+    "showSearch": {
+      "type": "boolean",
+      "default": true
+    },
+    "searchLabel": {
+      "type": "string",
+      "default": "Search this table"
+    },
+    "enableSorting": {
+      "type": "boolean",
+      "default": true
+    },
+    "stickyHeader": {
+      "type": "boolean",
+      "default": true
+    },
+    "mobileMode": {
+      "type": "string",
+      "enum": [
+        "scroll",
+        "cards"
+      ],
+      "default": "cards"
+    },
+    "noResultsLabel": {
+      "type": "string",
+      "default": "No rows match your search."
+    },
+    "accentColor": {
+      "type": "string",
+      "enum": [
+        "#b5472c",
+        "#26547c",
+        "#23613f",
+        "#704264"
+      ],
+      "default": "#26547c"
+    }
+  },
+  "supports": {
+    "align": [
+      "wide",
+      "full"
+    ],
+    "anchor": true,
+    "html": false,
+    "interactivity": true,
+    "spacing": {
+      "margin": true,
+      "padding": true
+    }
+  },
+  "styles": [
+    {
+      "name": "paper",
+      "label": "Paper",
+      "isDefault": true
+    },
+    {
+      "name": "midnight",
+      "label": "Midnight"
+    }
+  ],
+  "example": {
+    "viewportWidth": 1200
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php",
+  "viewScriptModule": "file:./view.js"
+}

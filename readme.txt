@@ -1,18 +1,18 @@
 === Lineweb Blocks Suite ===
 Contributors: lineweb
-Tags: blocks, pricing table, calculator, comparison, checklist
+Tags: blocks, data table, resource library, calculator, comparison
 Requires at least: 6.9
 Tested up to: 7.0
 Requires PHP: 8.3
-Stable tag: 0.5.0
+Stable tag: 0.6.0
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Native pricing, ROI, comparison, evidence, cost-estimation, and readiness blocks.
+Practical Gutenberg blocks for data tables, resources, pricing, calculators, comparisons, and checklists.
 
 == Description ==
 
-Lineweb Blocks Suite adds six focused systems to the native WordPress editor without introducing a separate page-builder workflow:
+Lineweb Blocks Suite adds nine focused systems to the native WordPress editor without introducing a separate page-builder workflow:
 
 * Pricing Table: single-price or monthly/annual plans, mathematically derived savings, feature lists, and calls to action.
 * ROI Calculator: presets and custom labels around transparent cost, net return, ROI, and payback calculations.
@@ -20,6 +20,9 @@ Lineweb Blocks Suite adds six focused systems to the native WordPress editor wit
 * Evidence Board: source-aware cards with editor warnings for missing, invalid, or stale evidence.
 * Cost Estimator: required or optional fixed/range line items, quantities, totals, reset, disclaimer, and optional CTA.
 * Readiness Checklist: grouped required or optional steps with local progress and reset controls.
+* Data Table: safe CSV/TSV/semicolon paste, search, natural sorting, sticky headers, and responsive mobile modes.
+* Resource Library: guides, downloads, policies, templates, and links with local search and category filters.
+* Pros & Cons: a balanced summary with reorderable points, best-fit context, and an optional verdict without ratings or review schema.
 
 The plugin is designed for real editorial work:
 
@@ -53,6 +56,10 @@ No. ROI assumptions are calculated in the browser and are not submitted, stored,
 
 No. Small WordPress Interactivity API modules update the relevant output and accessible state in place.
 
+= Are table searches or resource filters sent to a server? =
+
+No. Search, sorting, and category filtering happen only in the visitor's browser. The plugin does not submit or persist those values.
+
 = Can editors add or reorder nested cards? =
 
 Yes. Pricing Plans and Evidence Items use native nested block controls, so editors can add, remove, duplicate, and reorder them inside their parent block.
@@ -84,6 +91,8 @@ The active theme and surrounding content can still affect contrast, typography, 
 5. Evidence Board with structured outcome and method prompts ready for source and review details.
 6. Cost Estimator with required and optional items, fixed/range values, live total, and reset control.
 7. Readiness Checklist with grouped tasks, local progress, and reset control.
+8. Data Table, Resource Library, and Pros & Cons blocks on a practical desktop content page.
+9. Data Table stacked cards and Resource Library filters on a 375px mobile content page.
 
 == Support and Security ==
 
@@ -92,6 +101,13 @@ Support covers reproducible plugin defects on the WordPress and PHP versions dec
 Report suspected vulnerabilities privately through https://lineweb.gr/contact/ and include the plugin name, affected version, reproduction steps, and impact. Do not post credentials, customer data, or a production database export.
 
 == Changelog ==
+
+= 0.6.0 =
+
+* Added Data Table with bounded CSV/TSV/semicolon paste, direct editing, search, natural sorting, sticky headers, and two mobile display modes.
+* Added Resource Library with nested resource cards, local search, category filters, format labels, links, and optional updated dates.
+* Added Pros & Cons with reorderable balanced points, best-fit context, and an optional verdict without rating or review schema.
+* Added three practical starter patterns and editor-to-frontend accessibility coverage for the new blocks.
 
 = 0.5.0 =
 

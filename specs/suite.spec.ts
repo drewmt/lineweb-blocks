@@ -302,3 +302,144 @@ test( 'publishes practical cost and readiness tools without persistence', async 
 
 	expect( browserProblems ).toEqual( [] );
 } );
+
+test( 'publishes searchable tables, resource libraries, and balanced reviews', async ( {
+	admin,
+	editor,
+	page,
+} ) => {
+	const browserProblems = watchBrowserProblems( page );
+
+	await admin.createNewPost( {
+		title: 'Practical content tools test',
+		showWelcomeGuide: false,
+	} );
+	for ( const name of [
+		'lineweb/data-table',
+		'lineweb/resource-library',
+		'lineweb/pros-cons',
+	] ) {
+		await expect
+			.poll(
+				() =>
+					page.evaluate(
+						( blockName ) =>
+							Boolean(
+								window.wp?.blocks?.getBlockType( blockName )
+							),
+						name
+					),
+				{ timeout: 10_000 }
+			)
+			.toBe( true );
+		await editor.insertBlock( { name, attributes: { align: 'wide' } } );
+	}
+
+	const editorTable = editor.canvas.locator( '.wp-block-lineweb-data-table' );
+	const editorLibrary = editor.canvas.locator(
+		'.wp-block-lineweb-resource-library'
+	);
+	const editorSummary = editor.canvas.locator(
+		'.wp-block-lineweb-pros-cons'
+	);
+	await expect( editorTable ).toBeVisible();
+	await expect( editorTable.locator( 'tbody tr' ) ).toHaveCount( 3 );
+	await expect(
+		editorLibrary.locator( '.wp-block-lineweb-resource-item' )
+	).toHaveCount( 3 );
+	await expect( editorSummary ).toBeVisible();
+	expect( page.url() ).toContain( '/wp-admin/post-new.php' );
+
+	const postId = await editor.publishPost();
+	expect( postId ).toBeGreaterThan( 0 );
+	const savedContent = await page.evaluate( () =>
+		window.wp.data.select( 'core/editor' ).getEditedPostContent()
+	);
+	expect( savedContent ).toContain( 'wp:lineweb/data-table' );
+	expect( savedContent ).toContain( 'wp:lineweb/resource-library' );
+	expect( savedContent ).toContain( 'wp:lineweb/pros-cons' );
+	await page.goto( `/?p=${ postId }` );
+
+	const table = page.locator( '.wp-block-lineweb-data-table' );
+	const tableRows = table.locator( 'tbody tr' );
+	const tableSearch = table.getByLabel( 'Search this table' );
+	await expect( table.getByRole( 'table' ) ).toBeVisible();
+	await expect( tableRows ).toHaveCount( 3 );
+	await tableSearch.fill( 'quality' );
+	await expect( tableRows.nth( 0 ) ).toBeHidden();
+	await expect( tableRows.nth( 2 ) ).toBeVisible();
+	await expect( table.getByText( '1 of 3 rows shown' ) ).toBeVisible();
+	await tableSearch.fill( 'missing value' );
+	await expect(
+		table.getByText( 'No rows match your search.' )
+	).toBeVisible();
+	await tableSearch.fill( '' );
+	const ownerSort = table.getByRole( 'button', { name: 'Sort by Owner' } );
+	await ownerSort.click();
+	await expect( ownerSort.locator( 'xpath=..' ) ).toHaveAttribute(
+		'aria-sort',
+		'ascending'
+	);
+	await expect( tableRows.first() ).toContainText( 'Content preparation' );
+
+	const library = page.locator( '.wp-block-lineweb-resource-library' );
+	const resources = library.locator( '[data-lwb-resource-item]' );
+	const resourceSearch = library.getByLabel( 'Search resources' );
+	await expect( resources ).toHaveCount( 3 );
+	await resourceSearch.fill( 'policy' );
+	await expect( resources.nth( 0 ) ).toBeHidden();
+	await expect( resources.nth( 1 ) ).toBeVisible();
+	await expect( library.getByText( '1 of 3 resources shown' ) ).toBeVisible();
+	await resourceSearch.fill( '' );
+	await library.getByRole( 'button', { name: 'Guides' } ).click();
+	await expect( resources.nth( 0 ) ).toBeVisible();
+	await expect( resources.nth( 1 ) ).toBeHidden();
+	await library.getByRole( 'button', { name: 'All resources' } ).click();
+	await expect( resources ).toHaveCount( 3 );
+
+	const summary = page.locator( '.wp-block-lineweb-pros-cons' );
+	await expect( summary ).toBeVisible();
+	await expect( summary.locator( '.lwb-pros-cons__list li' ) ).toHaveCount(
+		5
+	);
+	await expect( summary.getByText( 'Practical verdict' ) ).toBeVisible();
+	await expect(
+		summary.getByText( 'Teams that want a clear, maintainable solution' )
+	).toBeVisible();
+
+	await page.screenshot( {
+		path: 'artifacts/practical-content-tools-desktop.png',
+		fullPage: true,
+	} );
+	await page.addStyleTag( {
+		content: '#wpadminbar { display: none !important; }',
+	} );
+	await page.locator( '.wp-block-post-content' ).screenshot( {
+		path: 'artifacts/practical-content-tools-content.png',
+	} );
+
+	await page.setViewportSize( { width: 375, height: 812 } );
+	const searchBox = await tableSearch.boundingBox();
+	expect( searchBox?.height ).toBeGreaterThanOrEqual( 44 );
+	const filterBox = await library
+		.getByRole( 'button', { name: 'All resources' } )
+		.boundingBox();
+	expect( filterBox?.height ).toBeGreaterThanOrEqual( 44 );
+	const prosBox = await summary
+		.locator( '.lwb-pros-cons__list--pros' )
+		.boundingBox();
+	const consBox = await summary
+		.locator( '.lwb-pros-cons__list--cons' )
+		.boundingBox();
+	expect( prosBox ).not.toBeNull();
+	expect( consBox ).not.toBeNull();
+	expect( consBox!.y ).toBeGreaterThan( prosBox!.y + 20 );
+	await expectNoPageOverflow( page );
+
+	await page.screenshot( {
+		path: 'artifacts/practical-content-tools-mobile.png',
+		fullPage: true,
+	} );
+
+	expect( browserProblems ).toEqual( [] );
+} );

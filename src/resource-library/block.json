@@ -1,0 +1,54 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "lineweb/resource-library",
+	"version": "0.6.0",
+	"title": "Resource Library",
+	"category": "lineweb",
+	"icon": "open-folder",
+	"description": "A searchable, category-filtered library for guides, downloads, links, and policies.",
+	"keywords": [ "resources", "library", "downloads", "filter", "directory" ],
+	"textdomain": "lineweb-blocks",
+	"attributes": {
+		"eyebrow": { "type": "string", "default": "Useful resources" },
+		"heading": {
+			"type": "string",
+			"default": "Find the right resource faster"
+		},
+		"headingLevel": { "type": "number", "enum": [ 2, 3, 4 ], "default": 2 },
+		"description": {
+			"type": "string",
+			"default": "Search by topic or choose a category. Every resource stays on this page until you decide to open it."
+		},
+		"showSearch": { "type": "boolean", "default": true },
+		"searchLabel": { "type": "string", "default": "Search resources" },
+		"allLabel": { "type": "string", "default": "All resources" },
+		"emptyLabel": {
+			"type": "string",
+			"default": "No resources match these filters."
+		},
+		"accentColor": {
+			"type": "string",
+			"enum": [ "#b5472c", "#26547c", "#23613f", "#704264" ],
+			"default": "#704264"
+		}
+	},
+	"providesContext": { "lineweb-resource/headingLevel": "headingLevel" },
+	"allowedBlocks": [ "lineweb/resource-item" ],
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false,
+		"interactivity": true,
+		"spacing": { "margin": true, "padding": true }
+	},
+	"styles": [
+		{ "name": "paper", "label": "Paper", "isDefault": true },
+		{ "name": "midnight", "label": "Midnight" }
+	],
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+	"render": "file:./render.php",
+	"viewScriptModule": "file:./view.js"
+}
