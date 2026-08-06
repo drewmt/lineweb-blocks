@@ -91,7 +91,8 @@ The active theme and surrounding content can still affect contrast, typography, 
 5. Evidence Board with structured outcome and method prompts ready for source and review details.
 6. Cost Estimator with required and optional items, fixed/range values, live total, and reset control.
 7. Readiness Checklist with grouped tasks, local progress, and reset control.
-8. Data Table, Resource Library, and Pros & Cons blocks on a practical content page.
+8. Data Table, Resource Library, and Pros & Cons blocks on a practical desktop content page.
+9. Data Table stacked cards and Resource Library filters on a 375px mobile content page.
 
 == Support and Security ==
 

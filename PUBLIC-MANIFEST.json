@@ -19,7 +19,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "ddbd7060a8d3252da781c18c4201cb2e1a1e4f46c0d882eeb20dca96230a8d1b"
+      "sha256": "1f44df68e3e748de7a8e70969d8967ce6ec93fb7ab7b57df4060825450659c43"
     },
     {
       "path": "SECURITY.md",
@@ -667,7 +667,7 @@
     },
     {
       "path": "readme.txt",
-      "sha256": "ed36d1eb42beea4d83a22caa1105111a5f350bd07d9482d444220a2010f9eb33"
+      "sha256": "6dc696160bf81458f579f9caf4047d88e3ab96b5e95b5dfd0ae9f73828205e82"
     },
     {
       "path": "rtl-specs/frontend.spec.ts",
@@ -1244,6 +1244,10 @@
     {
       "path": "wordpress-org-assets/screenshot-8.jpg",
       "sha256": "812f91f547d018797695d371d274e030df3da4e9131d2f15998ce154dc7b0c8b"
+    },
+    {
+      "path": "wordpress-org-assets/screenshot-9.jpg",
+      "sha256": "38d9d4ccc1cb59b338a5f5f5ea05ab6847da50d4e4e1c9317c3b3affd10e7ad7"
     }
   ]
 }

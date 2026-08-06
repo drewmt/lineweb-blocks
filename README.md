@@ -49,7 +49,10 @@ All screenshots come from an isolated local demo installation with synthetic con
   </tr>
   <tr>
     <td><img src="wordpress-org-assets/screenshot-7.jpg" alt="Lineweb Readiness Checklist showing fifty percent progress"><br><strong>7. Readiness Checklist</strong><br>Grouped tasks, progress, and reset controls without data submission.</td>
-    <td><img src="wordpress-org-assets/screenshot-8.jpg" alt="Lineweb searchable Data Table, Resource Library, and Pros and Cons blocks"><br><strong>8. Practical content tools</strong><br>Searchable structured data, filtered resources, and a balanced review summary.</td>
+    <td><img src="wordpress-org-assets/screenshot-8.jpg" alt="Lineweb searchable Data Table, Resource Library, and Pros and Cons blocks on desktop"><br><strong>8. Practical content tools — desktop</strong><br>Searchable structured data, filtered resources, and a balanced review summary.</td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><img src="wordpress-org-assets/screenshot-9.jpg" alt="Lineweb Data Table and Resource Library blocks on a 375 pixel mobile layout" width="300"><br><strong>9. Practical content tools — mobile</strong><br>Stacked table cards and touch-friendly resource filters at 375px.</td>
   </tr>
 </table>
 
