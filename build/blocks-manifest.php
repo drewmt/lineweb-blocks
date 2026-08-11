@@ -2,6 +2,105 @@
 defined( 'ABSPATH' ) || exit;
 // This file is generated. Do not modify it manually.
 return array(
+	'before-after' => array(
+		'$schema' => 'https://schemas.wp.org/trunk/block.json',
+		'apiVersion' => 3,
+		'name' => 'lineweb/before-after',
+		'version' => '0.7.0',
+		'title' => 'Before & After Image',
+		'category' => 'lineweb',
+		'icon' => 'images-alt2',
+		'description' => 'Compare two Media Library images with an accessible touch and keyboard slider.',
+		'keywords' => array(
+			'before',
+			'after',
+			'image',
+			'comparison',
+			'slider'
+		),
+		'textdomain' => 'lineweb-blocks',
+		'attributes' => array(
+			'beforeId' => array(
+				'type' => 'number',
+				'default' => 0
+			),
+			'beforeUrl' => array(
+				'type' => 'string',
+				'default' => ''
+			),
+			'beforeAlt' => array(
+				'type' => 'string',
+				'default' => ''
+			),
+			'afterId' => array(
+				'type' => 'number',
+				'default' => 0
+			),
+			'afterUrl' => array(
+				'type' => 'string',
+				'default' => ''
+			),
+			'afterAlt' => array(
+				'type' => 'string',
+				'default' => ''
+			),
+			'beforeLabel' => array(
+				'type' => 'string',
+				'default' => 'Before'
+			),
+			'afterLabel' => array(
+				'type' => 'string',
+				'default' => 'After'
+			),
+			'position' => array(
+				'type' => 'number',
+				'default' => 50
+			),
+			'aspectRatio' => array(
+				'type' => 'string',
+				'enum' => array(
+					'16-9',
+					'4-3',
+					'square'
+				),
+				'default' => '16-9'
+			),
+			'caption' => array(
+				'type' => 'string',
+				'default' => ''
+			)
+		),
+		'supports' => array(
+			'align' => array(
+				'wide',
+				'full'
+			),
+			'anchor' => true,
+			'html' => false,
+			'spacing' => array(
+				'margin' => true
+			)
+		),
+		'styles' => array(
+			array(
+				'name' => 'framed',
+				'label' => 'Framed',
+				'isDefault' => true
+			),
+			array(
+				'name' => 'edge-to-edge',
+				'label' => 'Edge to edge'
+			)
+		),
+		'example' => array(
+			'viewportWidth' => 1100
+		),
+		'editorScript' => 'file:./index.js',
+		'editorStyle' => 'file:./index.css',
+		'style' => 'file:./style-index.css',
+		'viewScript' => 'file:./view.js',
+		'render' => 'file:./render.php'
+	),
 	'checklist-group' => array(
 		'$schema' => 'https://schemas.wp.org/trunk/block.json',
 		'apiVersion' => 3,
@@ -938,6 +1037,120 @@ return array(
 		'style' => 'file:./style-index.css',
 		'render' => 'file:./render.php',
 		'viewScriptModule' => 'file:./view.js'
+	),
+	'process-timeline' => array(
+		'$schema' => 'https://schemas.wp.org/trunk/block.json',
+		'apiVersion' => 3,
+		'name' => 'lineweb/process-timeline',
+		'version' => '0.7.0',
+		'title' => 'Process Timeline',
+		'category' => 'lineweb',
+		'icon' => 'editor-ol',
+		'description' => 'Present a process, roadmap, or company history as a clear, reorderable timeline.',
+		'keywords' => array(
+			'timeline',
+			'process',
+			'steps',
+			'roadmap',
+			'history'
+		),
+		'textdomain' => 'lineweb-blocks',
+		'attributes' => array(
+			'eyebrow' => array(
+				'type' => 'string',
+				'default' => 'How it works'
+			),
+			'heading' => array(
+				'type' => 'string',
+				'default' => 'A clear path from start to finish'
+			),
+			'headingLevel' => array(
+				'type' => 'number',
+				'enum' => array(
+					2,
+					3,
+					4
+				),
+				'default' => 2
+			),
+			'description' => array(
+				'type' => 'string',
+				'default' => 'Show readers what happens, in which order, and what they can expect at every stage.'
+			),
+			'showStatus' => array(
+				'type' => 'boolean',
+				'default' => true
+			),
+			'items' => array(
+				'type' => 'array',
+				'default' => array(
+					array(
+						'meta' => 'Step 1',
+						'title' => 'Discovery',
+						'description' => 'Define the goal, constraints, and information needed before work begins.',
+						'status' => 'complete',
+						'linkLabel' => '',
+						'linkUrl' => ''
+					),
+					array(
+						'meta' => 'Step 2',
+						'title' => 'Plan',
+						'description' => 'Agree the scope, owners, sequence, and expected outcome.',
+						'status' => 'current',
+						'linkLabel' => '',
+						'linkUrl' => ''
+					),
+					array(
+						'meta' => 'Step 3',
+						'title' => 'Deliver and review',
+						'description' => 'Complete the work, verify the result, and record the next action.',
+						'status' => 'upcoming',
+						'linkLabel' => '',
+						'linkUrl' => ''
+					)
+				)
+			),
+			'accentColor' => array(
+				'type' => 'string',
+				'enum' => array(
+					'#b5472c',
+					'#26547c',
+					'#23613f',
+					'#704264'
+				),
+				'default' => '#26547c'
+			)
+		),
+		'supports' => array(
+			'align' => array(
+				'wide',
+				'full'
+			),
+			'anchor' => true,
+			'html' => false,
+			'spacing' => array(
+				'margin' => true,
+				'padding' => true
+			)
+		),
+		'styles' => array(
+			array(
+				'name' => 'cards',
+				'label' => 'Cards',
+				'isDefault' => true
+			),
+			array(
+				'name' => 'minimal',
+				'label' => 'Minimal'
+			)
+		),
+		'example' => array(
+			'viewportWidth' => 1100
+		),
+		'editorScript' => 'file:./index.js',
+		'editorStyle' => 'file:./index.css',
+		'style' => 'file:./style-index.css',
+		'render' => 'file:./render.php'
 	),
 	'pros-cons' => array(
 		'$schema' => 'https://schemas.wp.org/trunk/block.json',

@@ -96,5 +96,16 @@ function lineweb_blocks_register_patterns() {
 			'content'     => '<!-- wp:lineweb/pros-cons {"heading":"What works well — and what to consider","description":"Replace every point with evidence from your own review.","pros":["Add a verified advantage","Explain a practical benefit"],"cons":["Add a verified limitation","Explain an important trade-off"],"verdict":"Summarize the decision without hiding the limitations.","bestFor":"Describe the audience or situation that benefits most"} /-->',
 		)
 	);
+
+	register_block_pattern(
+		'lineweb/client-project-process',
+		array(
+			'title'       => __( 'Client project process', 'lineweb-blocks' ),
+			'description' => __( 'A practical discovery, planning, delivery, and review timeline.', 'lineweb-blocks' ),
+			'categories'  => array( 'lineweb' ),
+			'blockTypes'  => array( 'lineweb/process-timeline' ),
+			'content'     => '<!-- wp:lineweb/process-timeline {"eyebrow":"Project process","heading":"Know what happens at every stage","description":"Replace each milestone with your real scope, owner, timing, and expected outcome.","items":[{"meta":"Step 1","title":"Discovery","description":"Define the goal, audience, constraints, and information needed before work begins.","status":"complete","linkLabel":"","linkUrl":""},{"meta":"Step 2","title":"Plan","description":"Agree the scope, owners, sequence, deliverables, and review points.","status":"current","linkLabel":"","linkUrl":""},{"meta":"Step 3","title":"Deliver","description":"Complete the work in reviewable stages and verify the result against the agreed goal.","status":"upcoming","linkLabel":"","linkUrl":""},{"meta":"Step 4","title":"Review and next actions","description":"Record decisions, hand over the result, and make the next action explicit.","status":"upcoming","linkLabel":"","linkUrl":""}]} /-->',
+		)
+	);
 }
 add_action( 'init', 'lineweb_blocks_register_patterns', 20 );

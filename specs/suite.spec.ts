@@ -443,3 +443,86 @@ test( 'publishes searchable tables, resource libraries, and balanced reviews', a
 
 	expect( browserProblems ).toEqual( [] );
 } );
+
+test( 'publishes a semantic process timeline and keyboard image comparison', async ( {
+	admin,
+	editor,
+	page,
+} ) => {
+	test.setTimeout( 180_000 );
+	const browserProblems = watchBrowserProblems( page );
+	const beforeUrl =
+		'/wp-content/plugins/lineweb-commerce/tools/demo-assets/starter.png';
+	const afterUrl =
+		'/wp-content/plugins/lineweb-commerce/tools/demo-assets/growth.png';
+
+	await admin.createNewPost( {
+		title: 'Timeline and image comparison test',
+		showWelcomeGuide: false,
+	} );
+	await editor.insertBlock( {
+		name: 'lineweb/process-timeline',
+		attributes: { align: 'wide' },
+	} );
+	await editor.insertBlock( {
+		name: 'lineweb/before-after',
+		attributes: {
+			align: 'wide',
+			beforeUrl,
+			afterUrl,
+			beforeAlt: 'Starter product before the workflow update',
+			afterAlt: 'Growth product after the workflow update',
+			caption: 'A synthetic visual comparison for automated testing.',
+		},
+	} );
+
+	await expect(
+		editor.canvas.locator( '.wp-block-lineweb-process-timeline' )
+	).toBeVisible();
+	await expect(
+		editor.canvas.locator( '.wp-block-lineweb-process-timeline li' )
+	).toHaveCount( 3 );
+	await expect(
+		editor.canvas.locator( '.wp-block-lineweb-before-after img' )
+	).toHaveCount( 2 );
+
+	const postId = await editor.publishPost();
+	await page.goto( `/?p=${ postId }` );
+
+	const timeline = page.locator( '.wp-block-lineweb-process-timeline' );
+	const comparison = page.locator( '.wp-block-lineweb-before-after' );
+	const slider = comparison.getByRole( 'slider', {
+		name: 'Reveal before and after comparison',
+	} );
+
+	await expect( timeline.locator( 'ol' ) ).toBeVisible();
+	await expect( timeline.locator( 'li' ) ).toHaveCount( 3 );
+	await expect( timeline.getByText( 'Current' ) ).toHaveCount( 1 );
+	await expect( comparison.locator( 'figcaption' ) ).toHaveCount( 1 );
+	await expect( comparison.locator( 'img' ) ).toHaveCount( 2 );
+	await expect( slider ).toHaveValue( '50' );
+	await slider.focus();
+	await page.keyboard.press( 'ArrowRight' );
+	await expect( slider ).toHaveValue( '51' );
+	await expect( slider ).toHaveAttribute(
+		'aria-valuetext',
+		'51% after image revealed'
+	);
+
+	await page.addStyleTag( {
+		content: '#wpadminbar { display: none !important; }',
+	} );
+	const featureContent = page.locator( '.wp-block-post-content' );
+	await featureContent.screenshot( {
+		path: 'artifacts/timeline-before-after-desktop.png',
+	} );
+	await page.setViewportSize( { width: 375, height: 812 } );
+	const sliderBox = await slider.boundingBox();
+	expect( sliderBox?.height ).toBeGreaterThanOrEqual( 44 );
+	await expectNoPageOverflow( page );
+	await featureContent.screenshot( {
+		path: 'artifacts/timeline-before-after-mobile.png',
+	} );
+
+	expect( browserProblems ).toEqual( [] );
+} );

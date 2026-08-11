@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.7.0 — 2026-08-11
+
+- Added Process Timeline for one to twelve reorderable milestones, clear status states, optional links, semantic ordered markup, and responsive card/minimal styles.
+- Added Before & After Image with native Media Library selection, useful alt text, fixed aspect ratios, captions, and an accessible mouse, touch, and keyboard reveal control.
+- Added a practical client-project process pattern and regression coverage for timeline normalization, movement, comparison positions, PHP sanitization, and frontend accessibility.
+
 ## 0.6.0 — 2026-08-06
 
 - Added Data Table with bounded CSV, TSV, and semicolon paste; direct cell editing; local search; natural sorting; sticky headers; and scroll or stacked-card mobile modes.

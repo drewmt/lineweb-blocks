@@ -1,0 +1,74 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "lineweb/process-timeline",
+	"version": "0.7.0",
+	"title": "Process Timeline",
+	"category": "lineweb",
+	"icon": "editor-ol",
+	"description": "Present a process, roadmap, or company history as a clear, reorderable timeline.",
+	"keywords": [ "timeline", "process", "steps", "roadmap", "history" ],
+	"textdomain": "lineweb-blocks",
+	"attributes": {
+		"eyebrow": { "type": "string", "default": "How it works" },
+		"heading": {
+			"type": "string",
+			"default": "A clear path from start to finish"
+		},
+		"headingLevel": { "type": "number", "enum": [ 2, 3, 4 ], "default": 2 },
+		"description": {
+			"type": "string",
+			"default": "Show readers what happens, in which order, and what they can expect at every stage."
+		},
+		"showStatus": { "type": "boolean", "default": true },
+		"items": {
+			"type": "array",
+			"default": [
+				{
+					"meta": "Step 1",
+					"title": "Discovery",
+					"description": "Define the goal, constraints, and information needed before work begins.",
+					"status": "complete",
+					"linkLabel": "",
+					"linkUrl": ""
+				},
+				{
+					"meta": "Step 2",
+					"title": "Plan",
+					"description": "Agree the scope, owners, sequence, and expected outcome.",
+					"status": "current",
+					"linkLabel": "",
+					"linkUrl": ""
+				},
+				{
+					"meta": "Step 3",
+					"title": "Deliver and review",
+					"description": "Complete the work, verify the result, and record the next action.",
+					"status": "upcoming",
+					"linkLabel": "",
+					"linkUrl": ""
+				}
+			]
+		},
+		"accentColor": {
+			"type": "string",
+			"enum": [ "#b5472c", "#26547c", "#23613f", "#704264" ],
+			"default": "#26547c"
+		}
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false,
+		"spacing": { "margin": true, "padding": true }
+	},
+	"styles": [
+		{ "name": "cards", "label": "Cards", "isDefault": true },
+		{ "name": "minimal", "label": "Minimal" }
+	],
+	"example": { "viewportWidth": 1100 },
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+	"render": "file:./render.php"
+}

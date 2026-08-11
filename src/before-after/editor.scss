@@ -1,0 +1,26 @@
+.lwb-before-after__image-control {
+	display: grid;
+	grid-template-columns: 1fr auto;
+	gap: 8px;
+	align-items: center;
+	padding-block: 12px;
+	border-bottom: 1px solid #ddd;
+}
+
+.lwb-before-after__image-control img {
+	grid-column: 1 / -1;
+	display: block;
+	width: 100%;
+	max-height: 120px;
+	object-fit: cover;
+	border-radius: 6px;
+}
+
+.wp-block-lineweb-before-after .lwb-before-after__range {
+	pointer-events: none;
+}
+
+.wp-block-lineweb-before-after .lwb-before-after__caption:empty::after {
+	color: #757575;
+	content: attr(data-rich-text-placeholder);
+}

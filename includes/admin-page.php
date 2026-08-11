@@ -184,6 +184,20 @@ function lineweb_blocks_render_admin_page() {
 			'title'       => __( 'Pros & Cons', 'lineweb-blocks' ),
 			'description' => __( 'Summarize meaningful advantages, considerations, and a practical verdict without fake ratings.', 'lineweb-blocks' ),
 		),
+		array(
+			'id'          => 'process-timeline',
+			'icon'        => 'dashicons-editor-ol',
+			'meta'        => __( 'Process', 'lineweb-blocks' ),
+			'title'       => __( 'Process Timeline', 'lineweb-blocks' ),
+			'description' => __( 'Explain steps, milestones, roadmaps, or company history in a clear sequence.', 'lineweb-blocks' ),
+		),
+		array(
+			'id'          => 'before-after',
+			'icon'        => 'dashicons-images-alt2',
+			'meta'        => __( 'Visual proof', 'lineweb-blocks' ),
+			'title'       => __( 'Before & After Image', 'lineweb-blocks' ),
+			'description' => __( 'Compare two images with an accessible keyboard-controlled reveal slider.', 'lineweb-blocks' ),
+		),
 	);
 	?>
 	<div class="wrap lineweb-suite-admin">
@@ -191,7 +205,7 @@ function lineweb_blocks_render_admin_page() {
 			<div>
 				<p class="lineweb-suite-admin__eyebrow"><?php esc_html_e( 'Lineweb Blocks Suite', 'lineweb-blocks' ); ?></p>
 				<h1 id="lineweb-blocks-title"><?php esc_html_e( 'Blocks that help people decide.', 'lineweb-blocks' ); ?></h1>
-				<p class="lineweb-suite-admin__lede"><?php esc_html_e( 'Build clearer tables, resource libraries, comparisons, estimates, and evidence without leaving the native WordPress editor.', 'lineweb-blocks' ); ?></p>
+				<p class="lineweb-suite-admin__lede"><?php esc_html_e( 'Build clearer tables, timelines, visual comparisons, resource libraries, estimates, and evidence without leaving the native WordPress editor.', 'lineweb-blocks' ); ?></p>
 				<div class="lineweb-suite-admin__actions">
 					<a class="lineweb-suite-admin__button lineweb-suite-admin__button--primary" href="<?php echo esc_url( admin_url( 'post-new.php?post_type=page' ) ); ?>">
 						<span class="dashicons dashicons-plus-alt2" aria-hidden="true"></span><?php esc_html_e( 'Create a page', 'lineweb-blocks' ); ?>
@@ -209,7 +223,7 @@ function lineweb_blocks_render_admin_page() {
 		</section>
 
 		<div class="lineweb-suite-admin__quick-stats" aria-label="<?php esc_attr_e( 'Suite summary', 'lineweb-blocks' ); ?>">
-			<div class="lineweb-suite-admin__stat"><strong><?php esc_html_e( '9 focused blocks', 'lineweb-blocks' ); ?></strong><span><?php esc_html_e( 'Useful, visible features', 'lineweb-blocks' ); ?></span></div>
+			<div class="lineweb-suite-admin__stat"><strong><?php esc_html_e( '11 focused blocks', 'lineweb-blocks' ); ?></strong><span><?php esc_html_e( 'Useful, visible features', 'lineweb-blocks' ); ?></span></div>
 			<div class="lineweb-suite-admin__stat"><strong><?php esc_html_e( 'Native editing', 'lineweb-blocks' ); ?></strong><span><?php esc_html_e( 'No shortcode workflow', 'lineweb-blocks' ); ?></span></div>
 			<div class="lineweb-suite-admin__stat"><strong><?php esc_html_e( 'No tracking', 'lineweb-blocks' ); ?></strong><span><?php esc_html_e( 'No external runtime', 'lineweb-blocks' ); ?></span></div>
 		</div>
@@ -280,12 +294,24 @@ function lineweb_blocks_render_admin_page() {
 					<p><?php esc_html_e( 'A focused directory for guides, templates, downloads, policies, and curated external resources.', 'lineweb-blocks' ); ?></p>
 					<ul><li><?php esc_html_e( 'Search and category filters without tracking', 'lineweb-blocks' ); ?></li><li><?php esc_html_e( 'Visible format and optional updated date', 'lineweb-blocks' ); ?></li><li><?php esc_html_e( 'Semantic resource cards with direct links', 'lineweb-blocks' ); ?></li></ul>
 				</article>
-				<article id="pros-cons" class="lineweb-suite-admin__detail">
+					<article id="pros-cons" class="lineweb-suite-admin__detail">
 					<p class="lineweb-suite-admin__detail-label"><?php esc_html_e( 'Evaluation', 'lineweb-blocks' ); ?></p>
 					<h3><?php esc_html_e( 'Pros & Cons', 'lineweb-blocks' ); ?></h3>
 					<p><?php esc_html_e( 'A balanced review summary that keeps advantages, limitations, best-fit context, and the verdict visible.', 'lineweb-blocks' ); ?></p>
-					<ul><li><?php esc_html_e( 'Reorderable advantages and considerations', 'lineweb-blocks' ); ?></li><li><?php esc_html_e( 'Optional verdict and best-fit summary', 'lineweb-blocks' ); ?></li><li><?php esc_html_e( 'No rating, review schema, or ranking promise', 'lineweb-blocks' ); ?></li></ul>
-				</article>
+						<ul><li><?php esc_html_e( 'Reorderable advantages and considerations', 'lineweb-blocks' ); ?></li><li><?php esc_html_e( 'Optional verdict and best-fit summary', 'lineweb-blocks' ); ?></li><li><?php esc_html_e( 'No rating, review schema, or ranking promise', 'lineweb-blocks' ); ?></li></ul>
+					</article>
+					<article id="process-timeline" class="lineweb-suite-admin__detail">
+						<p class="lineweb-suite-admin__detail-label"><?php esc_html_e( 'Process', 'lineweb-blocks' ); ?></p>
+						<h3><?php esc_html_e( 'Process Timeline', 'lineweb-blocks' ); ?></h3>
+						<p><?php esc_html_e( 'A semantic ordered timeline for service processes, project milestones, roadmaps, onboarding, or company history.', 'lineweb-blocks' ); ?></p>
+						<ul><li><?php esc_html_e( 'One to twelve reorderable milestones', 'lineweb-blocks' ); ?></li><li><?php esc_html_e( 'Complete, current, and upcoming states', 'lineweb-blocks' ); ?></li><li><?php esc_html_e( 'Optional links and two presentation styles', 'lineweb-blocks' ); ?></li></ul>
+					</article>
+					<article id="before-after" class="lineweb-suite-admin__detail">
+						<p class="lineweb-suite-admin__detail-label"><?php esc_html_e( 'Visual proof', 'lineweb-blocks' ); ?></p>
+						<h3><?php esc_html_e( 'Before & After Image', 'lineweb-blocks' ); ?></h3>
+						<p><?php esc_html_e( 'An image comparison for renovations, design work, restoration, treatment progress, or any honest visual transformation.', 'lineweb-blocks' ); ?></p>
+						<ul><li><?php esc_html_e( 'Native Media Library selection and useful alt text', 'lineweb-blocks' ); ?></li><li><?php esc_html_e( 'Mouse, touch, and keyboard reveal control', 'lineweb-blocks' ); ?></li><li><?php esc_html_e( 'Responsive fixed aspect ratios without layout shift', 'lineweb-blocks' ); ?></li></ul>
+					</article>
 			</div>
 		</section>
 

@@ -1,18 +1,18 @@
 === Lineweb Blocks Suite ===
 Contributors: lineweb
-Tags: blocks, data table, resource library, calculator, comparison
+Tags: blocks, timeline, before after, data table, comparison
 Requires at least: 6.9
 Tested up to: 7.0
 Requires PHP: 8.3
-Stable tag: 0.6.0
+Stable tag: 0.7.0
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Practical Gutenberg blocks for data tables, resources, pricing, calculators, comparisons, and checklists.
+Practical Gutenberg blocks for timelines, image comparisons, data tables, resources, pricing, calculators, and checklists.
 
 == Description ==
 
-Lineweb Blocks Suite adds nine focused systems to the native WordPress editor without introducing a separate page-builder workflow:
+Lineweb Blocks Suite adds eleven focused systems to the native WordPress editor without introducing a separate page-builder workflow:
 
 * Pricing Table: single-price or monthly/annual plans, mathematically derived savings, feature lists, and calls to action.
 * ROI Calculator: presets and custom labels around transparent cost, net return, ROI, and payback calculations.
@@ -23,6 +23,8 @@ Lineweb Blocks Suite adds nine focused systems to the native WordPress editor wi
 * Data Table: safe CSV/TSV/semicolon paste, search, natural sorting, sticky headers, and responsive mobile modes.
 * Resource Library: guides, downloads, policies, templates, and links with local search and category filters.
 * Pros & Cons: a balanced summary with reorderable points, best-fit context, and an optional verdict without ratings or review schema.
+* Process Timeline: one to twelve reorderable milestones for processes, roadmaps, onboarding, project stages, or company history.
+* Before & After Image: two Media Library images with a responsive mouse, touch, and keyboard reveal control.
 
 The plugin is designed for real editorial work:
 
@@ -93,6 +95,8 @@ The active theme and surrounding content can still affect contrast, typography, 
 7. Readiness Checklist with grouped tasks, local progress, and reset control.
 8. Data Table, Resource Library, and Pros & Cons blocks on a practical desktop content page.
 9. Data Table stacked cards and Resource Library filters on a 375px mobile content page.
+10. Process Timeline milestones followed by a keyboard-accessible Before & After Image comparison on desktop.
+11. Process Timeline and Before & After Image comparison in a touch-friendly 375px mobile layout.
 
 == Support and Security ==
 
@@ -101,6 +105,12 @@ Support covers reproducible plugin defects on the WordPress and PHP versions dec
 Report suspected vulnerabilities privately through https://lineweb.gr/contact/ and include the plugin name, affected version, reproduction steps, and impact. Do not post credentials, customer data, or a production database export.
 
 == Changelog ==
+
+= 0.7.0 =
+
+* Added Process Timeline with reorderable milestones, status states, optional links, semantic ordered markup, and responsive styles.
+* Added Before & After Image with Media Library selection, alt text, captions, fixed aspect ratios, and an accessible reveal slider.
+* Added a client-project process pattern and regression coverage for the new blocks.
 
 = 0.6.0 =
 

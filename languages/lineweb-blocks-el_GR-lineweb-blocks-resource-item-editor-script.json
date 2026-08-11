@@ -1,5 +1,5 @@
 {
-  "translation-revision-date": "2026-08-06 00:00+0000",
+  "translation-revision-date": "2026-08-11 00:00+0000",
   "generator": "Lineweb reviewed localization map",
   "domain": "messages",
   "locale_data": {
@@ -9,6 +9,9 @@
         "plural-forms": "nplurals=2; plural=(n != 1);",
         "lang": "el_GR"
       },
+      "Link label": [
+        "Ετικέτα συνδέσμου"
+      ],
       "Resource details": [
         "Στοιχεία πόρου"
       ],
@@ -23,9 +26,6 @@
       ],
       "Resource URL": [
         "URL πόρου"
-      ],
-      "Link label": [
-        "Ετικέτα συνδέσμου"
       ]
     }
   }

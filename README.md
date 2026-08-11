@@ -4,7 +4,7 @@
 
 [![Quality](https://github.com/drewmt/lineweb-blocks/actions/workflows/quality.yml/badge.svg)](https://github.com/drewmt/lineweb-blocks/actions/workflows/quality.yml)
 
-A free, native Gutenberg blocks plugin for WordPress with searchable data tables, resource libraries, pros-and-cons summaries, pricing tables, calculators, decision tools, evidence, estimates, and checklists. The suite stays inside the block editor and does not turn the site into a separate page-builder workflow.
+A free, native Gutenberg blocks plugin for WordPress with searchable data tables, process timelines, before-and-after images, resource libraries, pricing tables, calculators, decision tools, evidence, estimates, and checklists. The suite stays inside the block editor and does not turn the site into a separate page-builder workflow.
 
 - Native block editing with no shortcodes.
 - Semantic, server-rendered public markup.
@@ -27,8 +27,10 @@ WooCommerce-specific features are available separately in [Lineweb Commerce Suit
 | **Data Table** | Paste CSV, TSV, or semicolon-separated spreadsheet data into a searchable, naturally sortable, semantic table with scroll or stacked-card mobile modes. |
 | **Resource Library** | Organize guides, downloads, policies, templates, and useful links with local search, category filters, format labels, and optional review dates. |
 | **Pros & Cons** | Publish a balanced review summary with reorderable advantages, considerations, best-fit context, and an optional verdict without fabricated ratings or review schema. |
+| **Process Timeline** | Explain a service process, roadmap, onboarding flow, project milestones, or company history with one to twelve reorderable steps and meaningful status states. |
+| **Before & After Image** | Compare two Media Library images using a responsive reveal control that works with mouse, touch, and keyboard input. |
 
-Supporting plan, evidence-item, cost-item, checklist-group, checklist-item, and resource-item blocks are available only inside their matching parent block. The nine main blocks appear under **Lineweb Suite** in the inserter.
+Supporting plan, evidence-item, cost-item, checklist-group, checklist-item, and resource-item blocks are available only inside their matching parent block. The eleven main blocks appear under **Lineweb Suite** in the inserter.
 
 ## Screenshots
 
@@ -53,6 +55,10 @@ All screenshots come from an isolated local demo installation with synthetic con
   </tr>
   <tr>
     <td colspan="2" align="center"><img src="wordpress-org-assets/screenshot-9.jpg" alt="Lineweb Data Table and Resource Library blocks on a 375 pixel mobile layout" width="300"><br><strong>9. Practical content tools — mobile</strong><br>Stacked table cards and touch-friendly resource filters at 375px.</td>
+  </tr>
+  <tr>
+    <td><img src="wordpress-org-assets/screenshot-10.jpg" alt="Lineweb Process Timeline followed by an interactive Before and After Image comparison on desktop"><br><strong>10. Timeline and visual proof — desktop</strong><br>Clear milestone states followed by a keyboard-accessible image reveal.</td>
+    <td align="center"><img src="wordpress-org-assets/screenshot-11.jpg" alt="Lineweb Process Timeline and Before and After Image comparison on a 375 pixel mobile layout" width="300"><br><strong>11. Timeline and visual proof — mobile</strong><br>Readable milestones and a touch-friendly reveal control at 375px.</td>
   </tr>
 </table>
 
@@ -82,7 +88,7 @@ For development and automated browser testing, the repository uses Node.js 22 an
 
 ## Accessibility and performance
 
-- Semantic headings, articles, tables, lists, citations, pressed states, and live regions.
+- Semantic headings, articles, ordered timelines, figures, tables, lists, citations, pressed states, sliders, and live regions.
 - Keyboard focus styling, 44px-plus controls, reduced-motion handling, responsive layouts, and controlled horizontal scrolling for wide tables.
 - Public output is rendered in PHP. Interactive blocks use focused WordPress modules rather than a visitor-facing React application.
 - Block assets are registered separately and load only when the relevant block is present.
@@ -91,7 +97,7 @@ Accessibility still depends on the active theme, surrounding content, color choi
 
 ## Privacy and boundaries
 
-The plugin does not create accounts, set tracking cookies, send telemetry, process payments, calculate tax, store form submissions, or send email. Calculator, estimator, checklist, table search, sorting, and resource filtering run in the visitor's browser and are not persisted by this plugin.
+The plugin does not create accounts, set tracking cookies, send telemetry, process payments, calculate tax, store form submissions, or send email. Calculator, estimator, checklist, table search, sorting, resource filtering, and image comparison run in the visitor's browser and are not persisted by this plugin.
 
 The included copy, prices, assumptions, claims, sources, and links are instructional examples. Site owners are responsible for offer accuracy, billing terms, taxes, legal disclosures, and the truth of published claims.
 

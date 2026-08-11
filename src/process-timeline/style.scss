@@ -1,0 +1,192 @@
+:where(.wp-block-lineweb-process-timeline) {
+	--lwb-timeline-ink: #1d2429;
+	--lwb-timeline-muted: #626d75;
+	--lwb-timeline-line: #d9dee1;
+	--lwb-timeline-surface: #f7f4ef;
+
+	box-sizing: border-box;
+	margin-block: clamp(36px, 7vw, 84px);
+	color: var(--lwb-timeline-ink);
+}
+
+.wp-block-lineweb-process-timeline *,
+.wp-block-lineweb-process-timeline *::before,
+.wp-block-lineweb-process-timeline *::after {
+	box-sizing: border-box;
+}
+
+.lwb-process-timeline__header {
+	max-width: 760px;
+	margin-bottom: clamp(28px, 5vw, 48px);
+}
+
+.lwb-process-timeline__eyebrow,
+.lwb-process-timeline__meta {
+	margin: 0;
+	color: var(--lwb-timeline-accent);
+	font-size: 0.75rem;
+	font-weight: 750;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+}
+
+.lwb-process-timeline__heading {
+	max-width: 18ch;
+	margin: 10px 0 0;
+	font-size: clamp(1.9rem, 4.5vw, 3.75rem);
+	line-height: 1.02;
+	letter-spacing: -0.035em;
+}
+
+.lwb-process-timeline__description {
+	max-width: 65ch;
+	margin: 18px 0 0;
+	color: var(--lwb-timeline-muted);
+	line-height: 1.65;
+}
+
+.lwb-process-timeline__items {
+	position: relative;
+	display: grid;
+	gap: 18px;
+	padding: 0;
+	margin: 0;
+	list-style: none;
+}
+
+.lwb-process-timeline__items::before {
+	position: absolute;
+	top: 24px;
+	bottom: 24px;
+	left: 23px;
+	width: 2px;
+	background: var(--lwb-timeline-line);
+	content: "";
+}
+
+.lwb-process-timeline__item {
+	position: relative;
+	display: grid;
+	grid-template-columns: 48px minmax(0, 1fr);
+	gap: clamp(16px, 3vw, 30px);
+	align-items: start;
+}
+
+.lwb-process-timeline__marker {
+	position: relative;
+	z-index: 1;
+	display: grid;
+	place-items: center;
+	width: 48px;
+	height: 48px;
+	color: #fff;
+	font-size: 0.875rem;
+	font-weight: 800;
+	background: var(--lwb-timeline-accent);
+	border: 6px solid #fff;
+	border-radius: 50%;
+	box-shadow: 0 0 0 1px var(--lwb-timeline-line);
+}
+
+.lwb-process-timeline__item.is-upcoming .lwb-process-timeline__marker {
+	color: var(--lwb-timeline-muted);
+	background: #fff;
+}
+
+.lwb-process-timeline__item.is-current .lwb-process-timeline__marker {
+	box-shadow: 0 0 0 4px color-mix(in srgb, var(--lwb-timeline-accent) 22%, transparent);
+}
+
+.lwb-process-timeline__card {
+	padding: clamp(20px, 4vw, 32px);
+	background: var(--lwb-timeline-surface);
+	border: 1px solid var(--lwb-timeline-line);
+	border-radius: 18px;
+}
+
+.lwb-process-timeline__meta-row {
+	display: flex;
+	gap: 12px;
+	align-items: center;
+	justify-content: space-between;
+	margin-bottom: 12px;
+}
+
+.lwb-process-timeline__status {
+	display: inline-flex;
+	align-items: center;
+	min-height: 28px;
+	padding: 4px 10px;
+	color: var(--lwb-timeline-ink);
+	font-size: 0.75rem;
+	font-weight: 700;
+	background: #fff;
+	border: 1px solid var(--lwb-timeline-line);
+	border-radius: 999px;
+}
+
+.lwb-process-timeline__item.is-current .lwb-process-timeline__status {
+	color: #fff;
+	background: var(--lwb-timeline-accent);
+	border-color: var(--lwb-timeline-accent);
+}
+
+.lwb-process-timeline__card h3,
+.lwb-process-timeline__card h4,
+.lwb-process-timeline__card h5 {
+	margin: 0;
+	font-size: clamp(1.25rem, 2.5vw, 1.75rem);
+	line-height: 1.16;
+}
+
+.lwb-process-timeline__item-description {
+	max-width: 65ch;
+	margin: 12px 0 0;
+	color: var(--lwb-timeline-muted);
+	line-height: 1.65;
+}
+
+.lwb-process-timeline__link {
+	display: inline-flex;
+	align-items: center;
+	min-height: 44px;
+	margin-top: 14px;
+	color: var(--lwb-timeline-accent);
+	font-weight: 750;
+	text-underline-offset: 0.2em;
+}
+
+.lwb-process-timeline__link:focus-visible {
+	outline: 3px solid color-mix(in srgb, var(--lwb-timeline-accent) 55%, #fff);
+	outline-offset: 4px;
+}
+
+.wp-block-lineweb-process-timeline.is-style-minimal .lwb-process-timeline__card {
+	padding-top: 8px;
+	background: transparent;
+	border: 0;
+	border-radius: 0;
+}
+
+@media (max-width: 520px) {
+
+	.lwb-process-timeline__items::before {
+		left: 19px;
+	}
+
+	.lwb-process-timeline__item {
+		grid-template-columns: 40px minmax(0, 1fr);
+		gap: 12px;
+	}
+
+	.lwb-process-timeline__marker {
+		width: 40px;
+		height: 40px;
+		border-width: 5px;
+	}
+
+	.lwb-process-timeline__meta-row {
+		align-items: flex-start;
+		flex-direction: column;
+	}
+}

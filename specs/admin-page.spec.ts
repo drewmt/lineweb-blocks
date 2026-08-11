@@ -12,9 +12,20 @@ test( 'provides a useful responsive Blocks Suite administration home', async ( {
 	await expect(
 		page.getByRole( 'heading', { name: 'Blocks that help people decide.' } )
 	).toBeVisible();
+	const featureCards = page.locator( '.lineweb-suite-admin__feature-card' );
+	await expect( featureCards ).toHaveCount( 11 );
 	await expect(
-		page.locator( '.lineweb-suite-admin__feature-card' )
-	).toHaveCount( 9 );
+		featureCards.getByRole( 'heading', {
+			name: 'Process Timeline',
+			level: 3,
+		} )
+	).toBeVisible();
+	await expect(
+		featureCards.getByRole( 'heading', {
+			name: 'Before & After Image',
+			level: 3,
+		} )
+	).toBeVisible();
 	const brandLogo = page.getByRole( 'img', {
 		name: 'Lineweb — Creative Digital Agency',
 	} );

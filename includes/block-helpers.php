@@ -178,3 +178,43 @@ function lineweb_blocks_date_attribute( $value ) {
 
 	return checkdate( (int) $matches[2], (int) $matches[3], (int) $matches[1] ) ? $date : '';
 }
+
+/**
+ * Normalize a bounded process timeline for trusted server rendering.
+ *
+ * @param mixed $raw_items Raw timeline items.
+ * @return array<int, array<string, string>>
+ */
+function lineweb_blocks_normalize_timeline_items( $raw_items ) {
+	$items    = is_array( $raw_items ) ? array_slice( $raw_items, 0, 12 ) : array();
+	$allowed  = array( 'complete', 'current', 'upcoming' );
+	$normalized = array();
+
+	foreach ( $items as $index => $item ) {
+		if ( ! is_array( $item ) ) {
+			continue;
+		}
+
+		$title = lineweb_blocks_text_attribute( $item['title'] ?? '', 140 );
+		if ( '' === $title ) {
+			continue;
+		}
+
+		$status = sanitize_key( $item['status'] ?? 'upcoming' );
+		$default_meta = sprintf(
+			/* translators: %d: timeline step number. */
+			__( 'Step %d', 'lineweb-blocks' ),
+			$index + 1
+		);
+		$normalized[] = array(
+			'meta'        => lineweb_blocks_text_attribute( $item['meta'] ?? $default_meta, 80 ),
+			'title'       => $title,
+			'description' => lineweb_blocks_text_attribute( $item['description'] ?? '', 360 ),
+			'status'      => in_array( $status, $allowed, true ) ? $status : 'upcoming',
+			'linkLabel'   => lineweb_blocks_text_attribute( $item['linkLabel'] ?? '', 80 ),
+			'linkUrl'     => esc_url_raw( is_scalar( $item['linkUrl'] ?? null ) ? (string) $item['linkUrl'] : '' ),
+		);
+	}
+
+	return $normalized;
+}

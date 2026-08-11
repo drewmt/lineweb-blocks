@@ -1,0 +1,24 @@
+.wp-block-lineweb-process-timeline .lwb-process-timeline__card .components-base-control {
+	margin-bottom: 0;
+}
+
+.lwb-process-timeline__editor-details {
+	display: grid;
+	grid-template-columns: minmax(130px, 0.5fr) repeat(2, minmax(0, 1fr));
+	gap: 10px;
+	margin-top: 16px;
+}
+
+.lwb-process-timeline__item-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px;
+	margin-top: 10px;
+}
+
+@media (max-width: 782px) {
+
+	.lwb-process-timeline__editor-details {
+		grid-template-columns: 1fr;
+	}
+}

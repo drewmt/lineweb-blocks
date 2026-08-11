@@ -1,8 +1,8 @@
 {
   "name": "lineweb-blocks",
-  "version": "0.6.0",
-  "releaseDate": "2026-08-06 00:00+0000",
-  "description": "Practical Gutenberg blocks for tables, resources, pricing, decisions, evidence, estimates, and readiness.",
+  "version": "0.7.0",
+  "releaseDate": "2026-08-11 00:00+0000",
+  "description": "Practical Gutenberg blocks for tables, timelines, image comparisons, resources, pricing, decisions, estimates, and readiness.",
   "author": "Lineweb",
   "license": "GPL-2.0-or-later",
   "main": "build/pricing-table/index.js",

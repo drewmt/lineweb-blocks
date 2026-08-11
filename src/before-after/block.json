@@ -1,0 +1,45 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "lineweb/before-after",
+	"version": "0.7.0",
+	"title": "Before & After Image",
+	"category": "lineweb",
+	"icon": "images-alt2",
+	"description": "Compare two Media Library images with an accessible touch and keyboard slider.",
+	"keywords": [ "before", "after", "image", "comparison", "slider" ],
+	"textdomain": "lineweb-blocks",
+	"attributes": {
+		"beforeId": { "type": "number", "default": 0 },
+		"beforeUrl": { "type": "string", "default": "" },
+		"beforeAlt": { "type": "string", "default": "" },
+		"afterId": { "type": "number", "default": 0 },
+		"afterUrl": { "type": "string", "default": "" },
+		"afterAlt": { "type": "string", "default": "" },
+		"beforeLabel": { "type": "string", "default": "Before" },
+		"afterLabel": { "type": "string", "default": "After" },
+		"position": { "type": "number", "default": 50 },
+		"aspectRatio": {
+			"type": "string",
+			"enum": [ "16-9", "4-3", "square" ],
+			"default": "16-9"
+		},
+		"caption": { "type": "string", "default": "" }
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false,
+		"spacing": { "margin": true }
+	},
+	"styles": [
+		{ "name": "framed", "label": "Framed", "isDefault": true },
+		{ "name": "edge-to-edge", "label": "Edge to edge" }
+	],
+	"example": { "viewportWidth": 1100 },
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+	"viewScript": "file:./view.js",
+	"render": "file:./render.php"
+}
