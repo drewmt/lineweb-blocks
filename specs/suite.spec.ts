@@ -414,7 +414,7 @@ test( 'publishes searchable tables, resource libraries, and balanced reviews', a
 	await page.addStyleTag( {
 		content: '#wpadminbar { display: none !important; }',
 	} );
-	await page.locator( '.wp-block-post-content' ).screenshot( {
+	await page.locator( '.wp-block-post-content, .entry-content' ).screenshot( {
 		path: 'artifacts/practical-content-tools-content.png',
 	} );
 
@@ -512,7 +512,9 @@ test( 'publishes a semantic process timeline and keyboard image comparison', asy
 	await page.addStyleTag( {
 		content: '#wpadminbar { display: none !important; }',
 	} );
-	const featureContent = page.locator( '.wp-block-post-content' );
+	const featureContent = page.locator(
+		'.wp-block-post-content, .entry-content'
+	);
 	await featureContent.screenshot( {
 		path: 'artifacts/timeline-before-after-desktop.png',
 	} );

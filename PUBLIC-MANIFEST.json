@@ -47,7 +47,7 @@
     },
     {
       "path": "build/before-after/index.asset.php",
-      "sha256": "9e77f605adbd04b903600b456887c2104f1f8dbdb6b4d8f1348e6f2994e42ff5"
+      "sha256": "243b2c041862ab8c950a6949517945c50effdc842a568a86d989977b85fb9e91"
     },
     {
       "path": "build/before-after/index.css",
@@ -63,11 +63,11 @@
     },
     {
       "path": "build/before-after/style-index-rtl.css",
-      "sha256": "582e08b50594602ffca7f3ba658ac37c23746a44118836947cedaf44305071d2"
+      "sha256": "66e6a410fbb3d11ff76dfc37dc1ce03c9282bf5598f0e9e898a73d0d7c6c0d27"
     },
     {
       "path": "build/before-after/style-index.css",
-      "sha256": "e6e735a44f25a6037ab7461fa6044dac7464e9352db316bba74081347c310a07"
+      "sha256": "d7e4eca626ad46fc27887d74313ed8f3a0dedd8c4869eb12d7014d8184168332"
     },
     {
       "path": "build/before-after/view.asset.php",
@@ -771,7 +771,7 @@
     },
     {
       "path": "specs/suite.spec.ts",
-      "sha256": "89118f49266ccf5b7515fe9aa48f589789c4a04c6c87f0ea55a562b999127a7b"
+      "sha256": "be63ba0119610affaae4c805f8bb0f6cac7ec4ad3e85eb3eea8572f527d55b05"
     },
     {
       "path": "src/before-after/block.json",
@@ -795,7 +795,7 @@
     },
     {
       "path": "src/before-after/style.scss",
-      "sha256": "9fcac4db5df318f4beadcd3fe91951de44e9f6f1f9aff99e276de4e73cc28442"
+      "sha256": "d42a08e9274da0d99cb98be7c0f93de02d991f99567bcb91dad583efedd0dd90"
     },
     {
       "path": "src/before-after/view.js",
