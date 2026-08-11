@@ -452,9 +452,9 @@ test( 'publishes a semantic process timeline and keyboard image comparison', asy
 	test.setTimeout( 180_000 );
 	const browserProblems = watchBrowserProblems( page );
 	const beforeUrl =
-		'/wp-content/plugins/lineweb-commerce/tools/demo-assets/starter.png';
+		'/wp-content/plugins/lineweb-blocks/tools/demo-assets/starter.png';
 	const afterUrl =
-		'/wp-content/plugins/lineweb-commerce/tools/demo-assets/growth.png';
+		'/wp-content/plugins/lineweb-blocks/tools/demo-assets/growth.png';
 
 	await admin.createNewPost( {
 		title: 'Timeline and image comparison test',

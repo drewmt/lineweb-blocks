@@ -47,7 +47,7 @@
     },
     {
       "path": "build/before-after/index.asset.php",
-      "sha256": "f067708af0b47f738af020552fac2bef18b0b4861764978776cc4802716942a4"
+      "sha256": "9e77f605adbd04b903600b456887c2104f1f8dbdb6b4d8f1348e6f2994e42ff5"
     },
     {
       "path": "build/before-after/index.css",
@@ -55,7 +55,7 @@
     },
     {
       "path": "build/before-after/index.js",
-      "sha256": "99440bea81f07e42e7c20583b9569c134e74e3e3dfbb5fa12b56be33ecccdc6c"
+      "sha256": "a317a78f9e8c4d791c2900e8cc2de4ee5f0700bd1f8e8cf4eec059ae2f15485d"
     },
     {
       "path": "build/before-after/render.php",
@@ -771,7 +771,7 @@
     },
     {
       "path": "specs/suite.spec.ts",
-      "sha256": "44cb60d0ed98e6d94c64a18e2b562f6fbd28c13afe7fff2ad73d51eec47efd47"
+      "sha256": "89118f49266ccf5b7515fe9aa48f589789c4a04c6c87f0ea55a562b999127a7b"
     },
     {
       "path": "src/before-after/block.json",
@@ -779,7 +779,7 @@
     },
     {
       "path": "src/before-after/edit.js",
-      "sha256": "6a2cbbca22ecef39b1c065aa6b0b0d2456b24dbadf608d375e1e35c41d9df421"
+      "sha256": "d1c797149b56179d967708738bb23bff584dacb7157d8f97e6fa83fe6fa52840"
     },
     {
       "path": "src/before-after/editor.scss",
@@ -1331,7 +1331,15 @@
     },
     {
       "path": "tools/create-0-7-demo-page.php",
-      "sha256": "6fd7c77ec5cf92670eac5dcbf1953956aada868ac8893602969028d0224a9cd8"
+      "sha256": "d86558ef46c9e9f0abbfabb0c98c0c0f66b8d38feedfdc6569e026bd9aab0af0"
+    },
+    {
+      "path": "tools/demo-assets/growth.png",
+      "sha256": "36704218e6dd3dc3cee4902b1087456766a86fb7ea1b401d037a0fc50660214f"
+    },
+    {
+      "path": "tools/demo-assets/starter.png",
+      "sha256": "19d2e1b7c4354e2dbd0254e8609b33d192af8757f24dda2b1315be7442d329db"
     },
     {
       "path": "tools/normalize-generated.mjs",

@@ -104,6 +104,7 @@ export default function Edit( { attributes, setAttributes } ) {
 				</PanelBody>
 				<PanelBody title={ __( 'Presentation', 'lineweb-blocks' ) }>
 					<RangeControl
+						__next40pxDefaultSize
 						label={ __(
 							'Initial reveal position',
 							'lineweb-blocks'

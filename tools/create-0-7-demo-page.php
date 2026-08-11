@@ -7,9 +7,9 @@ if ( ! in_array( wp_get_environment_type(), array( 'local', 'development' ), tru
 	WP_CLI::error( 'The 0.7 demo creator is restricted to local/development environments.' );
 }
 
-$commerce_file = WP_PLUGIN_DIR . '/lineweb-commerce/lineweb-commerce.php';
-$before_url    = plugins_url( 'tools/demo-assets/starter.png', $commerce_file );
-$after_url     = plugins_url( 'tools/demo-assets/growth.png', $commerce_file );
+$blocks_file = WP_PLUGIN_DIR . '/lineweb-blocks/lineweb-blocks.php';
+$before_url  = plugins_url( 'tools/demo-assets/starter.png', $blocks_file );
+$after_url   = plugins_url( 'tools/demo-assets/growth.png', $blocks_file );
 $content       = serialize_blocks(
 	array(
 		array(
