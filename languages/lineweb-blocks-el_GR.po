@@ -198,7 +198,7 @@ msgstr "Εξηγήστε βήματα, ορόσημα, πλάνα ή την ισ
 msgid "Visual proof"
 msgstr "Οπτική απόδειξη"
 
-#: includes/admin-page.php:198 includes/admin-page.php:311 src/before-after/edit.js:165
+#: includes/admin-page.php:198 includes/admin-page.php:311 src/before-after/edit.js:166
 msgid "Before & After Image"
 msgstr "Εικόνα πριν & μετά"
 
@@ -948,35 +948,35 @@ msgstr "Εικόνα μετά"
 msgid "Presentation"
 msgstr "Παρουσίαση"
 
-#: src/before-after/edit.js:107
+#: src/before-after/edit.js:108
 msgid "Initial reveal position"
 msgstr "Αρχική θέση αποκάλυψης"
 
-#: src/before-after/edit.js:122
+#: src/before-after/edit.js:123
 msgid "Aspect ratio"
 msgstr "Αναλογία διαστάσεων"
 
-#: src/before-after/edit.js:128
+#: src/before-after/edit.js:129
 msgid "Square"
 msgstr "Τετράγωνο"
 
-#: src/before-after/edit.js:138
+#: src/before-after/edit.js:139
 msgid "Before image alternative text"
 msgstr "Εναλλακτικό κείμενο εικόνας πριν"
 
-#: src/before-after/edit.js:149
+#: src/before-after/edit.js:150
 msgid "After image alternative text"
 msgstr "Εναλλακτικό κείμενο εικόνας μετά"
 
-#: src/before-after/edit.js:166
+#: src/before-after/edit.js:167
 msgid "Choose two images to create the comparison."
 msgstr "Επιλέξτε δύο εικόνες για να δημιουργήσετε τη σύγκριση."
 
-#: src/before-after/edit.js:172
+#: src/before-after/edit.js:173
 msgid "Use images with matching dimensions for the clearest result."
 msgstr "Χρησιμοποιήστε εικόνες με ίδιες διαστάσεις για καθαρότερο αποτέλεσμα."
 
-#: src/before-after/edit.js:223
+#: src/before-after/edit.js:224
 msgid "Optional comparison caption"
 msgstr "Προαιρετική λεζάντα σύγκρισης"
 

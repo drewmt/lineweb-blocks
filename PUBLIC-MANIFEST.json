@@ -7,7 +7,7 @@
     },
     {
       "path": ".gitignore",
-      "sha256": "a7a0d3808c6b3395d1de9593c66d7e47d6437aa5903d2f6dbed71257042633fb"
+      "sha256": "0d483ab2fe15c2ace38af0c3ed18d70806eba4a6d88c6297357678b8cba40590"
     },
     {
       "path": "CHANGELOG.md",
@@ -715,15 +715,15 @@
     },
     {
       "path": "languages/lineweb-blocks-el_GR.mo",
-      "sha256": "1255d75b19b8719b255f3a0767aa8b4ef8c63f558681264df47bcf5ede6ca6c9"
+      "sha256": "e16b146077c854e0c4c3bcb8c7abd334a934449e80e237d30b2d9f691d4cbeef"
     },
     {
       "path": "languages/lineweb-blocks-el_GR.po",
-      "sha256": "19d815db5a247580c8097f17d7eff96e5314a0eda565b5d84a842108bf34b71c"
+      "sha256": "ad00901af1a5e5e87dd2da6a08473a7526ed18828bf183379baadfc685d166f4"
     },
     {
       "path": "languages/lineweb-blocks.pot",
-      "sha256": "d15a95514fe936f85e7f8d20790057d7a10bec516b02d9e2164e0b7ee28e546a"
+      "sha256": "fdbc1f2376b10346ddcfd715d75f7b9a3d6ae98a1267c39840a7fe23f00c4192"
     },
     {
       "path": "lineweb-blocks.php",
