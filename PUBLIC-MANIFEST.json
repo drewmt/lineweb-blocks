@@ -755,7 +755,7 @@
     },
     {
       "path": "specs/admin-page.spec.ts",
-      "sha256": "a5a0341b1593ffd137639ef102912a08bb1dae576d9bfdbbd23ca8f5205f4711"
+      "sha256": "994f0488740e8363a7b8bbf1d235d2ba1d30935c403e8551acd4c9917fa6c05b"
     },
     {
       "path": "specs/browser-problems.ts",
