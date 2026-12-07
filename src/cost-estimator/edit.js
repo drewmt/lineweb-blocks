@@ -86,11 +86,11 @@ export default function Edit( { attributes, clientId, setAttributes } ) {
 					totals.minimum,
 					currencySymbol,
 					currencyPosition
-			  ) } – ${ formatPrice(
+				) } – ${ formatPrice(
 					totals.maximum,
 					currencySymbol,
 					currencyPosition
-			  ) }`;
+				) }`;
 
 	return (
 		<>

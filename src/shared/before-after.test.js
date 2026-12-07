@@ -1,3 +1,4 @@
+import { describe, expect, it } from 'vitest';
 import { clampComparisonPosition, comparisonRatio } from './before-after';
 
 describe( 'before and after helpers', () => {

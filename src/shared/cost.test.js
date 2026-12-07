@@ -1,3 +1,4 @@
+import { describe, expect, it } from 'vitest';
 import { calculateCostTotals, normalizeCostItem } from './cost';
 
 describe( 'Cost estimator helpers', () => {

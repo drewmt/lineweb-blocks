@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.1 — 2026-12-07
+
+- Refresh development and packaging tooling, rebuild assets, and use modern CSS clipping to preserve visually hidden mobile table headings.
+
 ## 0.7.0 — 2026-08-11
 
 - Added Process Timeline for one to twelve reorderable milestones, clear status states, optional links, semantic ordered markup, and responsive card/minimal styles.

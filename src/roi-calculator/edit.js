@@ -401,10 +401,10 @@ export default function Edit( { attributes, setAttributes } ) {
 												'Not reached',
 												'lineweb-blocks'
 											)
-									  ) } ${ __(
+										) } ${ __(
 											'months',
 											'lineweb-blocks'
-									  ) }` }
+										) }` }
 							</strong>
 						</p>
 					</div>

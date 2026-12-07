@@ -19,7 +19,7 @@ export default function Edit( { attributes, context, setAttributes } ) {
 					maxCost,
 					currency,
 					position
-			  ) }`;
+				) }`;
 	const setNumber = ( key, value ) =>
 		setAttributes( {
 			[ key ]: Math.min(

@@ -179,7 +179,7 @@ export default function Edit( { attributes, context, setAttributes } ) {
 								: __(
 										'Monthly destination URL',
 										'lineweb-blocks'
-								  )
+									)
 						}
 						value={ monthlyUrl }
 						onChange={ ( value ) =>
