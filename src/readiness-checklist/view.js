@@ -9,9 +9,8 @@ function update( root ) {
 	const completed = inputs.filter( ( input ) => input.checked ).length;
 	const total = inputs.length;
 	const percent = total ? Math.round( ( completed / total ) * 100 ) : 0;
-	root.querySelector(
-		'[data-lwb-checklist-percent]'
-	).textContent = `${ percent }%`;
+	root.querySelector( '[data-lwb-checklist-percent]' ).textContent =
+		`${ percent }%`;
 	const progress = root.querySelector( '[data-lwb-checklist-progress]' );
 	progress.max = Math.max( total, 1 );
 	progress.value = completed;

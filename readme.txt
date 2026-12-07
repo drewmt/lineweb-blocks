@@ -4,7 +4,7 @@ Tags: blocks, timeline, before after, data table, comparison
 Requires at least: 6.9
 Tested up to: 7.0
 Requires PHP: 8.3
-Stable tag: 0.7.0
+Stable tag: 0.7.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -105,6 +105,10 @@ Support covers reproducible plugin defects on the WordPress and PHP versions dec
 Report suspected vulnerabilities privately through https://lineweb.gr/contact/ and include the plugin name, affected version, reproduction steps, and impact. Do not post credentials, customer data, or a production database export.
 
 == Changelog ==
+
+= 0.7.1 =
+
+* Refresh development and packaging tooling, rebuild assets, and use modern CSS clipping to preserve visually hidden mobile table headings.
 
 = 0.7.0 =
 

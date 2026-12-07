@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Lineweb Blocks Suite
  * Description:       Practical tables, timelines, image comparisons, resources, pricing, calculators, and checklists for Gutenberg.
- * Version:           0.7.0
+ * Version:           0.7.1
  * Requires at least: 6.9
  * Requires PHP:      8.3
  * Author:            Lineweb
@@ -18,7 +18,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'LINEWEB_BLOCKS_VERSION', '0.7.0' );
+define( 'LINEWEB_BLOCKS_VERSION', '0.7.1' );
 define( 'LINEWEB_BLOCKS_FILE', __FILE__ );
 define( 'LINEWEB_BLOCKS_DIR', __DIR__ );
 define( 'LINEWEB_BLOCKS_URL', plugin_dir_url( __FILE__ ) );

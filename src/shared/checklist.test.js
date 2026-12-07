@@ -1,3 +1,4 @@
+import { describe, expect, it } from 'vitest';
 import { calculateChecklistProgress } from './checklist';
 
 describe( 'Readiness checklist progress', () => {

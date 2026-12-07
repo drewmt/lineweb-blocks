@@ -1,3 +1,4 @@
+import { describe, expect, it } from 'vitest';
 import { evidenceWarnings } from './evidence';
 
 describe( 'Evidence warnings', () => {

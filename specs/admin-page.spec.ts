@@ -84,11 +84,12 @@ test( 'provides a useful responsive Blocks Suite administration home', async ( {
 	expect( hasHorizontalOverflow ).toBe( false );
 
 	await page.goto( '/wp-admin/plugins.php' );
-	const pluginRow = page.getByRole( 'row', {
-		name: /Lineweb Blocks Suite.*Explore suite/,
+	const pluginHeader = page.getByRole( 'rowheader', {
+		name: 'Lineweb Blocks Suite',
+		exact: true,
 	} );
 	await expect(
-		pluginRow.getByRole( 'link', { name: 'Explore suite' } )
+		pluginHeader.getByRole( 'link', { name: 'Explore suite', exact: true } )
 	).toHaveAttribute( 'href', /page=lineweb-blocks/ );
 
 	expect( browserProblems ).toEqual( [] );

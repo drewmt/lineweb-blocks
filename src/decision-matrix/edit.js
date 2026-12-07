@@ -62,7 +62,7 @@ export default function Edit( { attributes, setAttributes } ) {
 	const resolvedFeatured =
 		Number.isInteger( featuredOptionIndex ) && featuredOptionIndex >= 0
 			? Math.min( featuredOptionIndex, optionLabels.length - 1 )
-			: LEGACY_FEATURED[ featuredOption ] ?? -1;
+			: ( LEGACY_FEATURED[ featuredOption ] ?? -1 );
 	const HeadingTag = `h${ headingLevel }`;
 	const safeAccent = ACCESSIBLE_ACCENTS.has( accentColor )
 		? accentColor

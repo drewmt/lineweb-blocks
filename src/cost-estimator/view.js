@@ -33,7 +33,7 @@ function recalculate( root ) {
 					maximum,
 					currency,
 					position
-			  ) }`;
+				) }`;
 	root.querySelector( '[data-lwb-cost-total]' ).textContent = output;
 }
 

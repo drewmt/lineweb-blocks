@@ -1,3 +1,4 @@
+import { describe, expect, it } from 'vitest';
 import { moveProsConsItem, normalizeProsConsItems } from './pros-cons';
 
 describe( 'Pros and Cons helpers', () => {

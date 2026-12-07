@@ -32,9 +32,9 @@ store( 'linewebDataTable', {
 				( row ) => {
 					row.hidden = Boolean(
 						query &&
-							! row.dataset.lwbRowSearch
-								.toLocaleLowerCase()
-								.includes( query )
+						! row.dataset.lwbRowSearch
+							.toLocaleLowerCase()
+							.includes( query )
 					);
 				}
 			);

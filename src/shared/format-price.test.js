@@ -1,3 +1,4 @@
+import { describe, expect, it } from 'vitest';
 import { calculateAnnualSavings, formatPrice } from './format-price';
 
 describe( 'formatPrice', () => {
